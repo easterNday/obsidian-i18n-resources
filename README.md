@@ -1,2 +1,3 @@
 # obsidian-i18n-resources
-My Obsidian plugin translations (created by obsidian-i18n)
+
+Obsidian中文翻译(DeepSeek-v4-Flash + 人工微调)
