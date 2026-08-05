@@ -106,7 +106,7 @@
                     "type": "CallExpression",
                     "name": "setDesc",
                     "source": "Allow hover preview to trigger when hovering over any type of rendered embed such as images or block references",
-                    "target": "Allow hover preview to trigger when hovering over any type of rendered embed such as images or block references"
+                    "target": "允许悬停预览在悬停于任何类型的渲染嵌入（如图像或块引用）时触发"
                 },
                 {
                     "type": "CallExpression",
@@ -142,7 +142,7 @@
                     "type": "CallExpression",
                     "name": "setDesc",
                     "source": "Quickly arrange popovers by dragging them to the edges of the screen. The left and right edges \n        will maximize the popover vertically. The top edge will maximize the popover to fill the entire \n        screen. Dragging the popovers away from the edges will restore the popver to its original size.",
-                    "target": "Quickly arrange popovers by dragging them to the edges of the screen. The left and right edges \n        will maximize the popover vertically. The top edge will maximize the popover to fill the entire \n        screen. Dragging the popovers away from the edges will restore the popver to its original size."
+                    "target": "通过将弹出窗口拖拽至屏幕边缘，可快速排列它们。左边缘和右边缘将垂直最大化弹出窗口。顶部边缘将使弹出窗口最大化以填充整个屏幕。将弹出窗口拖离边缘将恢复其原始尺寸。"
                 },
                 {
                     "type": "CallExpression",
@@ -154,7 +154,7 @@
                     "type": "CallExpression",
                     "name": "setDesc",
                     "source": "Click and hold an image within a hover editor to temporarily maximize the popover and image to fill the entire viewport. \n        On mouse up, the hover editor will restore to its original size.",
-                    "target": "Click and hold an image within a hover editor to temporarily maximize the popover and image to fill the entire viewport. \n        On mouse up, the hover editor will restore to its original size."
+                    "target": "在悬停编辑器中按住图像，可暂时最大化弹出窗口和图像以填充整个视口。\n        松开鼠标后，悬停编辑器将恢复至其原始尺寸。"
                 },
                 {
                     "type": "CallExpression",
@@ -190,7 +190,7 @@
                     "type": "CallExpression",
                     "name": "setName",
                     "source": "Trigger hover preview on embeds",
-                    "target": "Trigger hover preview on embeds"
+                    "target": "在嵌入内容上触发悬停预览"
                 },
                 {
                     "type": "CallExpression",
@@ -358,13 +358,13 @@
                     "type": "ObjectProperty",
                     "name": "text",
                     "source": "Consider adding CSS \"touch-action: none\" to this element\n",
-                    "target": "Consider adding CSS \"touch-action: none\" to this element\n"
+                    "target": "考虑为此元素添加 CSS \"touch-action: none\"\n"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "text",
                     "source": "Consider adding CSS \"box-sizing: border-box\" to this resizable element",
-                    "target": "Consider adding CSS \"box-sizing: border-box\" to this resizable element"
+                    "target": "考虑为此可调整大小的元素添加 CSS \"box-sizing: border-box\""
                 },
                 {
                     "type": "ObjectProperty",

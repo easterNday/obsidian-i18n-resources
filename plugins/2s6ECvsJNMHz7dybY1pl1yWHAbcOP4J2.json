@@ -202,19 +202,19 @@
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "Control how Prettier formats quoted code embedded in the file.",
-                    "target": "Control how Prettier formats quoted code embedded in the file."
+                    "target": "控制 Prettier 如何格式化文件中嵌入的带引号代码。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "Format embedded code if Prettier can automatically identify it.",
-                    "target": "Format embedded code if Prettier can automatically identify it."
+                    "target": "如果 Prettier 能自动识别嵌入代码，则对其进行格式化。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "Never automatically format embedded code.",
-                    "target": "Never automatically format embedded code."
+                    "target": "从不自动格式化嵌入代码。"
                 },
                 {
                     "type": "ObjectProperty",
@@ -280,7 +280,7 @@
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "Print semicolons.",
-                    "target": "Print semicolons."
+                    "target": "打印分号。"
                 },
                 {
                     "type": "ObjectProperty",
@@ -376,7 +376,7 @@
                     "type": "ObjectProperty",
                     "name": "link",
                     "source": "none",
-                    "target": "none"
+                    "target": "无"
                 },
                 {
                     "type": "ObjectProperty",

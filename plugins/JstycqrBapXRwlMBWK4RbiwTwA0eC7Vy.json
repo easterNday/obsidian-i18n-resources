@@ -430,73 +430,73 @@
                     "type": "CallExpression",
                     "name": "error",
                     "source": "[BPM] Failed to load repository cache",
-                    "target": "[BPM] Failed to load repository cache"
+                    "target": "[BPM] 加载仓库缓存失败"
                 },
                 {
                     "type": "CallExpression",
                     "name": "error",
                     "source": "[BPM] Failed to write repository cache",
-                    "target": "[BPM] Failed to write repository cache"
+                    "target": "[BPM] 写入仓库缓存失败"
                 },
                 {
                     "type": "CallExpression",
                     "name": "error",
                     "source": "[BPM] Failed to fetch community plugin list",
-                    "target": "[BPM] Failed to fetch community plugin list"
+                    "target": "[BPM] 获取社区插件列表失败"
                 },
                 {
                     "type": "CallExpression",
                     "name": "error",
                     "source": "[BPM] uninstall plugin failed",
-                    "target": "[BPM] uninstall plugin failed"
+                    "target": "[BPM] 卸载插件失败"
                 },
                 {
                     "type": "CallExpression",
                     "name": "error",
                     "source": "[BPM] failed to save plugin note",
-                    "target": "[BPM] failed to save plugin note"
+                    "target": "[BPM] 保存插件笔记失败"
                 },
                 {
                     "type": "CallExpression",
                     "name": "error",
                     "source": "[BPM] Failed to create report:",
-                    "target": "[BPM] Failed to create report:"
+                    "target": "[BPM] 创建报告失败："
                 },
                 {
                     "type": "CallExpression",
                     "name": "error",
                     "source": "[BPM] fallback to raw tag failed",
-                    "target": "[BPM] fallback to raw tag failed"
+                    "target": "[BPM] 回退到原始标签失败"
                 },
                 {
                     "type": "CallExpression",
                     "name": "error",
                     "source": "fetch versions in modal failed",
-                    "target": "fetch versions in modal failed"
+                    "target": "在模态框中获取版本失败"
                 },
                 {
                     "type": "CallExpression",
                     "name": "error",
                     "source": "[BPM] save update check config failed",
-                    "target": "[BPM] save update check config failed"
+                    "target": "[BPM] 保存更新检查配置失败"
                 },
                 {
                     "type": "CallExpression",
                     "name": "error",
                     "source": "检查更新时出错:",
-                    "target": "检查更新时出错:"
+                    "target": "检查更新时出错："
                 },
                 {
                     "type": "CallExpression",
                     "name": "error",
                     "source": "[BPM] fetch remote versions failed",
-                    "target": "[BPM] fetch remote versions failed"
+                    "target": "[BPM] 获取远程版本失败"
                 },
                 {
                     "type": "CallExpression",
                     "name": "error",
                     "source": "[BPM] clear plugin config failed",
-                    "target": "[BPM] clear plugin config failed"
+                    "target": "[BPM] 清除插件配置失败"
                 },
                 {
                     "type": "CallExpression",
@@ -508,115 +508,115 @@
                     "type": "CallExpression",
                     "name": "error",
                     "source": "[BPM] reload manifests failed",
-                    "target": "[BPM] reload manifests failed"
+                    "target": "[BPM] 重新加载清单失败"
                 },
                 {
                     "type": "CallExpression",
                     "name": "error",
                     "source": "[BPM] export transfer package failed",
-                    "target": "[BPM] export transfer package failed"
+                    "target": "[BPM] 导出传输包失败"
                 },
                 {
                     "type": "CallExpression",
                     "name": "error",
                     "source": "[BPM] import transfer package parse failed",
-                    "target": "[BPM] import transfer package parse failed"
+                    "target": "[BPM] 导入传输包解析失败"
                 },
                 {
                     "type": "CallExpression",
                     "name": "error",
                     "source": "[BPM] transfer item download failed",
-                    "target": "[BPM] transfer item download failed"
+                    "target": "[BPM] 传输项下载失败"
                 },
                 {
                     "type": "CallExpression",
                     "name": "error",
                     "source": "[BPM] transfer batch download failed",
-                    "target": "[BPM] transfer batch download failed"
+                    "target": "[BPM] 批量传输下载失败"
                 },
                 {
                     "type": "CallExpression",
                     "name": "error",
                     "source": "[BPM] import transfer package failed",
-                    "target": "[BPM] import transfer package failed"
+                    "target": "[BPM] 导入传输包失败"
                 },
                 {
                     "type": "CallExpression",
                     "name": "error",
                     "source": "[BPM] import transfer plugin configs failed",
-                    "target": "[BPM] import transfer plugin configs failed"
+                    "target": "[BPM] 导入传输插件配置失败"
                 },
                 {
                     "type": "CallExpression",
                     "name": "error",
                     "source": "[BPM] shared vault operation failed",
-                    "target": "[BPM] shared vault operation failed"
+                    "target": "[BPM] 共享仓库操作失败"
                 },
                 {
                     "type": "CallExpression",
                     "name": "error",
                     "source": "[BPM] command failed",
-                    "target": "[BPM] command failed"
+                    "target": "[BPM] 命令执行失败"
                 },
                 {
                     "type": "CallExpression",
                     "name": "error",
                     "source": "[BPM] Failed to read community-plugins.json:",
-                    "target": "[BPM] Failed to read community-plugins.json:"
+                    "target": "[BPM] 读取 community-plugins.json 失败："
                 },
                 {
                     "type": "CallExpression",
                     "name": "error",
                     "source": "[BPM] Failed to write community-plugins.json:",
-                    "target": "[BPM] Failed to write community-plugins.json:"
+                    "target": "[BPM] 写入 community-plugins.json 失败："
                 },
                 {
                     "type": "CallExpression",
                     "name": "error",
                     "source": "[BPM] Failed to load workspace config",
-                    "target": "[BPM] Failed to load workspace config"
+                    "target": "[BPM] 加载工作区配置失败"
                 },
                 {
                     "type": "CallExpression",
                     "name": "error",
                     "source": "[BPM] migrate GitHub token to secret storage failed",
-                    "target": "[BPM] migrate GitHub token to secret storage failed"
+                    "target": "[BPM] 将 GitHub 令牌迁移至密钥存储失败"
                 },
                 {
                     "type": "CallExpression",
                     "name": "error",
                     "source": "[BPM] clear GitHub token secret failed",
-                    "target": "[BPM] clear GitHub token secret failed"
+                    "target": "[BPM] 清除 GitHub 令牌密钥失败"
                 },
                 {
                     "type": "CallExpression",
                     "name": "error",
                     "source": "[BPM] startup check updates failed",
-                    "target": "[BPM] startup check updates failed"
+                    "target": "[BPM] 启动时检查更新失败"
                 },
                 {
                     "type": "CallExpression",
                     "name": "error",
                     "source": "[BPM] beta source check failed",
-                    "target": "[BPM] beta source check failed"
+                    "target": "[BPM] 测试版源检查失败"
                 },
                 {
                     "type": "CallExpression",
                     "name": "error",
                     "source": "[BPM] beta source auto update failed",
-                    "target": "[BPM] beta source auto update failed"
+                    "target": "[BPM] 测试版源自动更新失败"
                 },
                 {
                     "type": "CallExpression",
                     "name": "error",
                     "source": "[BPM] checkUpdates error",
-                    "target": "[BPM] checkUpdates error"
+                    "target": "[BPM] 检查更新错误"
                 },
                 {
                     "type": "CallExpression",
                     "name": "error",
                     "source": "[BPM] checkUpdateForPlugin error",
-                    "target": "[BPM] checkUpdateForPlugin error"
+                    "target": "[BPM] 检查插件更新时出错"
                 },
                 {
                     "type": "CallExpression",
@@ -628,121 +628,121 @@
                     "type": "CallExpression",
                     "name": "error",
                     "source": "[BPM] fetchGithubVersions error",
-                    "target": "[BPM] fetchGithubVersions error"
+                    "target": "[BPM] 获取 GitHub 版本时出错"
                 },
                 {
                     "type": "CallExpression",
                     "name": "log",
                     "source": "[BPM] install from GitHub",
-                    "target": "[BPM] install from GitHub"
+                    "target": "[BPM] 从 GitHub 安装"
                 },
                 {
                     "type": "CallExpression",
                     "name": "log",
                     "source": "[BPM] release assets picked",
-                    "target": "[BPM] release assets picked"
+                    "target": "[BPM] 已选择发布资源"
                 },
                 {
                     "type": "CallExpression",
                     "name": "log",
                     "source": "[BPM] fallback to raw tag",
-                    "target": "[BPM] fallback to raw tag"
+                    "target": "[BPM] 回退到原始标签"
                 },
                 {
                     "type": "CallExpression",
                     "name": "log",
                     "source": "[BPM] manifest parsed",
-                    "target": "[BPM] manifest parsed"
+                    "target": "[BPM] 清单已解析"
                 },
                 {
                     "type": "CallExpression",
                     "name": "log",
                     "source": "[BPM] writing files",
-                    "target": "[BPM] writing files"
+                    "target": "[BPM] 正在写入文件"
                 },
                 {
                     "type": "CallExpression",
                     "name": "log",
                     "source": "[BPM] manifest after reload",
-                    "target": "[BPM] manifest after reload"
+                    "target": "[BPM] 重新加载后的清单"
                 },
                 {
                     "type": "CallExpression",
                     "name": "log",
                     "source": "[BPM] install complete",
-                    "target": "[BPM] install complete"
+                    "target": "[BPM] 安装完成"
                 },
                 {
                     "type": "CallExpression",
                     "name": "log",
                     "source": "[BPM] render showData manifests size:",
-                    "target": "[BPM] render showData manifests size:"
+                    "target": "[BPM] 渲染 showData 清单大小："
                 },
                 {
                     "type": "CallExpression",
                     "name": "log",
                     "source": "[BPM] render showData uniquePlugins:",
-                    "target": "[BPM] render showData uniquePlugins:"
+                    "target": "[BPM] 渲染 showData 唯一插件："
                 },
                 {
                     "type": "CallExpression",
                     "name": "log",
                     "source": "[BPM] render showData before loop, children:",
-                    "target": "[BPM] render showData before loop, children:"
+                    "target": "[BPM] 渲染 showData 循环前，子项："
                 },
                 {
                     "type": "CallExpression",
                     "name": "log",
                     "source": "[BPM] render item",
-                    "target": "[BPM] render item"
+                    "target": "[BPM] 渲染项目"
                 },
                 {
                     "type": "CallExpression",
                     "name": "log",
                     "source": "children before add:",
-                    "target": "children before add:"
+                    "target": "添加前的子项："
                 },
                 {
                     "type": "CallExpression",
                     "name": "log",
                     "source": "[BPM] render showData after loop, cards:",
-                    "target": "[BPM] render showData after loop, cards:"
+                    "target": "[BPM] 渲染 showData 循环后，卡片："
                 },
                 {
                     "type": "CallExpression",
                     "name": "log",
                     "source": "ids:",
-                    "target": "ids:"
+                    "target": "ID："
                 },
                 {
                     "type": "CallExpression",
                     "name": "log",
                     "source": "[BPM] reloadShowData start, children before empty:",
-                    "target": "[BPM] reloadShowData start, children before empty:"
+                    "target": "[BPM] 重新加载 showData 开始，清空前的子项："
                 },
                 {
                     "type": "CallExpression",
                     "name": "log",
                     "source": "[BPM] reloadShowData end, children after render:",
-                    "target": "[BPM] reloadShowData end, children after render:"
+                    "target": "[BPM] 重新加载 showData 结束，渲染后的子项："
                 },
                 {
                     "type": "CallExpression",
                     "name": "log",
                     "source": "[BPM] Running migration",
-                    "target": "[BPM] Running migration"
+                    "target": "[BPM] 正在运行迁移"
                 },
                 {
                     "type": "CallExpression",
                     "name": "log",
                     "source": "[BPM] Workspace config save skipped; ribbon layout is stored only in BPM data.",
-                    "target": "[BPM] Workspace config save skipped; ribbon layout is stored only in BPM data."
+                    "target": "[BPM] 工作区配置保存已跳过；功能区布局仅存储在 BPM 数据中。"
                 },
                 {
                     "type": "CallExpression",
                     "name": "log",
                     "source": "[BPM] Detected workspace config change, reloading...",
-                    "target": "[BPM] Detected workspace config change, reloading..."
+                    "target": "[BPM] 检测到工作区配置更改，正在重新加载..."
                 },
                 {
                     "type": "CallExpression",
@@ -760,55 +760,55 @@
                     "type": "CallExpression",
                     "name": "log",
                     "source": "[BPM] Cleaned undefined items from leftRibbon.",
-                    "target": "[BPM] Cleaned undefined items from leftRibbon."
+                    "target": "[BPM] 已清理 leftRibbon 中的未定义项。"
                 },
                 {
                     "type": "CallExpression",
                     "name": "log",
                     "source": "[BPM] checkUpdates start, total manifests:",
-                    "target": "[BPM] checkUpdates start, total manifests:"
+                    "target": "[BPM] 开始检查更新，清单总数："
                 },
                 {
                     "type": "CallExpression",
                     "name": "log",
                     "source": "[BPM] update official match",
-                    "target": "[BPM] update official match"
+                    "target": "[BPM] 更新官方匹配"
                 },
                 {
                     "type": "CallExpression",
                     "name": "log",
                     "source": "[BPM] update github match",
-                    "target": "[BPM] update github match"
+                    "target": "[BPM] 更新 GitHub 匹配"
                 },
                 {
                     "type": "CallExpression",
                     "name": "log",
                     "source": "[BPM] update unknown source",
-                    "target": "[BPM] update unknown source"
+                    "target": "[BPM] 更新未知来源"
                 },
                 {
                     "type": "CallExpression",
                     "name": "log",
                     "source": "[BPM] single update official",
-                    "target": "[BPM] single update official"
+                    "target": "[BPM] 单个更新官方"
                 },
                 {
                     "type": "CallExpression",
                     "name": "log",
                     "source": "[BPM] single update github",
-                    "target": "[BPM] single update github"
+                    "target": "[BPM] 单次更新 GitHub"
                 },
                 {
                     "type": "CallExpression",
                     "name": "log",
                     "source": "[BPM] single update unknown source",
-                    "target": "[BPM] single update unknown source"
+                    "target": "[BPM] 单次更新未知来源"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setPlaceholder",
                     "source": "tag",
-                    "target": "tag"
+                    "target": "标签"
                 },
                 {
                     "type": "CallExpression",
@@ -820,13 +820,13 @@
                     "type": "CallExpression",
                     "name": "warn",
                     "source": "[BPM] Community plugin list request failed",
-                    "target": "[BPM] Community plugin list request failed"
+                    "target": "[BPM] 社区插件列表请求失败"
                 },
                 {
                     "type": "CallExpression",
                     "name": "warn",
                     "source": "[BPM] Failed to migrate exported plugin note",
-                    "target": "[BPM] Failed to migrate exported plugin note"
+                    "target": "[BPM] 迁移导出的插件笔记失败"
                 },
                 {
                     "type": "ObjectProperty",
@@ -1030,7 +1030,7 @@
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Default delay",
-                    "target": "Default delay"
+                    "target": "默认延迟"
                 },
                 {
                     "type": "ObjectProperty",

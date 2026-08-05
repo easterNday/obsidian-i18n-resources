@@ -148,13 +148,13 @@
                     "type": "CallExpression",
                     "name": "error",
                     "source": "remove-markdown encountered error: %s",
-                    "target": "remove-markdown encountered error: %s"
+                    "target": "remove-markdown 遇到错误：%s"
                 },
                 {
                     "type": "CallExpression",
                     "name": "error",
                     "source": "无法将值转换为 JSON 字符串:",
-                    "target": "无法将值转换为 JSON 字符串:"
+                    "target": "无法将值转换为 JSON 字符串："
                 },
                 {
                     "type": "CallExpression",
@@ -436,7 +436,7 @@
                     "type": "CallExpression",
                     "name": "setPlaceholder",
                     "source": "Group",
-                    "target": "Group"
+                    "target": "分组"
                 },
                 {
                     "type": "ObjectProperty",
@@ -448,13 +448,13 @@
                     "type": "ObjectProperty",
                     "name": "message",
                     "source": "Quoted field unterminated",
-                    "target": "Quoted field unterminated"
+                    "target": "带引号的字段未正确终止"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "message",
                     "source": "Trailing quote on quoted field is malformed",
-                    "target": "Trailing quote on quoted field is malformed"
+                    "target": "带引号字段的尾随引号格式错误"
                 },
                 {
                     "type": "ObjectProperty",
@@ -502,13 +502,13 @@
                     "type": "ObjectProperty",
                     "name": "tooltip",
                     "source": "Previous Month",
-                    "target": "Previous Month"
+                    "target": "上个月"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "tooltip",
                     "source": "Next Month",
-                    "target": "Next Month"
+                    "target": "下个月"
                 }
             ],
             "regex": [

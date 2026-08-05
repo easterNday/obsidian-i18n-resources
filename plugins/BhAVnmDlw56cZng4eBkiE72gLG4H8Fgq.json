@@ -16,7 +16,7 @@
                     "type": "NewExpression",
                     "name": "Notice",
                     "source": "Mehrmaid: Error rendering mermaid diagram",
-                    "target": "Mehrmaid: Error rendering mermaid diagram"
+                    "target": "Mehrmaid：渲染 Mermaid 图表时出错"
                 }
             ],
             "regex": [

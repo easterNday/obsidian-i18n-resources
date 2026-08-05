@@ -100,31 +100,31 @@
                     "type": "CallExpression",
                     "name": "error",
                     "source": "unexpected end of input",
-                    "target": "unexpected end of input"
+                    "target": "意外的输入结束"
                 },
                 {
                     "type": "CallExpression",
                     "name": "error",
                     "source": "Unclosed comment",
-                    "target": "Unclosed comment"
+                    "target": "未闭合的注释"
                 },
                 {
                     "type": "CallExpression",
                     "name": "error",
                     "source": "invalid doc source",
-                    "target": "invalid doc source"
+                    "target": "无效的文档源"
                 },
                 {
                     "type": "CallExpression",
                     "name": "error",
                     "source": "Office Reader could not save plugin data",
-                    "target": "Office Reader could not save plugin data"
+                    "target": "Office Reader 无法保存插件数据"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "body",
                     "source": "This plugin renders .docx files directly in Obsidian. The older .doc format is a different binary Word format, so it cannot be rendered safely here.",
-                    "target": "This plugin renders .docx files directly in Obsidian. The older .doc format is a different binary Word format, so it cannot be rendered safely here."
+                    "target": "此插件可直接在 Obsidian 中渲染 .docx 文件。旧版 .doc 格式是另一种二进制 Word 格式，无法在此安全渲染。"
                 },
                 {
                     "type": "ObjectProperty",
@@ -136,7 +136,7 @@
                     "type": "ObjectProperty",
                     "name": "body",
                     "source": "Binary .xls files cannot be rendered safely inside Obsidian.",
-                    "target": "Binary .xls files cannot be rendered safely inside Obsidian."
+                    "target": "二进制 .xls 文件无法在 Obsidian 内安全渲染。"
                 },
                 {
                     "type": "ObjectProperty",
@@ -256,7 +256,7 @@
                     "type": "ObjectProperty",
                     "name": "empty",
                     "source": "No speaker notes for this slide.",
-                    "target": "No speaker notes for this slide."
+                    "target": "此幻灯片没有演讲者备注。"
                 },
                 {
                     "type": "ObjectProperty",
@@ -268,7 +268,7 @@
                     "type": "ObjectProperty",
                     "name": "empty",
                     "source": "No headings found",
-                    "target": "No headings found"
+                    "target": "未找到标题"
                 },
                 {
                     "type": "ObjectProperty",
@@ -292,13 +292,13 @@
                     "type": "ObjectProperty",
                     "name": "title",
                     "source": "Slides",
-                    "target": "Slides"
+                    "target": "幻灯片"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "title",
                     "source": "Speaker notes",
-                    "target": "Speaker notes"
+                    "target": "演讲者备注"
                 },
                 {
                     "type": "ObjectProperty",
@@ -316,13 +316,13 @@
                     "type": "ObjectProperty",
                     "name": "title",
                     "source": "Outline",
-                    "target": "Outline"
+                    "target": "大纲"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "title",
                     "source": "Legacy .doc file",
-                    "target": "Legacy .doc file"
+                    "target": "旧版 .doc 文件"
                 },
                 {
                     "type": "ObjectProperty",
@@ -340,7 +340,7 @@
                     "type": "ObjectProperty",
                     "name": "title",
                     "source": "Legacy Excel workbook",
-                    "target": "Legacy Excel workbook"
+                    "target": "旧版 Excel 工作簿"
                 },
                 {
                     "type": "ObjectProperty",

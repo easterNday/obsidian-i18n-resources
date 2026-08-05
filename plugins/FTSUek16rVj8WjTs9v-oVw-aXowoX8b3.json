@@ -448,7 +448,7 @@
                     "type": "NewExpression",
                     "name": "Notice",
                     "source": "在当前行中找到多个相同的图像链接,请手动缩放!",
-                    "target": "在当前行中找到多个相同的图像链接,请手动缩放!"
+                    "target": "在当前行中找到多个相同的图像链接，请手动缩放！"
                 },
                 {
                     "type": "NewExpression",

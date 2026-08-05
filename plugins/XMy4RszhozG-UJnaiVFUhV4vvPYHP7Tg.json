@@ -22,37 +22,37 @@
                     "type": "CallExpression",
                     "name": "addOption",
                     "source": "Only filename",
-                    "target": "Only filename"
+                    "target": "仅文件名"
                 },
                 {
                     "type": "CallExpression",
                     "name": "addOption",
                     "source": "Relative to note",
-                    "target": "Relative to note"
+                    "target": "相对于笔记"
                 },
                 {
                     "type": "CallExpression",
                     "name": "addOption",
                     "source": "Full path",
-                    "target": "Full path"
+                    "target": "完整路径"
                 },
                 {
                     "type": "CallExpression",
                     "name": "addOption",
                     "source": "Next to note in the folder specified below",
-                    "target": "Next to note in the folder specified below"
+                    "target": "位于下方指定文件夹中笔记旁"
                 },
                 {
                     "type": "CallExpression",
                     "name": "addOption",
                     "source": "In the root folder specified below",
-                    "target": "In the root folder specified below"
+                    "target": "位于下方指定根文件夹中"
                 },
                 {
                     "type": "CallExpression",
                     "name": "addOption",
                     "source": "Copy Obsidian settings",
-                    "target": "Copy Obsidian settings"
+                    "target": "复制 Obsidian 设置"
                 },
                 {
                     "type": "CallExpression",
@@ -70,451 +70,451 @@
                     "type": "CallExpression",
                     "name": "error",
                     "source": "Triyng to enqueue item with attempts < 1",
-                    "target": "Triyng to enqueue item with attempts < 1"
+                    "target": "尝试将尝试次数小于 1 的项目加入队列"
                 },
                 {
                     "type": "CallExpression",
                     "name": "log",
                     "source": "Excluded folders regex:",
-                    "target": "Excluded folders regex:"
+                    "target": "排除文件夹正则表达式："
                 },
                 {
                     "type": "CallExpression",
                     "name": "setDesc",
                     "source": "Show notifications when pages were processed.",
-                    "target": "Show notifications when pages were processed."
+                    "target": "页面处理完成后显示通知。"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setDesc",
                     "source": "Do not show additional commands in command palette. Reload the plugin in settings to take effect (turn off/on).",
-                    "target": "Do not show additional commands in command palette. Reload the plugin in settings to take effect (turn off/on)."
+                    "target": "不在命令面板中显示额外命令。请在设置中重新加载插件以生效（关闭/开启）。"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setDesc",
                     "source": "Process notes on create/copy/paste.",
-                    "target": "Process notes on create/copy/paste."
+                    "target": "在创建/复制/粘贴时处理笔记。"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setDesc",
                     "source": "Interval in seconds for processing update. It takes some time to reveal changed content of a note to plugins.",
-                    "target": "Interval in seconds for processing update. It takes some time to reveal changed content of a note to plugins."
+                    "target": "处理更新的间隔秒数。插件需要一定时间才能感知到笔记内容的变化。"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setDesc",
                     "source": "If an error occurs during downloading (network etc.) try to re-download several times.",
-                    "target": "If an error occurs during downloading (network etc.) try to re-download several times."
+                    "target": "如果下载过程中发生错误（如网络问题等），将尝试多次重新下载。"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setDesc",
                     "source": "Process all new created/cloud-synced files with corresponding extensions.",
-                    "target": "Process all new created/cloud-synced files with corresponding extensions."
+                    "target": "处理所有新创建/云同步的具有相应扩展名的文件。"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setDesc",
                     "source": "The plugin will also move all attachments from obsidian default folder to plugin folder.",
-                    "target": "The plugin will also move all attachments from obsidian default folder to plugin folder."
+                    "target": "插件还将把所有附件从 Obsidian 默认文件夹移动到插件文件夹。"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setDesc",
                     "source": "The plugin will use MD5 when renaming all new attachments.",
-                    "target": "The plugin will use MD5 when renaming all new attachments."
+                    "target": "插件在重命名所有新附件时将使用 MD5。"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setDesc",
                     "source": "Download unknown filetypes and save them with .unknown extension.",
-                    "target": "Download unknown filetypes and save them with .unknown extension."
+                    "target": "下载未知文件类型，并以 .unknown 扩展名保存。"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setDesc",
                     "source": "Compress all downloaded images. May reduce file size by several times, but can also affect performance.",
-                    "target": "Compress all downloaded images. May reduce file size by several times, but can also affect performance."
+                    "target": "压缩所有已下载的图片。可能将文件大小减少数倍，但也可能影响性能。"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setDesc",
                     "source": "Compress all pasted images. May reduce file size by several times, but can also affect performance.",
-                    "target": "Compress all pasted images. May reduce file size by several times, but can also affect performance."
+                    "target": "压缩所有已粘贴的图片。可能将文件大小减少数倍，但也可能影响性能。"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setDesc",
                     "source": "Select image compression type. Keep in mind that webp format has image size limitations.",
-                    "target": "Select image compression type. Keep in mind that webp format has image size limitations."
+                    "target": "选择图片压缩类型。请注意，webp 格式存在图片大小限制。"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setDesc",
                     "source": "Excluded folders. New files in these folders will not be processed automatically.",
-                    "target": "Excluded folders. New files in these folders will not be processed automatically."
+                    "target": "排除的文件夹。这些文件夹中的新文件将不会被自动处理。"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setDesc",
                     "source": "Image quality selection (30 to 100).",
-                    "target": "Image quality selection (30 to 100)."
+                    "target": "图片质量选择（30 至 100）。"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setDesc",
                     "source": "Do not download files with size less than this value. Set 0 for no limit.",
-                    "target": "Do not download files with size less than this value. Set 0 for no limit."
+                    "target": "不下载小于此值的文件。设置为 0 表示无限制。"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setDesc",
                     "source": "The plugin will not download attachments with these extensions.",
-                    "target": "The plugin will not download attachments with these extensions."
+                    "target": "插件将不会下载具有这些扩展名的附件。"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setDesc",
                     "source": "The plugin will not create an Obsidian attachments folder. This may cause the plugin to behave incorrectly. ",
-                    "target": "The plugin will not create an Obsidian attachments folder. This may cause the plugin to behave incorrectly. "
+                    "target": "插件将不会创建 Obsidian 附件文件夹。这可能导致插件行为异常。"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setDesc",
                     "source": "Add media links captions to converted tags.",
-                    "target": "Add media links captions to converted tags."
+                    "target": "为转换后的标签添加媒体链接标题。"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setDesc",
                     "source": "Add [[original filename]] or [original filename](link to attachment) after replaced tag (only for file:// protocol or dropped/pasted files ).",
-                    "target": "Add [[original filename]] or [original filename](link to attachment) after replaced tag (only for file:// protocol or dropped/pasted files )."
+                    "target": "在替换后的标签后添加 [[原始文件名]] 或 [原始文件名](附件链接)（仅适用于 file:// 协议或拖放/粘贴的文件）。"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setDesc",
                     "source": "Include only files with extensions only matching this pattern. Example: md|canvas",
-                    "target": "Include only files with extensions only matching this pattern. Example: md|canvas"
+                    "target": "仅包含扩展名与此模式匹配的文件。示例：md|canvas"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setDesc",
                     "source": "Do not move orphaned files into the garbage can.",
-                    "target": "Do not move orphaned files into the garbage can."
+                    "target": "不要将孤立文件移入回收站。"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setDesc",
                     "source": "Select whether to write full paths in tags or not.",
-                    "target": "Select whether to write full paths in tags or not."
+                    "target": "选择是否在标签中写入完整路径。"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setDesc",
                     "source": "Date format for ${date} variable. E.g.                  | MMMM Do YYYY, h:mm:ss a (March 20th 2024, 10:54:46 am)                  | dddd  (Wednesday)                 | MMM Do YY  (Mar 20th 24)",
-                    "target": "Date format for ${date} variable. E.g.                  | MMMM Do YYYY, h:mm:ss a (March 20th 2024, 10:54:46 am)                  | dddd  (Wednesday)                 | MMM Do YY  (Mar 20th 24)"
+                    "target": "${date} 变量的日期格式。例如：                  | MMMM Do YYYY, h:mm:ss a（2024年3月20日，上午10:54:46）                  | dddd（星期三）                 | MMM Do YY（3月20日24年）"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setDesc",
                     "source": "Select where all new attachments will be saved.\nYou can use templates e.g. _resouces/${date}/${notename}",
-                    "target": "Select where all new attachments will be saved.\nYou can use templates e.g. _resouces/${date}/${notename}"
+                    "target": "选择所有新附件的保存位置。\n您可以使用模板，例如 _resouces/${date}/${notename}"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setDesc",
                     "source": "Rename or move this folder to the obsidian or system garbage can when the associated note is deleted/renamed/moved.                   This setting takes effect only if the path contains ${notename} template at the end                  and the options 'Next to note in the folder specified below' / 'Relative to note' are selected.                  Use this setting at your own risk.",
-                    "target": "Rename or move this folder to the obsidian or system garbage can when the associated note is deleted/renamed/moved.                   This setting takes effect only if the path contains ${notename} template at the end                  and the options 'Next to note in the folder specified below' / 'Relative to note' are selected.                  Use this setting at your own risk."
+                    "target": "当关联笔记被删除、重命名或移动时，将此文件夹重命名或移动到 Obsidian 或系统回收站。                   此设置仅在路径末尾包含 ${notename} 模板                  且选择了“指定下方文件夹中的笔记旁”/“相对于笔记”选项时生效。                  请自行承担使用此设置的风险。"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setDesc",
                     "source": "Folder to keep all downloaded media files.",
-                    "target": "Folder to keep all downloaded media files."
+                    "target": "用于保存所有已下载媒体文件的文件夹。"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setDesc",
                     "source": "Enable debug output to console.",
-                    "target": "Enable debug output to console."
+                    "target": "启用控制台调试输出。"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setName",
                     "source": "Show notifications",
-                    "target": "Show notifications"
+                    "target": "显示通知"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setName",
                     "source": "Disable additional commands",
-                    "target": "Disable additional commands"
+                    "target": "禁用附加命令"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setName",
                     "source": "Automatic processing",
-                    "target": "Automatic processing"
+                    "target": "自动处理"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setName",
                     "source": "Automatic processing interval",
-                    "target": "Automatic processing interval"
+                    "target": "自动处理间隔"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setName",
                     "source": "Number of retries for every single attachment",
-                    "target": "Number of retries for every single attachment"
+                    "target": "每个附件的重试次数"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setName",
                     "source": "Process all new markdown files",
-                    "target": "Process all new markdown files"
+                    "target": "处理所有新的 Markdown 文件"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setName",
                     "source": "Process all new attachments",
-                    "target": "Process all new attachments"
+                    "target": "处理所有新的附件"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setName",
                     "source": "Use MD5 for new attachments (Pasted images and files)",
-                    "target": "Use MD5 for new attachments (Pasted images and files)"
+                    "target": "对新附件使用 MD5（粘贴的图片和文件）"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setName",
                     "source": "Download unknown filetypes",
-                    "target": "Download unknown filetypes"
+                    "target": "下载未知文件类型"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setName",
                     "source": "Compress images (Web Images)",
-                    "target": "Compress images (Web Images)"
+                    "target": "压缩图片（网络图片）"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setName",
                     "source": "Compress images (Pasted Images)",
-                    "target": "Compress images (Pasted Images)"
+                    "target": "压缩图片（粘贴的图片）"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setName",
                     "source": "Compression type",
-                    "target": "Compression type"
+                    "target": "压缩类型"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setName",
                     "source": "Excluded folders",
-                    "target": "Excluded folders"
+                    "target": "排除的文件夹"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setName",
                     "source": "Image Quality",
-                    "target": "Image Quality"
+                    "target": "图像质量"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setName",
                     "source": "File size lower limit in Kb",
-                    "target": "File size lower limit in Kb"
+                    "target": "文件大小下限（KB）"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setName",
                     "source": "Exclusions",
-                    "target": "Exclusions"
+                    "target": "排除项"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setName",
                     "source": "Do not create Obsidian attachment folder (For compatibility with other plugins)",
-                    "target": "Do not create Obsidian attachment folder (For compatibility with other plugins)"
+                    "target": "不创建 Obsidian 附件文件夹（为兼容其他插件）"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setName",
                     "source": "Preserve link captions",
-                    "target": "Preserve link captions"
+                    "target": "保留链接标题"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setName",
                     "source": "Add original filename or 'Open file' tag",
-                    "target": "Add original filename or 'Open file' tag"
+                    "target": "添加原始文件名或“打开文件”标签"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setName",
                     "source": "Include pattern",
-                    "target": "Include pattern"
+                    "target": "包含模式"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setName",
                     "source": "Remove files completely",
-                    "target": "Remove files completely"
+                    "target": "彻底删除文件"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setName",
                     "source": "How to write paths in tags",
-                    "target": "How to write paths in tags"
+                    "target": "标签中路径的书写方式"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setName",
                     "source": "Date format",
-                    "target": "Date format"
+                    "target": "日期格式"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setName",
                     "source": "Folder to save new attachments",
-                    "target": "Folder to save new attachments"
+                    "target": "新附件保存文件夹"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setName",
                     "source": "Move/delete/rename media folder",
-                    "target": "Move/delete/rename media folder"
+                    "target": "移动/删除/重命名媒体文件夹"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setName",
                     "source": "Media folder",
-                    "target": "Media folder"
+                    "target": "媒体文件夹"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setName",
                     "source": "Debug",
-                    "target": "Debug"
+                    "target": "调试"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setPlaceholder",
                     "source": "Enter the full path in new lines, e.g. RootFolder/Subfolder.",
-                    "target": "Enter the full path in new lines, e.g. RootFolder/Subfolder."
+                    "target": "请按行输入完整路径，例如：RootFolder/Subfolder。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Anno Domini",
-                    "target": "Anno Domini"
+                    "target": "公元"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Before Christ",
-                    "target": "Before Christ"
+                    "target": "公元前"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Localize attachments for the current note (plugin folder)",
-                    "target": "Localize attachments for the current note (plugin folder)"
+                    "target": "本地化当前笔记的附件（插件文件夹）"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Localize attachments for the current note (Obsidian folder)",
-                    "target": "Localize attachments for the current note (Obsidian folder)"
+                    "target": "本地化当前笔记的附件（Obsidian 文件夹）"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Set the first found # header as a note name.",
-                    "target": "Set the first found # header as a note name."
+                    "target": "将找到的第一个 # 标题设置为笔记名称。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Localize attachments for all your notes (plugin folder)",
-                    "target": "Localize attachments for all your notes (plugin folder)"
+                    "target": "本地化所有笔记的附件（插件文件夹）"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Convert selection to URI",
-                    "target": "Convert selection to URI"
+                    "target": "将所选内容转换为 URI"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Convert selection from html to markdown",
-                    "target": "Convert selection from html to markdown"
+                    "target": "将所选内容从 HTML 转换为 Markdown"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Remove all orphaned attachments (Obsidian folder)",
-                    "target": "Remove all orphaned attachments (Obsidian folder)"
+                    "target": "删除所有孤立附件（Obsidian 文件夹）"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Remove all orphaned attachments (Plugin folder)",
-                    "target": "Remove all orphaned attachments (Plugin folder)"
+                    "target": "删除所有孤立附件（插件文件夹）"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "text",
                     "source": "Interface settings",
-                    "target": "Interface settings"
+                    "target": "界面设置"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "text",
                     "source": "Processing settings",
-                    "target": "Processing settings"
+                    "target": "处理设置"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "text",
                     "source": "Note settings",
-                    "target": "Note settings"
+                    "target": "笔记设置"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "text",
                     "source": "Orphaned attachments",
-                    "target": "Orphaned attachments"
+                    "target": "孤立附件"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "text",
                     "source": "Media folder settings",
-                    "target": "Media folder settings"
+                    "target": "媒体文件夹设置"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "text",
                     "source": "Troubleshooting",
-                    "target": "Troubleshooting"
+                    "target": "故障排除"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "text",
                     "source": "Cancel",
-                    "target": "Cancel"
+                    "target": "取消"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "text",
                     "source": "Confirm",
-                    "target": "Confirm"
+                    "target": "确认"
                 }
             ],
             "regex": [

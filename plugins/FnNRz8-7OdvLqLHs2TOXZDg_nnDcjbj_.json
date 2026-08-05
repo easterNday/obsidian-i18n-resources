@@ -16,43 +16,43 @@
                     "type": "AssignmentExpression",
                     "name": "textContent",
                     "source": "alias",
-                    "target": "alias"
+                    "target": "别名"
                 },
                 {
                     "type": "AssignmentExpression",
                     "name": "textContent",
                     "source": "unresolved",
-                    "target": "unresolved"
+                    "target": "未解析"
                 },
                 {
                     "type": "AssignmentExpression",
                     "name": "textContent",
                     "source": " (optional)",
-                    "target": " (optional)"
+                    "target": "（可选）"
                 },
                 {
                     "type": "AssignmentExpression",
                     "name": "textContent",
                     "source": "Done",
-                    "target": "Done"
+                    "target": "完成"
                 },
                 {
                     "type": "AssignmentExpression",
                     "name": "textContent",
                     "source": "Open file command settings",
-                    "target": "Open file command settings"
+                    "target": "打开文件命令设置"
                 },
                 {
                     "type": "CallExpression",
                     "name": "addOption",
                     "source": "Skip (leave empty)",
-                    "target": "Skip (leave empty)"
+                    "target": "跳过（留空）"
                 },
                 {
                     "type": "CallExpression",
                     "name": "addOption",
                     "source": "horizontal",
-                    "target": "horizontal"
+                    "target": "水平"
                 },
                 {
                     "type": "CallExpression",
@@ -64,7 +64,7 @@
                     "type": "CallExpression",
                     "name": "addOption",
                     "source": "vertical",
-                    "target": "vertical"
+                    "target": "垂直"
                 },
                 {
                     "type": "CallExpression",
@@ -118,19 +118,19 @@
                     "type": "CallExpression",
                     "name": "addOption",
                     "source": "Paste",
-                    "target": "Paste"
+                    "target": "粘贴"
                 },
                 {
                     "type": "CallExpression",
                     "name": "addOption",
                     "source": "Cut",
-                    "target": "Cut"
+                    "target": "剪切"
                 },
                 {
                     "type": "CallExpression",
                     "name": "addOption",
                     "source": "Copy",
-                    "target": "Copy"
+                    "target": "复制"
                 },
                 {
                     "type": "CallExpression",
@@ -196,7 +196,7 @@
                     "type": "CallExpression",
                     "name": "addOption",
                     "source": "Text",
-                    "target": "Text"
+                    "target": "文本"
                 },
                 {
                     "type": "CallExpression",
@@ -226,7 +226,7 @@
                     "type": "CallExpression",
                     "name": "addOption",
                     "source": "add",
-                    "target": "add"
+                    "target": "添加"
                 },
                 {
                     "type": "CallExpression",
@@ -238,7 +238,7 @@
                     "type": "CallExpression",
                     "name": "addOption",
                     "source": "replace",
-                    "target": "replace"
+                    "target": "替换"
                 },
                 {
                     "type": "CallExpression",
@@ -280,7 +280,7 @@
                     "type": "CallExpression",
                     "name": "addOption",
                     "source": "Provider models endpoint (requires API key)",
-                    "target": "Provider models endpoint (requires API key)"
+                    "target": "提供商模型端点（需要 API 密钥）"
                 },
                 {
                     "type": "CallExpression",
@@ -292,7 +292,7 @@
                     "type": "CallExpression",
                     "name": "addOption",
                     "source": "自动（尝试 provider，回退到 models.dev）",
-                    "target": "自动（尝试 provider，回退到 models.dev）"
+                    "target": "自动（尝试提供商，回退到 models.dev）"
                 },
                 {
                     "type": "CallExpression",
@@ -304,7 +304,7 @@
                     "type": "CallExpression",
                     "name": "addOption",
                     "source": "Destructive tools only (recommended)",
-                    "target": "Destructive tools only (recommended)"
+                    "target": "仅限破坏性工具（推荐）"
                 },
                 {
                     "type": "CallExpression",
@@ -316,61 +316,61 @@
                     "type": "CallExpression",
                     "name": "addOption",
                     "source": "Always confirm every tool",
-                    "target": "Always confirm every tool"
+                    "target": "始终确认每个工具"
                 },
                 {
                     "type": "CallExpression",
                     "name": "addOption",
                     "source": "never",
-                    "target": "never"
+                    "target": "从不"
                 },
                 {
                     "type": "CallExpression",
                     "name": "addOption",
                     "source": "Never (use each tool's own setting)",
-                    "target": "Never (use each tool's own setting)"
+                    "target": "从不（使用各工具自身的设置）"
                 },
                 {
                     "type": "CallExpression",
                     "name": "createEl",
                     "source": "button",
-                    "target": "button"
+                    "target": "按钮"
                 },
                 {
                     "type": "CallExpression",
                     "name": "createEl",
                     "source": "label",
-                    "target": "label"
+                    "target": "标签"
                 },
                 {
                     "type": "CallExpression",
                     "name": "createEl",
                     "source": "input",
-                    "target": "input"
+                    "target": "输入"
                 },
                 {
                     "type": "CallExpression",
                     "name": "createEl",
                     "source": "div",
-                    "target": "div"
+                    "target": "分区"
                 },
                 {
                     "type": "CallExpression",
                     "name": "createEl",
                     "source": "details",
-                    "target": "details"
+                    "target": "详情"
                 },
                 {
                     "type": "CallExpression",
                     "name": "createEl",
                     "source": "summary",
-                    "target": "summary"
+                    "target": "摘要"
                 },
                 {
                     "type": "CallExpression",
                     "name": "createEl",
                     "source": "kbd",
-                    "target": "kbd"
+                    "target": "键盘"
                 },
                 {
                     "type": "CallExpression",
@@ -388,91 +388,91 @@
                     "type": "CallExpression",
                     "name": "setButtonText",
                     "source": "No",
-                    "target": "No"
+                    "target": "否"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setButtonText",
                     "source": "Yes",
-                    "target": "Yes"
+                    "target": "是"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setButtonText",
                     "source": "Add",
-                    "target": "Add"
+                    "target": "添加"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setButtonText",
                     "source": "Done",
-                    "target": "Done"
+                    "target": "完成"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setButtonText",
                     "source": "Cancel",
-                    "target": "Cancel"
+                    "target": "取消"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setButtonText",
                     "source": "Skip",
-                    "target": "Skip"
+                    "target": "跳过"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setButtonText",
                     "source": "Abort run",
-                    "target": "Abort run"
+                    "target": "中止运行"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setButtonText",
                     "source": "Deny",
-                    "target": "Deny"
+                    "target": "拒绝"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setButtonText",
                     "source": "Approve all this run",
-                    "target": "Approve all this run"
+                    "target": "批准本次运行的全部内容"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setButtonText",
                     "source": "Approve",
-                    "target": "Approve"
+                    "target": "批准"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setButtonText",
                     "source": "Submit",
-                    "target": "Submit"
+                    "target": "提交"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setButtonText",
                     "source": "OK",
-                    "target": "OK"
+                    "target": "确定"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setButtonText",
                     "source": "Save",
-                    "target": "Save"
+                    "target": "保存"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setButtonText",
                     "source": "Browse",
-                    "target": "Browse"
+                    "target": "浏览"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setButtonText",
                     "source": "Close",
-                    "target": "Close"
+                    "target": "关闭"
                 },
                 {
                     "type": "CallExpression",
@@ -484,7 +484,7 @@
                     "type": "CallExpression",
                     "name": "setButtonText",
                     "source": "Connect",
-                    "target": "Connect"
+                    "target": "连接"
                 },
                 {
                     "type": "CallExpression",
@@ -496,19 +496,19 @@
                     "type": "CallExpression",
                     "name": "setButtonText",
                     "source": "Add provider",
-                    "target": "Add provider"
+                    "target": "添加提供商"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setButtonText",
                     "source": "Edit",
-                    "target": "Edit"
+                    "target": "编辑"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setButtonText",
                     "source": "Add model",
-                    "target": "Add model"
+                    "target": "添加模型"
                 },
                 {
                     "type": "CallExpression",
@@ -526,7 +526,7 @@
                     "type": "CallExpression",
                     "name": "setButtonText",
                     "source": "Edit providers",
-                    "target": "Edit providers"
+                    "target": "编辑提供商"
                 },
                 {
                     "type": "CallExpression",
@@ -550,7 +550,7 @@
                     "type": "CallExpression",
                     "name": "setDesc",
                     "source": "Enabling this will have the assistant use the prompt template you specify. If disable, the assistant will ask you for a prompt template to use.",
-                    "target": "Enabling this will have the assistant use the prompt template you specify. If disable, the assistant will ask you for a prompt template to use."
+                    "target": "启用此选项后，助手将使用您指定的提示模板。如果禁用，助手将询问您要使用的提示模板。"
                 },
                 {
                     "type": "CallExpression",
@@ -568,13 +568,13 @@
                     "type": "CallExpression",
                     "name": "setDesc",
                     "source": "The system prompt for the AI Assistant",
-                    "target": "The system prompt for the AI Assistant"
+                    "target": "AI 助手的系统提示词"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setDesc",
                     "source": "Sampling settings such as temperature and top p. Untouched settings use the provider's defaults.",
-                    "target": "Sampling settings such as temperature and top p. Untouched settings use the provider's defaults."
+                    "target": "采样设置，如温度和 top p。未修改的设置将使用提供商的默认值。"
                 },
                 {
                     "type": "CallExpression",
@@ -616,7 +616,7 @@
                     "type": "CallExpression",
                     "name": "setDesc",
                     "source": "Add a .js file or a note with a ```js code block - type the name or click Browse",
-                    "target": "Add a .js file or a note with a ```js code block - type the name or click Browse"
+                    "target": "添加一个 .js 文件或包含 ```js 代码块的笔记 - 输入名称或点击“浏览”"
                 },
                 {
                     "type": "CallExpression",
@@ -664,13 +664,13 @@
                     "type": "CallExpression",
                     "name": "setDesc",
                     "source": "Vault-relative path to a .js file or a note with a ```js code block.",
-                    "target": "Vault-relative path to a .js file or a note with a ```js code block."
+                    "target": "指向 .js 文件或包含 ```js 代码块的笔记的 Vault 相对路径。"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setDesc",
                     "source": "Optional export or member to call (use :: to access nested members).",
-                    "target": "Optional export or member to call (use :: to access nested members)."
+                    "target": "要调用的可选导出或成员（使用 :: 访问嵌套成员）。"
                 },
                 {
                     "type": "CallExpression",
@@ -682,7 +682,7 @@
                     "type": "CallExpression",
                     "name": "setDesc",
                     "source": "Shown in the choice picker search box when this folder opens. Leave blank to use the folder name.",
-                    "target": "Shown in the choice picker search box when this folder opens. Leave blank to use the folder name."
+                    "target": "当此文件夹打开时，显示在选项选择器搜索框中。留空以使用文件夹名称。"
                 },
                 {
                     "type": "CallExpression",
@@ -718,7 +718,7 @@
                     "type": "CallExpression",
                     "name": "setDesc",
                     "source": "The request format this provider expects. Auto-detect recognizes the official Anthropic and Gemini endpoints and treats everything else as OpenAI-compatible; pick a type explicitly for a proxy or custom endpoint.",
-                    "target": "The request format this provider expects. Auto-detect recognizes the official Anthropic and Gemini endpoints and treats everything else as OpenAI-compatible; pick a type explicitly for a proxy or custom endpoint."
+                    "target": "此提供商期望的请求格式。自动检测可识别官方 Anthropic 和 Gemini 端点，并将其他所有内容视为 OpenAI 兼容；对于代理或自定义端点，请显式选择类型。"
                 },
                 {
                     "type": "CallExpression",
@@ -736,7 +736,7 @@
                     "type": "CallExpression",
                     "name": "setDesc",
                     "source": "Path to your folder with prompt templates",
-                    "target": "Path to your folder with prompt templates"
+                    "target": "提示模板所在文件夹的路径"
                 },
                 {
                     "type": "CallExpression",
@@ -748,31 +748,31 @@
                     "type": "CallExpression",
                     "name": "setDesc",
                     "source": "When an AI agent runs script-defined or built-in tools, ask before executing. 'Destructive only' confirms tools not marked read-only; 'Always' confirms every tool; 'Never' defers to each tool's own setting. A tool that requires approval is always confirmed regardless.",
-                    "target": "When an AI agent runs script-defined or built-in tools, ask before executing. 'Destructive only' confirms tools not marked read-only; 'Always' confirms every tool; 'Never' defers to each tool's own setting. A tool that requires approval is always confirmed regardless."
+                    "target": "当 AI 代理运行脚本定义或内置工具时，在执行前进行询问。'仅破坏性操作' 会确认未标记为只读的工具；'始终' 会确认每个工具；'从不' 则遵循每个工具自身的设置。需要批准的工具始终会被确认，无论设置如何。"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setDesc",
                     "source": "The default system prompt for the AI Assistant",
-                    "target": "The default system prompt for the AI Assistant"
+                    "target": "AI 助手的默认系统提示词"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setName",
                     "source": "Add a custom value",
-                    "target": "Add a custom value"
+                    "target": "添加自定义值"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setName",
                     "source": "Prompt template",
-                    "target": "Prompt template"
+                    "target": "提示模板"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setName",
                     "source": "Model",
-                    "target": "Model"
+                    "target": "模型"
                 },
                 {
                     "type": "CallExpression",
@@ -784,7 +784,7 @@
                     "type": "CallExpression",
                     "name": "setName",
                     "source": "System prompt",
-                    "target": "System prompt"
+                    "target": "系统提示词"
                 },
                 {
                     "type": "CallExpression",
@@ -832,13 +832,13 @@
                     "type": "CallExpression",
                     "name": "setName",
                     "source": "User scripts",
-                    "target": "User scripts"
+                    "target": "用户脚本"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setName",
                     "source": "Choices",
-                    "target": "Choices"
+                    "target": "选择"
                 },
                 {
                     "type": "CallExpression",
@@ -856,7 +856,7 @@
                     "type": "CallExpression",
                     "name": "setName",
                     "source": "Operator",
-                    "target": "Operator"
+                    "target": "运算符"
                 },
                 {
                     "type": "CallExpression",
@@ -886,7 +886,7 @@
                     "type": "CallExpression",
                     "name": "setName",
                     "source": "Icon",
-                    "target": "Icon"
+                    "target": "图标"
                 },
                 {
                     "type": "CallExpression",
@@ -898,19 +898,19 @@
                     "type": "CallExpression",
                     "name": "setName",
                     "source": "Name",
-                    "target": "Name"
+                    "target": "名称"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setName",
                     "source": "Placeholder",
-                    "target": "Placeholder"
+                    "target": "占位符"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setName",
                     "source": "Search",
-                    "target": "Search"
+                    "target": "搜索"
                 },
                 {
                     "type": "CallExpression",
@@ -922,7 +922,7 @@
                     "type": "CallExpression",
                     "name": "setName",
                     "source": "API key",
-                    "target": "API key"
+                    "target": "API 密钥"
                 },
                 {
                     "type": "CallExpression",
@@ -934,19 +934,19 @@
                     "type": "CallExpression",
                     "name": "setName",
                     "source": "Providers",
-                    "target": "Providers"
+                    "target": "提供商"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setName",
                     "source": "Endpoint",
-                    "target": "Endpoint"
+                    "target": "端点"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setName",
                     "source": "Provider type",
-                    "target": "Provider type"
+                    "target": "提供商类型"
                 },
                 {
                     "type": "CallExpression",
@@ -958,7 +958,7 @@
                     "type": "CallExpression",
                     "name": "setName",
                     "source": "Add model",
-                    "target": "Add model"
+                    "target": "添加模型"
                 },
                 {
                     "type": "CallExpression",
@@ -976,37 +976,37 @@
                     "type": "CallExpression",
                     "name": "setName",
                     "source": "Default model",
-                    "target": "Default model"
+                    "target": "默认模型"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setName",
                     "source": "Prompt template folder path",
-                    "target": "Prompt template folder path"
+                    "target": "提示模板文件夹路径"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setName",
                     "source": "Show assistant",
-                    "target": "Show assistant"
+                    "target": "显示助手"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setName",
                     "source": "Confirm AI tool calls",
-                    "target": "Confirm AI tool calls"
+                    "target": "确认AI工具调用"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setName",
                     "source": "Default system prompt",
-                    "target": "Default system prompt"
+                    "target": "默认系统提示词"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setPlaceholder",
                     "source": "Not in the list…",
-                    "target": "Not in the list…"
+                    "target": "不在列表中…"
                 },
                 {
                     "type": "CallExpression",
@@ -1024,7 +1024,7 @@
                     "type": "CallExpression",
                     "name": "setPlaceholder",
                     "source": "Choice",
-                    "target": "Choice"
+                    "target": "选择"
                 },
                 {
                     "type": "CallExpression",
@@ -1042,19 +1042,19 @@
                     "type": "CallExpression",
                     "name": "setPlaceholder",
                     "source": "default",
-                    "target": "default"
+                    "target": "默认"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setPlaceholder",
                     "source": "Defaults to the folder name",
-                    "target": "Defaults to the folder name"
+                    "target": "默认为文件夹名称"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setPlaceholder",
                     "source": "Filter by name",
-                    "target": "Filter by name"
+                    "target": "按名称筛选"
                 },
                 {
                     "type": "CallExpression",
@@ -1066,37 +1066,37 @@
                     "type": "CallExpression",
                     "name": "setText",
                     "source": "Edit folder",
-                    "target": "Edit folder"
+                    "target": "编辑文件夹"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setTitle",
                     "source": "Rename",
-                    "target": "Rename"
+                    "target": "重命名"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setTitle",
                     "source": "Configure",
-                    "target": "Configure"
+                    "target": "配置"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setTitle",
                     "source": "Duplicate",
-                    "target": "Duplicate"
+                    "target": "复制"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setTitle",
                     "source": "Delete",
-                    "target": "Delete"
+                    "target": "删除"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setTitle",
                     "source": "Move to: (root)",
-                    "target": "Move to: (root)"
+                    "target": "移至：（根目录）"
                 },
                 {
                     "type": "CallExpression",
@@ -1108,43 +1108,43 @@
                     "type": "CallExpression",
                     "name": "setTooltip",
                     "source": "Leave this field empty",
-                    "target": "Leave this field empty"
+                    "target": "将此字段留空"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setTooltip",
                     "source": "Leave empty",
-                    "target": "Leave empty"
+                    "target": "留空"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setTooltip",
                     "source": "Save secret",
-                    "target": "Save secret"
+                    "target": "保存密钥"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setTooltip",
                     "source": "Clear secret",
-                    "target": "Clear secret"
+                    "target": "清除密钥"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setTooltip",
                     "source": "Reset to provider default",
-                    "target": "Reset to provider default"
+                    "target": "重置为提供程序默认值"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setTooltip",
                     "source": "Browse and select a script (.js file or note)",
-                    "target": "Browse and select a script (.js file or note)"
+                    "target": "浏览并选择脚本（.js 文件或笔记）"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setTooltip",
                     "source": "Add open file command",
-                    "target": "Add open file command"
+                    "target": "添加打开文件命令"
                 },
                 {
                     "type": "CallExpression",
@@ -1168,7 +1168,7 @@
                     "type": "CallExpression",
                     "name": "setTooltip",
                     "source": "Select a script (.js file or note)",
-                    "target": "Select a script (.js file or note)"
+                    "target": "选择脚本（.js 文件或笔记）"
                 },
                 {
                     "type": "CallExpression",
@@ -1186,13 +1186,13 @@
                     "type": "CallExpression",
                     "name": "setTooltip",
                     "source": "QuickAdd documentation",
-                    "target": "QuickAdd documentation"
+                    "target": "QuickAdd 文档"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setTooltip",
                     "source": "Nothing to export yet",
-                    "target": "Nothing to export yet"
+                    "target": "暂无可导出的内容"
                 },
                 {
                     "type": "CallExpression",
@@ -1210,37 +1210,37 @@
                     "type": "CallExpression",
                     "name": "warn",
                     "source": "%c[svelte] derived_inert\n%cReading a derived belonging to a now-destroyed effect may result in stale values\nhttps://svelte.dev/e/derived_inert",
-                    "target": "%c[svelte] derived_inert\n%cReading a derived belonging to a now-destroyed effect may result in stale values\nhttps://svelte.dev/e/derived_inert"
+                    "target": "%c[svelte] derived_inert\n%c读取属于已销毁效果的派生值可能导致过期值\nhttps://svelte.dev/e/derived_inert"
                 },
                 {
                     "type": "CallExpression",
                     "name": "warn",
                     "source": "%c[svelte] lifecycle_double_unmount\n%cTried to unmount a component that was not mounted\nhttps://svelte.dev/e/lifecycle_double_unmount",
-                    "target": "%c[svelte] lifecycle_double_unmount\n%cTried to unmount a component that was not mounted\nhttps://svelte.dev/e/lifecycle_double_unmount"
+                    "target": "%c[svelte] lifecycle_double_unmount\n%c尝试卸载一个未挂载的组件\nhttps://svelte.dev/e/lifecycle_double_unmount"
                 },
                 {
                     "type": "CallExpression",
                     "name": "warn",
                     "source": "%c[svelte] select_multiple_invalid_value\n%cThe `value` property of a `<select multiple>` element should be an array, but it received a non-array value. The selection will be kept as is.\nhttps://svelte.dev/e/select_multiple_invalid_value",
-                    "target": "%c[svelte] select_multiple_invalid_value\n%cThe `value` property of a `<select multiple>` element should be an array, but it received a non-array value. The selection will be kept as is.\nhttps://svelte.dev/e/select_multiple_invalid_value"
+                    "target": "%c[svelte] select_multiple_invalid_value\n%c`<select multiple>` 元素的 `value` 属性应为数组，但收到的是非数组值。选择将保持原样。\nhttps://svelte.dev/e/select_multiple_invalid_value"
                 },
                 {
                     "type": "CallExpression",
                     "name": "warn",
                     "source": "%c[svelte] state_proxy_unmount\n%cTried to unmount a state proxy, rather than a component\nhttps://svelte.dev/e/state_proxy_unmount",
-                    "target": "%c[svelte] state_proxy_unmount\n%cTried to unmount a state proxy, rather than a component\nhttps://svelte.dev/e/state_proxy_unmount"
+                    "target": "%c[svelte] state_proxy_unmount\n%c尝试卸载状态代理，而非组件\nhttps://svelte.dev/e/state_proxy_unmount"
                 },
                 {
                     "type": "CallExpression",
                     "name": "warn",
                     "source": "%c[svelte] svelte_boundary_reset_noop\n%cA `<svelte:boundary>` `reset` function only resets the boundary the first time it is called\nhttps://svelte.dev/e/svelte_boundary_reset_noop",
-                    "target": "%c[svelte] svelte_boundary_reset_noop\n%cA `<svelte:boundary>` `reset` function only resets the boundary the first time it is called\nhttps://svelte.dev/e/svelte_boundary_reset_noop"
+                    "target": "%c[svelte] svelte_boundary_reset_noop\n%c`<svelte:boundary>` 的 `reset` 函数仅在首次调用时重置边界\nhttps://svelte.dev/e/svelte_boundary_reset_noop"
                 },
                 {
                     "type": "CallExpression",
                     "name": "warn",
                     "source": "Failed to hydrate: ",
-                    "target": "Failed to hydrate: "
+                    "target": "水合失败："
                 },
                 {
                     "type": "CallExpression",
@@ -1252,43 +1252,43 @@
                     "type": "NewExpression",
                     "name": "Notice",
                     "source": "QuickAdd: an image is still being saved — paste again in a moment.",
-                    "target": "QuickAdd: an image is still being saved — paste again in a moment."
+                    "target": "QuickAdd：图像仍在保存中——请稍后再次粘贴。"
                 },
                 {
                     "type": "NewExpression",
                     "name": "Notice",
                     "source": "QuickAdd: failed to save pasted image.",
-                    "target": "QuickAdd: failed to save pasted image."
+                    "target": "QuickAdd：保存粘贴的图像失败。"
                 },
                 {
                     "type": "NewExpression",
                     "name": "Notice",
                     "source": "QuickAdd: saved the pasted image but could not insert its link.",
-                    "target": "QuickAdd: saved the pasted image but could not insert its link."
+                    "target": "QuickAdd：已保存粘贴的图像，但无法插入其链接。"
                 },
                 {
                     "type": "NewExpression",
                     "name": "Notice",
                     "source": "Enter a value to add.",
-                    "target": "Enter a value to add."
+                    "target": "输入要添加的值。"
                 },
                 {
                     "type": "NewExpression",
                     "name": "Notice",
                     "source": "QuickAdd: No active markdown note to apply a template to.",
-                    "target": "QuickAdd: No active markdown note to apply a template to."
+                    "target": "快速添加：没有活动的 Markdown 笔记可应用模板。"
                 },
                 {
                     "type": "NewExpression",
                     "name": "Notice",
                     "source": "QuickAdd: Only markdown templates can be applied to a note. Canvas and base templates create their own file types.",
-                    "target": "QuickAdd: Only markdown templates can be applied to a note. Canvas and base templates create their own file types."
+                    "target": "快速添加：只有 Markdown 模板可以应用于笔记。画布模板和基础模板会创建自己的文件类型。"
                 },
                 {
                     "type": "NewExpression",
                     "name": "Notice",
                     "source": "QuickAdd: No Template choices or template files found. Create a Template choice or set the template folder path in settings.",
-                    "target": "QuickAdd: No Template choices or template files found. Create a Template choice or set the template folder path in settings."
+                    "target": "快速添加：未找到模板选项或模板文件。请创建模板选项或在设置中设置模板文件夹路径。"
                 },
                 {
                     "type": "NewExpression",
@@ -1324,49 +1324,49 @@
                     "type": "NewExpression",
                     "name": "Notice",
                     "source": "Paste a secret before saving.",
-                    "target": "Paste a secret before saving."
+                    "target": "保存前请粘贴密钥。"
                 },
                 {
                     "type": "NewExpression",
                     "name": "Notice",
                     "source": "SecretStorage is unavailable. Secret was not saved.",
-                    "target": "SecretStorage is unavailable. Secret was not saved."
+                    "target": "密钥存储不可用。密钥未保存。"
                 },
                 {
                     "type": "NewExpression",
                     "name": "Notice",
                     "source": "Secret saved.",
-                    "target": "Secret saved."
+                    "target": "机密已保存。"
                 },
                 {
                     "type": "NewExpression",
                     "name": "Notice",
                     "source": "SecretStorage is unavailable. Secret was not cleared.",
-                    "target": "SecretStorage is unavailable. Secret was not cleared."
+                    "target": "机密存储不可用。机密未被清除。"
                 },
                 {
                     "type": "NewExpression",
                     "name": "Notice",
                     "source": "Secret cleared.",
-                    "target": "Secret cleared."
+                    "target": "机密已清除。"
                 },
                 {
                     "type": "NewExpression",
                     "name": "Notice",
                     "source": "Could not clear user script secrets. Command was not deleted.",
-                    "target": "Could not clear user script secrets. Command was not deleted."
+                    "target": "无法清除用户脚本机密。命令未被删除。"
                 },
                 {
                     "type": "NewExpression",
                     "name": "Notice",
                     "source": "QuickAdd: Enter a variable name before saving.",
-                    "target": "QuickAdd: Enter a variable name before saving."
+                    "target": "快速添加：保存前请输入变量名称。"
                 },
                 {
                     "type": "NewExpression",
                     "name": "Notice",
                     "source": "QuickAdd: Enter a script path before saving.",
-                    "target": "QuickAdd: Enter a script path before saving."
+                    "target": "快速添加：保存前请输入脚本路径。"
                 },
                 {
                     "type": "NewExpression",
@@ -1390,13 +1390,13 @@
                     "type": "NewExpression",
                     "name": "Notice",
                     "source": "Model name cannot be empty.",
-                    "target": "Model name cannot be empty."
+                    "target": "模型名称不能为空。"
                 },
                 {
                     "type": "NewExpression",
                     "name": "Notice",
                     "source": "Max tokens must be a positive number.",
-                    "target": "Max tokens must be a positive number."
+                    "target": "最大令牌数必须为正数。"
                 },
                 {
                     "type": "NewExpression",
@@ -1426,7 +1426,7 @@
                     "type": "NewExpression",
                     "name": "Notice",
                     "source": "Save cancelled.",
-                    "target": "Save cancelled."
+                    "target": "保存已取消。"
                 },
                 {
                     "type": "NewExpression",
@@ -1444,7 +1444,7 @@
                     "type": "NewExpression",
                     "name": "Notice",
                     "source": "QuickAdd: Unable to open settings automatically. Open Settings → QuickAdd manually.",
-                    "target": "QuickAdd: Unable to open settings automatically. Open Settings → QuickAdd manually."
+                    "target": "QuickAdd：无法自动打开设置。请手动打开设置 → QuickAdd。"
                 },
                 {
                     "type": "NewExpression",
@@ -1456,19 +1456,19 @@
                     "type": "NewExpression",
                     "name": "Notice",
                     "source": "QuickAdd: Set a template folder in Settings → QuickAdd → Templates & properties to use “New note from template”.",
-                    "target": "QuickAdd: Set a template folder in Settings → QuickAdd → Templates & properties to use “New note from template”."
+                    "target": "QuickAdd：请在“设置 → QuickAdd → 模板与属性”中设置模板文件夹，以使用“从模板新建笔记”功能。"
                 },
                 {
                     "type": "NewExpression",
                     "name": "Notice",
                     "source": "QuickAdd: No template files found in your configured template folder(s).",
-                    "target": "QuickAdd: No template files found in your configured template folder(s)."
+                    "target": "QuickAdd：在您配置的模板文件夹中未找到任何模板文件。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "ariaLabel",
                     "source": "Append link destination file",
-                    "target": "Append link destination file"
+                    "target": "追加链接目标文件"
                 },
                 {
                     "type": "ObjectProperty",
@@ -1480,13 +1480,13 @@
                     "type": "ObjectProperty",
                     "name": "ariaLabel",
                     "source": "Date format",
-                    "target": "Date format"
+                    "target": "日期格式"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "ariaLabel",
                     "source": "New note location",
-                    "target": "New note location"
+                    "target": "新笔记位置"
                 },
                 {
                     "type": "ObjectProperty",
@@ -1528,7 +1528,7 @@
                     "type": "ObjectProperty",
                     "name": "content",
                     "source": "tool returned a value that could not be serialized",
-                    "target": "tool returned a value that could not be serialized"
+                    "target": "工具返回了一个无法序列化的值"
                 },
                 {
                     "type": "ObjectProperty",
@@ -1540,31 +1540,31 @@
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "Choose whether to insert a link or an embed. Embeds transclude the note's contents at the placement position.",
-                    "target": "Choose whether to insert a link or an embed. Embeds transclude the note's contents at the placement position."
+                    "target": "选择插入链接还是嵌入内容。嵌入会在放置位置转包含笔记的内容。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "What the inserted link displays. 'Selected text' keeps the highlighted text as the link's display text; with nothing selected, the plain link is inserted.",
-                    "target": "What the inserted link displays. 'Selected text' keeps the highlighted text as the link's display text; with nothing selected, the plain link is inserted."
+                    "target": "插入的链接显示什么内容。'所选文本'将高亮文本保留为链接的显示文本；未选择任何内容时，插入纯链接。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "Required property to insert the link into.",
-                    "target": "Required property to insert the link into."
+                    "target": "插入链接所需的属性。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "Choose how strict QuickAdd should be when the property is missing or not a list.",
-                    "target": "Choose how strict QuickAdd should be when the property is missing or not a list."
+                    "target": "选择当属性缺失或不是列表时，QuickAdd 的严格程度。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "Existing Markdown note that receives the link at the bottom.",
-                    "target": "Existing Markdown note that receives the link at the bottom."
+                    "target": "接收链接并追加到底部的现有 Markdown 笔记。"
                 },
                 {
                     "type": "ObjectProperty",
@@ -1594,13 +1594,13 @@
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "Capture into whichever note is open when the choice runs, instead of a fixed target.",
-                    "target": "Capture into whichever note is open when the choice runs, instead of a fixed target."
+                    "target": "当选择运行时，捕获到当前打开的任何笔记中，而不是固定目标。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "Vault-relative path to a file or folder, a #tag, or property:field=value. Supports format syntax like {{DATE}}; end with '/' to capture into a folder.",
-                    "target": "Vault-relative path to a file or folder, a #tag, or property:field=value. Supports format syntax like {{DATE}}; end with '/' to capture into a folder."
+                    "target": "相对于库的文件或文件夹路径、#标签或property:field=value。支持格式语法，如{{DATE}}；以'/'结尾以捕获到文件夹中。"
                 },
                 {
                     "type": "ObjectProperty",
@@ -1612,7 +1612,7 @@
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "Instead of typing a target line now, show a dropdown of the target note's headings when you run this capture and insert under the one you pick.",
-                    "target": "Instead of typing a target line now, show a dropdown of the target note's headings when you run this capture and insert under the one you pick."
+                    "target": "无需现在输入目标行，而是在运行此捕获时显示目标笔记标题的下拉列表，并在所选标题下插入。"
                 },
                 {
                     "type": "ObjectProperty",
@@ -1642,37 +1642,37 @@
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "Moment format used to parse existing heading dates for sorting (e.g. YYYY-MM-DD).",
-                    "target": "Moment format used to parse existing heading dates for sorting (e.g. YYYY-MM-DD)."
+                    "target": "用于解析现有标题日期以进行排序的 Moment 格式（例如 YYYY-MM-DD）。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "Where to rank EXISTING headings whose text can't be parsed for this sort. (A new heading that can't be parsed is appended at the end.)",
-                    "target": "Where to rank EXISTING headings whose text can't be parsed for this sort. (A new heading that can't be parsed is appended at the end.)"
+                    "target": "对于无法解析为此排序格式的现有标题，确定其排名位置。（无法解析的新标题将追加到末尾。）"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "Insert capture before specified text. Accepts format syntax.",
-                    "target": "Insert capture before specified text. Accepts format syntax."
+                    "target": "在指定文本之前插入捕获内容。支持格式语法。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "Creates the 'insert before' line if it is not found.",
-                    "target": "Creates the 'insert before' line if it is not found."
+                    "target": "如果未找到“插入在前面”的行，则创建该行。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "Path to the template QuickAdd applies to the new file.",
-                    "target": "Path to the template QuickAdd applies to the new file."
+                    "target": "QuickAdd 应用于新文件的模板路径。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "Copy a link to the captured file after the Capture choice runs.",
-                    "target": "Copy a link to the captured file after the Capture choice runs."
+                    "target": "在 Capture 选择运行后，复制捕获文件的链接。"
                 },
                 {
                     "type": "ObjectProperty",
@@ -1684,7 +1684,7 @@
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "Set the format of the capture. When off, QuickAdd captures {{VALUE}} on its own - what you type at the prompt, or the current selection.",
-                    "target": "Set the format of the capture. When off, QuickAdd captures {{VALUE}} on its own - what you type at the prompt, or the current selection."
+                    "target": "设置捕获的格式。关闭时，QuickAdd 将独立捕获 {{VALUE}}——即您在提示符中输入的内容或当前选区。"
                 },
                 {
                     "type": "ObjectProperty",
@@ -1696,19 +1696,19 @@
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "Advanced / legacy: this executes any <% %> anywhere in the destination file (including inside code blocks).",
-                    "target": "Advanced / legacy: this executes any <% %> anywhere in the destination file (including inside code blocks)."
+                    "target": "高级/传统模式：此选项将在目标文件中的任意位置（包括代码块内部）执行 <% %> 中的代码。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "Path to the template this choice creates notes from.",
-                    "target": "Path to the template this choice creates notes from."
+                    "target": "此选项所创建的笔记所依据的模板路径。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "Set the file name format. When off, QuickAdd asks for the note title.",
-                    "target": "Set the file name format. When off, QuickAdd asks for the note title."
+                    "target": "设置文件名格式。关闭时，QuickAdd 将提示输入笔记标题。"
                 },
                 {
                     "type": "ObjectProperty",
@@ -1720,55 +1720,55 @@
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "Copy a link to the created file after the Template choice runs.",
-                    "target": "Copy a link to the created file after the Template choice runs."
+                    "target": "在模板选择运行后，复制指向所创建文件的链接。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "Choose whether QuickAdd should ask what to do, update the existing file, create another file, or keep the existing file.",
-                    "target": "Choose whether QuickAdd should ask what to do, update the existing file, create another file, or keep the existing file."
+                    "target": "选择 QuickAdd 应如何处理：询问操作方式、更新现有文件、创建另一个文件，或保留现有文件。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "Sampling temperature (0-1, the range every provider accepts). Higher values like 0.8 make the output more random; lower values like 0.2 make it more focused and deterministic.",
-                    "target": "Sampling temperature (0-1, the range every provider accepts). Higher values like 0.8 make the output more random; lower values like 0.2 make it more focused and deterministic."
+                    "target": "采样温度（0-1，所有提供商均接受的范围）。较高的值（如 0.8）会使输出更随机；较低的值（如 0.2）则使输出更集中且更具确定性。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "Nucleus sampling - an alternative to temperature. The model considers only the tokens comprising the top P probability mass, so 0.1 means the top 10%.",
-                    "target": "Nucleus sampling - an alternative to temperature. The model considers only the tokens comprising the top P probability mass, so 0.1 means the top 10%."
+                    "target": "核采样——温度的替代方案。模型仅考虑构成前 P 概率质量的标记，因此 0.1 表示前 10%。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "Positive values penalize tokens by how often they already appear, reducing verbatim repetition; negative values encourage it. Only sent to providers that support it.",
-                    "target": "Positive values penalize tokens by how often they already appear, reducing verbatim repetition; negative values encourage it. Only sent to providers that support it."
+                    "target": "正值会根据标记已出现的频率对其进行惩罚，从而减少逐字重复；负值则鼓励重复。仅发送给支持此功能的提供商。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "Positive values penalize tokens that have appeared at all, encouraging new topics; negative values do the opposite. Only sent to providers that support it.",
-                    "target": "Positive values penalize tokens that have appeared at all, encouraging new topics; negative values do the opposite. Only sent to providers that support it."
+                    "target": "正值会惩罚任何已出现的标记，从而鼓励探索新主题；负值则相反。仅发送给支持此功能的提供商。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "When searching in the choice picker, also match choices nested inside folders and show their path. Note that nested matches can outrank same-level ones. Disable to search only the open level.",
-                    "target": "When searching in the choice picker, also match choices nested inside folders and show their path. Note that nested matches can outrank same-level ones. Disable to search only the open level."
+                    "target": "在选择器中搜索时，也会匹配嵌套在文件夹内的选项并显示其路径。请注意，嵌套匹配可能优先于同级匹配。禁用后仅搜索当前打开层级。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "Add a row to Run QuickAdd that lists templates from your configured template folder, so you can create a note from a template without a dedicated Template choice. Only appears when a template folder is configured; the command palette entry works regardless.",
-                    "target": "Add a row to Run QuickAdd that lists templates from your configured template folder, so you can create a note from a template without a dedicated Template choice. Only appears when a template folder is configured; the command palette entry works regardless."
+                    "target": "在“运行 QuickAdd”中添加一行，列出您配置的模板文件夹中的模板，以便您无需专门的模板选项即可从模板创建笔记。仅在配置了模板文件夹时显示；命令面板条目始终可用。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "Use multi-line input prompt instead of single-line input prompt. Submit multi-line prompts with Ctrl/Cmd+Enter; Enter inserts a newline.",
-                    "target": "Use multi-line input prompt instead of single-line input prompt. Submit multi-line prompts with Ctrl/Cmd+Enter; Enter inserts a newline."
+                    "target": "使用多行输入提示而非单行输入提示。使用 Ctrl/Cmd+Enter 提交多行提示；Enter 插入换行。"
                 },
                 {
                     "type": "ObjectProperty",
@@ -1792,19 +1792,19 @@
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "Folders where templates are stored. Used to suggest template files when configuring QuickAdd. Add as many as you like; leave empty to suggest every template file in the vault.",
-                    "target": "Folders where templates are stored. Used to suggest template files when configuring QuickAdd. Add as many as you like; leave empty to suggest every template file in the vault."
+                    "target": "存储模板的文件夹。用于在配置 QuickAdd 时建议模板文件。可添加任意数量；留空则建议库中的所有模板文件。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "List/object values from scripts are always written as proper Obsidian properties (a list becomes a List). This toggle additionally converts string values into typed properties: a comma or bullet-list string becomes a List, \"42\" becomes a Number, \"true\" becomes a Checkbox, etc. Disabled by default; the string conversion is a beta heuristic that may have edge cases.",
-                    "target": "List/object values from scripts are always written as proper Obsidian properties (a list becomes a List). This toggle additionally converts string values into typed properties: a comma or bullet-list string becomes a List, \"42\" becomes a Number, \"true\" becomes a Checkbox, etc. Disabled by default; the string conversion is a beta heuristic that may have edge cases."
+                    "target": "来自脚本的列表/对象值始终作为正确的 Obsidian 属性写入（列表变为 List）。此开关额外将字符串值转换为类型化属性：逗号或项目符号列表字符串变为 List，\"42\" 变为 Number，\"true\" 变为 Checkbox，等等。默认禁用；字符串转换是测试版启发式方法，可能存在边缘情况。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "Display release notes when a new version is installed. This includes new features, demo videos, and bug fixes.",
-                    "target": "Display release notes when a new version is installed. This includes new features, demo videos, and bug fixes."
+                    "target": "安装新版本时显示发布说明。包括新功能、演示视频和错误修复。"
                 },
                 {
                     "type": "ObjectProperty",
@@ -1822,13 +1822,13 @@
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "This prevents the plugin from making requests to external providers like OpenAI. You can still use user scripts to execute arbitrary code, including contacting external providers. However, this setting disables plugin features like the AI Assistant from doing so. You need to disable this setting to use the AI Assistant.",
-                    "target": "This prevents the plugin from making requests to external providers like OpenAI. You can still use user scripts to execute arbitrary code, including contacting external providers. However, this setting disables plugin features like the AI Assistant from doing so. You need to disable this setting to use the AI Assistant."
+                    "target": "此设置可阻止插件向 OpenAI 等外部提供商发起请求。您仍可使用用户脚本执行任意代码，包括联系外部提供商。但此设置会禁用 AI 助手等插件功能的外部请求能力。您需要禁用此设置才能使用 AI 助手。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "When on, an obsidian://quickadd URI may open a callback URL (x-success / x-error / x-cancel) after a Template or Capture choice finishes — sending the outcome and the affected note's vault path and URL to that callback. While on, a URI that carries x-* callback params is restricted to Template and Capture choices (other choice types are warned and skipped). Off by default because the callback URL is set by whoever creates the obsidian:// link. Only shortcuts: and obsidian: callback URLs are permitted.",
-                    "target": "When on, an obsidian://quickadd URI may open a callback URL (x-success / x-error / x-cancel) after a Template or Capture choice finishes — sending the outcome and the affected note's vault path and URL to that callback. While on, a URI that carries x-* callback params is restricted to Template and Capture choices (other choice types are warned and skipped). Off by default because the callback URL is set by whoever creates the obsidian:// link. Only shortcuts: and obsidian: callback URLs are permitted."
+                    "target": "启用后，obsidian://quickadd URI 可在模板或捕获选择完成后打开回调 URL（x-success / x-error / x-cancel），将结果及受影响笔记的库路径和 URL 发送至该回调。启用期间，携带 x-* 回调参数的 URI 仅限于模板和捕获选择（其他选择类型将收到警告并被跳过）。默认关闭，因为回调 URL 由创建 obsidian:// 链接的一方设定。仅允许 shortcuts: 和 obsidian: 回调 URL。"
                 },
                 {
                     "type": "ObjectProperty",
@@ -1846,97 +1846,97 @@
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "Read a note's full markdown content by vault path.",
-                    "target": "Read a note's full markdown content by vault path."
+                    "target": "通过库路径读取笔记的完整 Markdown 内容。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "List markdown notes, optionally within a folder.",
-                    "target": "List markdown notes, optionally within a folder."
+                    "target": "列出 Markdown 笔记，可选择限定在某个文件夹内。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "Search notes by name and/or content. Returns matching paths with a short snippet.",
-                    "target": "Search notes by name and/or content. Returns matching paths with a short snippet."
+                    "target": "按名称和/或内容搜索笔记。返回匹配路径及简短摘要。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "List the distinct values a frontmatter property takes across the vault (e.g. existing tags or statuses).",
-                    "target": "List the distinct values a frontmatter property takes across the vault (e.g. existing tags or statuses)."
+                    "target": "列出 frontmatter 属性在库中取值的所有不同值（例如现有标签或状态）。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "Create a new markdown note. Fails if the path already exists.",
-                    "target": "Create a new markdown note. Fails if the path already exists."
+                    "target": "创建新的 Markdown 笔记。若路径已存在则失败。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "Append text to an existing note (frontmatter-aware for top inserts).",
-                    "target": "Append text to an existing note (frontmatter-aware for top inserts)."
+                    "target": "将文本追加到现有笔记（顶部插入时支持 frontmatter 感知）。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "Insert markdown under an existing heading (matched exactly). Errors if the heading is not found.",
-                    "target": "Insert markdown under an existing heading (matched exactly). Errors if the heading is not found."
+                    "target": "在现有标题（精确匹配）下插入 Markdown。若未找到标题，则返回错误。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "Get the currently active note (path, basename, and content). Returns active:null if there is none.",
-                    "target": "Get the currently active note (path, basename, and content). Returns active:null if there is none."
+                    "target": "获取当前活动笔记（路径、基名及内容）。若无活动笔记，则返回 active:null。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "Get the text currently selected in the active editor (empty string if none).",
-                    "target": "Get the text currently selected in the active editor (empty string if none)."
+                    "target": "获取活动编辑器中当前选中的文本（若无选中，则返回空字符串）。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "Get the current date/time. Optionally pass a moment.js format and a day offset.",
-                    "target": "Get the current date/time. Optionally pass a moment.js format and a day offset."
+                    "target": "获取当前日期/时间。可选传入 moment.js 格式及日期偏移量。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "moment.js format, e.g. YYYY-MM-DD",
-                    "target": "moment.js format, e.g. YYYY-MM-DD"
+                    "target": "moment.js 格式，例如 YYYY-MM-DD"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "Day offset from today (e.g. 1 = tomorrow).",
-                    "target": "Day offset from today (e.g. 1 = tomorrow)."
+                    "target": "自今日起的日期偏移量（例如 1 表示明天）。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "Inserts the template at the cursor position in the editor.",
-                    "target": "Inserts the template at the cursor position in the editor."
+                    "target": "在编辑器的光标位置插入模板。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "Inserts the template below the note's frontmatter, or at the very top.",
-                    "target": "Inserts the template below the note's frontmatter, or at the very top."
+                    "target": "在笔记的 frontmatter 下方插入模板，或插入至最顶部。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "Adds the template content to the end of the note.",
-                    "target": "Adds the template content to the end of the note."
+                    "target": "将模板内容追加至笔记末尾。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "Replaces the entire note content with the template.",
-                    "target": "Replaces the entire note content with the template."
+                    "target": "使用模板替换整个笔记内容。"
                 },
                 {
                     "type": "ObjectProperty",
@@ -1948,7 +1948,7 @@
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "My Note Title",
-                    "target": "My Note Title"
+                    "target": "我的笔记标题"
                 },
                 {
                     "type": "ObjectProperty",
@@ -1966,199 +1966,199 @@
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "my-note-title, guarded against reserved file names",
-                    "target": "my-note-title, guarded against reserved file names"
+                    "target": "my-note-title，已针对保留文件名进行防护"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "Open the captured file.",
-                    "target": "Open the captured file."
+                    "target": "打开捕获的文件。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "Adds the template content to the end of the existing file.",
-                    "target": "Adds the template content to the end of the existing file."
+                    "target": "将模板内容追加到现有文件的末尾。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "Adds the template content to the beginning of the existing file.",
-                    "target": "Adds the template content to the beginning of the existing file."
+                    "target": "将模板内容添加到现有文件的开头。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "Replaces the existing file content with the template.",
-                    "target": "Replaces the existing file content with the template."
+                    "target": "使用模板替换现有文件内容。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "Changes trailing digits only. Example: Draft009.md -> Draft010.md.",
-                    "target": "Changes trailing digits only. Example: Draft009.md -> Draft010.md."
+                    "target": "仅更改末尾数字。示例：Draft009.md -> Draft010.md。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "Keeps the original name and adds a duplicate marker. Example: Project Plan.md -> Project Plan (1).md.",
-                    "target": "Keeps the original name and adds a duplicate marker. Example: Project Plan.md -> Project Plan (1).md."
+                    "target": "保留原始名称并添加重复标记。示例：Project Plan.md -> Project Plan (1).md。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "Leaves the file unchanged and opens the existing file.",
-                    "target": "Leaves the file unchanged and opens the existing file."
+                    "target": "保持文件不变并打开现有文件。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "Open the created file.",
-                    "target": "Open the created file."
+                    "target": "打开创建的文件。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "Create a note from a template file.",
-                    "target": "Create a note from a template file."
+                    "target": "从模板文件创建笔记。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "Add text to a note — append, prepend, or insert.",
-                    "target": "Add text to a note — append, prepend, or insert."
+                    "target": "向笔记添加文本——追加、前置或插入。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "Run a sequence of commands and scripts.",
-                    "target": "Run a sequence of commands and scripts."
+                    "target": "运行一系列命令和脚本。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "Runs custom JavaScript with full access to your vault and the network.",
-                    "target": "Runs custom JavaScript with full access to your vault and the network."
+                    "target": "运行自定义JavaScript，可完全访问您的库和网络。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "Runs custom JavaScript to decide which branch executes.",
-                    "target": "Runs custom JavaScript to decide which branch executes."
+                    "target": "运行自定义JavaScript以决定执行哪个分支。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "Bundles a file that will be written to your vault and can be run as code.",
-                    "target": "Bundles a file that will be written to your vault and can be run as code."
+                    "target": "捆绑一个将写入您的库并可作为代码运行的文件。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "Runs automatically every time Obsidian starts.",
-                    "target": "Runs automatically every time Obsidian starts."
+                    "target": "每次 Obsidian 启动时自动运行。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "A bundled file is run as code even though it is labeled a template.",
-                    "target": "A bundled file is run as code even though it is labeled a template."
+                    "target": "捆绑文件即使被标记为模板，也会作为代码运行。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "Adds a command to the command palette.",
-                    "target": "Adds a command to the command palette."
+                    "target": "向命令面板添加一个命令。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "Triggers another Obsidian command.",
-                    "target": "Triggers another Obsidian command."
+                    "target": "触发另一个 Obsidian 命令。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "Sends note content to your AI provider over the network.",
-                    "target": "Sends note content to your AI provider over the network."
+                    "target": "通过网络将笔记内容发送到您的 AI 提供商。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "Lets an AI model read and write your vault: the script gives the model tools (functions) it calls with model-chosen arguments.",
-                    "target": "Lets an AI model read and write your vault: the script gives the model tools (functions) it calls with model-chosen arguments."
+                    "target": "让 AI 模型读取和写入您的库：脚本为模型提供工具（函数），模型以自行选择的参数调用这些工具。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "Writes captured text into your notes.",
-                    "target": "Writes captured text into your notes."
+                    "target": "将捕获的文本写入您的笔记。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "Creates notes from a bundled template.",
-                    "target": "Creates notes from a bundled template."
+                    "target": "从捆绑模板创建笔记。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "Replaces a choice that already exists in your vault.",
-                    "target": "Replaces a choice that already exists in your vault."
+                    "target": "替换库中已存在的选择。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "Overwrites a file that already exists in your vault.",
-                    "target": "Overwrites a file that already exists in your vault."
+                    "target": "覆盖库中已存在的文件。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "References a file that is not bundled in this package.",
-                    "target": "References a file that is not bundled in this package."
+                    "target": "引用未捆绑在此包中的文件。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "An unrecognised command type. Review it manually.",
-                    "target": "An unrecognised command type. Review it manually."
+                    "target": "无法识别的命令类型。请手动审查。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "Runs a built-in editor command.",
-                    "target": "Runs a built-in editor command."
+                    "target": "运行内置编辑器命令。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "Opens a file in your vault.",
-                    "target": "Opens a file in your vault."
+                    "target": "在您的库中打开文件。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "Use QuickAdd template folder instead of Obsidian templates plugin folder / Templater templates folder.",
-                    "target": "Use QuickAdd template folder instead of Obsidian templates plugin folder / Templater templates folder."
+                    "target": "使用 QuickAdd 模板文件夹，而非 Obsidian 模板插件文件夹或 Templater 模板文件夹。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "'Increment file name' setting moved to 'Set default behavior if file already exists' setting",
-                    "target": "'Increment file name' setting moved to 'Set default behavior if file already exists' setting"
+                    "target": "“递增文件名”设置已移至“如果文件已存在则设置默认行为”设置。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "Re-run template file collision normalization for users with older migration state",
-                    "target": "Re-run template file collision normalization for users with older migration state"
+                    "target": "为具有旧版迁移状态的用户重新运行模板文件冲突规范化。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "Repair template file collision settings that may have been left in legacy format",
-                    "target": "Repair template file collision settings that may have been left in legacy format"
+                    "target": "修复可能遗留为旧格式的模板文件冲突设置。"
                 },
                 {
                     "type": "ObjectProperty",
@@ -2182,7 +2182,7 @@
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "Remove macro indirection - embed macros directly in macro choices",
-                    "target": "Remove macro indirection - embed macros directly in macro choices"
+                    "target": "移除宏间接层——将宏直接嵌入宏选项中"
                 },
                 {
                     "type": "ObjectProperty",
@@ -2212,19 +2212,19 @@
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "Move the single template folder path into the multi-folder list.",
-                    "target": "Move the single template folder path into the multi-folder list."
+                    "target": "将单一模板文件夹路径移入多文件夹列表。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "Refresh built-in AI provider model lists: drop retired models, add the current generation, and turn on auto-sync.",
-                    "target": "Refresh built-in AI provider model lists: drop retired models, add the current generation, and turn on auto-sync."
+                    "target": "刷新内置 AI 提供商模型列表：移除已停用模型，添加当前代模型，并启用自动同步。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "Pin AI commands' models to the provider they currently resolve to, and give every provider a stable id.",
-                    "target": "Pin AI commands' models to the provider they currently resolve to, and give every provider a stable id."
+                    "target": "将 AI 命令的模型固定到其当前解析到的提供商，并为每个提供商分配稳定 ID。"
                 },
                 {
                     "type": "ObjectProperty",
@@ -2254,7 +2254,7 @@
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "Report the verified outcome for Template/Capture choices (file path and effect on success, honest failure when the engine swallows an error)",
-                    "target": "Report the verified outcome for Template/Capture choices (file path and effect on success, honest failure when the engine swallows an error)"
+                    "target": "报告模板/捕获选项的已验证结果（成功时报告文件路径及效果，引擎吞掉错误时如实报告失败）"
                 },
                 {
                     "type": "ObjectProperty",
@@ -2272,43 +2272,43 @@
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "Path to a template file in the vault",
-                    "target": "Path to a template file in the vault"
+                    "target": "库中模板文件的路径"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "Include full field metadata (options, defaults, widget config)",
-                    "target": "Include full field metadata (options, defaults, widget config)"
+                    "target": "包含完整字段元数据（选项、默认值、控件配置）"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "Variables object as JSON (pre-seeded inputs)",
-                    "target": "Variables object as JSON (pre-seeded inputs)"
+                    "target": "变量对象为 JSON（预填充输入）"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "Path to a .quickadd.json package file in the vault",
-                    "target": "Path to a .quickadd.json package file in the vault"
+                    "target": "库中 .quickadd.json 包文件的路径"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "description",
                     "source": "Inline decoded contents for each bundled file",
-                    "target": "Inline decoded contents for each bundled file"
+                    "target": "每个捆绑文件的内联解码内容"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "error",
                     "source": "Require list",
-                    "target": "Require list"
+                    "target": "需求列表"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "error",
                     "source": "Empty input",
-                    "target": "Empty input"
+                    "target": "空输入"
                 },
                 {
                     "type": "ObjectProperty",
@@ -2320,49 +2320,49 @@
                     "type": "ObjectProperty",
                     "name": "error",
                     "source": "File is not bundled in this package.",
-                    "target": "File is not bundled in this package."
+                    "target": "该文件未捆绑在此包中。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "error",
                     "source": "No client attached to the interactive session.",
-                    "target": "No client attached to the interactive session."
+                    "target": "交互式会话未附加客户端。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "error",
                     "source": "QuickAdd unloaded",
-                    "target": "QuickAdd unloaded"
+                    "target": "QuickAdd 已卸载"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "error",
                     "source": "Forbidden",
-                    "target": "Forbidden"
+                    "target": "禁止访问"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "error",
                     "source": "Unknown session or token",
-                    "target": "Unknown session or token"
+                    "target": "未知会话或令牌"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "error",
                     "source": "The interactive session has already ended",
-                    "target": "The interactive session has already ended"
+                    "target": "交互式会话已结束"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "error",
                     "source": "Not found",
-                    "target": "Not found"
+                    "target": "未找到"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "error",
                     "source": "Interactive client disconnected.",
-                    "target": "Interactive client disconnected."
+                    "target": "交互式客户端已断开连接。"
                 },
                 {
                     "type": "ObjectProperty",
@@ -2380,7 +2380,7 @@
                     "type": "ObjectProperty",
                     "name": "error",
                     "source": "Missing template path. Provide path=<vault-path>.",
-                    "target": "Missing template path. Provide path=<vault-path>."
+                    "target": "缺少模板路径。请提供 path=<vault-path>。"
                 },
                 {
                     "type": "ObjectProperty",
@@ -2392,169 +2392,169 @@
                     "type": "ObjectProperty",
                     "name": "error",
                     "source": "Multi choices cannot be run interactively via CLI.",
-                    "target": "Multi choices cannot be run interactively via CLI."
+                    "target": "多选项无法通过 CLI 以交互方式运行。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "error",
                     "source": "Missing package path. Provide path=<vault-path>.",
-                    "target": "Missing package path. Provide path=<vault-path>."
+                    "target": "缺少包路径。请提供 path=<vault-path>。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "heading",
                     "source": "Choices & packages",
-                    "target": "Choices & packages"
+                    "target": "选项与包"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "heading",
                     "source": "Choice picker",
-                    "target": "Choice picker"
+                    "target": "选项选择器"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "heading",
                     "source": "Input",
-                    "target": "Input"
+                    "target": "输入"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "heading",
                     "source": "Templates & properties",
-                    "target": "Templates & properties"
+                    "target": "模板与属性"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "heading",
                     "source": "Notifications",
-                    "target": "Notifications"
+                    "target": "通知"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "heading",
                     "source": "Global variables",
-                    "target": "Global variables"
+                    "target": "全局变量"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "heading",
                     "source": "AI & online",
-                    "target": "AI & online"
+                    "target": "AI 与在线"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "heading",
                     "source": "Appearance",
-                    "target": "Appearance"
+                    "target": "外观"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "heading",
                     "source": "Developer",
-                    "target": "Developer"
+                    "target": "开发者"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "hint",
                     "source": "Title for the new note",
-                    "target": "Title for the new note"
+                    "target": "新笔记的标题"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "hint",
                     "source": "Where to capture to",
-                    "target": "Where to capture to"
+                    "target": "捕获目标位置"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "hint",
                     "source": "Text to add to the note",
-                    "target": "Text to add to the note"
+                    "target": "要添加到笔记中的文本"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "hint",
                     "source": "Text inserted into the note",
-                    "target": "Text inserted into the note"
+                    "target": "插入到笔记中的文本"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "hint",
                     "source": "Folder for the new note",
-                    "target": "Folder for the new note"
+                    "target": "新笔记的文件夹"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "hint",
                     "source": "Path to the template file",
-                    "target": "Path to the template file"
+                    "target": "模板文件的路径"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "hint",
                     "source": "Existing line to anchor the capture to",
-                    "target": "Existing line to anchor the capture to"
+                    "target": "用于锚定捕获的现有行"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "hint",
                     "source": "Path to the file to open",
-                    "target": "Path to the file to open"
+                    "target": "要打开的文件路径"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "Insert at cursor",
-                    "target": "Insert at cursor"
+                    "target": "在光标处插入"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "Insert at top",
-                    "target": "Insert at top"
+                    "target": "在顶部插入"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "Append to bottom",
-                    "target": "Append to bottom"
+                    "target": "追加到底部"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "Replace note content",
-                    "target": "Replace note content"
+                    "target": "替换笔记内容"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "Enabled (strict)",
-                    "target": "Enabled (strict)"
+                    "target": "已启用（严格）"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "Enabled (skip if unavailable)",
-                    "target": "Enabled (skip if unavailable)"
+                    "target": "启用（若不可用则跳过）"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "Disabled",
-                    "target": "Disabled"
+                    "target": "禁用"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "Current note",
-                    "target": "Current note"
+                    "target": "当前笔记"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "Specified note",
-                    "target": "Specified note"
+                    "target": "指定笔记"
                 },
                 {
                     "type": "ObjectProperty",
@@ -2584,55 +2584,55 @@
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "In frontmatter property",
-                    "target": "In frontmatter property"
+                    "target": "在 frontmatter 属性中"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "Link",
-                    "target": "Link"
+                    "target": "链接"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "Embed",
-                    "target": "Embed"
+                    "target": "嵌入"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "Default",
-                    "target": "Default"
+                    "target": "默认"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "Selected text",
-                    "target": "Selected text"
+                    "target": "选中文本"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "Create or convert",
-                    "target": "Create or convert"
+                    "target": "创建或转换"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "Create if missing",
-                    "target": "Create if missing"
+                    "target": "缺失时创建"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "Require list",
-                    "target": "Require list"
+                    "target": "需要列表"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "Reuse current tab",
-                    "target": "Reuse current tab"
+                    "target": "复用当前标签页"
                 },
                 {
                     "type": "ObjectProperty",
@@ -2644,7 +2644,7 @@
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "Split pane",
-                    "target": "Split pane"
+                    "target": "拆分窗格"
                 },
                 {
                     "type": "ObjectProperty",
@@ -2680,37 +2680,37 @@
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "Source",
-                    "target": "Source"
+                    "target": "源代码"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "Preview",
-                    "target": "Preview"
+                    "target": "预览"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "Live Preview",
-                    "target": "Live Preview"
+                    "target": "实时预览"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "Follow global setting",
-                    "target": "Follow global setting"
+                    "target": "遵循全局设置"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "Always",
-                    "target": "Always"
+                    "target": "始终"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "Never",
-                    "target": "Never"
+                    "target": "从不"
                 },
                 {
                     "type": "ObjectProperty",
@@ -2734,79 +2734,79 @@
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "Top",
-                    "target": "Top"
+                    "target": "顶部"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "Bottom",
-                    "target": "Bottom"
+                    "target": "底部"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "Cursor",
-                    "target": "Cursor"
+                    "target": "光标处"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "Ordered (place new section among siblings)",
-                    "target": "Ordered (place new section among siblings)"
+                    "target": "有序（将新分区放置在兄弟节点之间）"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "Insertion order (no sorting)",
-                    "target": "Insertion order (no sorting)"
+                    "target": "插入顺序（不排序）"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "Text (A→Z)",
-                    "target": "Text (A→Z)"
+                    "target": "文本（A→Z）"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "Number",
-                    "target": "Number"
+                    "target": "数字"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "Date",
-                    "target": "Date"
+                    "target": "日期"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "Version (semver)",
-                    "target": "Version (semver)"
+                    "target": "版本（语义化版本）"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "Newest / highest first",
-                    "target": "Newest / highest first"
+                    "target": "最新/最高优先"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "Oldest / lowest first",
-                    "target": "Oldest / lowest first"
+                    "target": "最旧/最低优先"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "Sort existing unparseable headings to bottom",
-                    "target": "Sort existing unparseable headings to bottom"
+                    "target": "将现有无法解析的标题排序到底部"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "Sort existing unparseable headings to top",
-                    "target": "Sort existing unparseable headings to top"
+                    "target": "将现有无法解析的标题排序到顶部"
                 },
                 {
                     "type": "ObjectProperty",
@@ -2836,7 +2836,7 @@
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "Before line…",
-                    "target": "Before line…"
+                    "target": "行前…"
                 },
                 {
                     "type": "ObjectProperty",
@@ -2848,91 +2848,91 @@
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "Use selection",
-                    "target": "Use selection"
+                    "target": "使用所选内容"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "Ignore selection",
-                    "target": "Ignore selection"
+                    "target": "忽略所选内容"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "Ask every time",
-                    "target": "Ask every time"
+                    "target": "每次询问"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "Update existing file",
-                    "target": "Update existing file"
+                    "target": "更新现有文件"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "Create another file",
-                    "target": "Create another file"
+                    "target": "创建另一个文件"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "Keep existing file",
-                    "target": "Keep existing file"
+                    "target": "保留现有文件"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "Append to top",
-                    "target": "Append to top"
+                    "target": "追加到顶部"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "Overwrite file",
-                    "target": "Overwrite file"
+                    "target": "覆盖文件"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "Increment trailing number",
-                    "target": "Increment trailing number"
+                    "target": "递增尾部数字"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "Append duplicate suffix",
-                    "target": "Append duplicate suffix"
+                    "target": "追加重复后缀"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "Do nothing",
-                    "target": "Do nothing"
+                    "target": "不执行任何操作"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "Obsidian default",
-                    "target": "Obsidian default"
+                    "target": "Obsidian 默认"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "In a specific folder",
-                    "target": "In a specific folder"
+                    "target": "在指定文件夹中"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "Same folder as current file",
-                    "target": "Same folder as current file"
+                    "target": "与当前文件相同文件夹"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "Ask for folder each time",
-                    "target": "Ask for folder each time"
+                    "target": "每次询问文件夹"
                 },
                 {
                     "type": "ObjectProperty",
@@ -2944,13 +2944,13 @@
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "Split",
-                    "target": "Split"
+                    "target": "拆分"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "Equals",
-                    "target": "Equals"
+                    "target": "等于"
                 },
                 {
                     "type": "ObjectProperty",
@@ -2986,7 +2986,7 @@
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "Contains",
-                    "target": "Contains"
+                    "target": "包含"
                 },
                 {
                     "type": "ObjectProperty",
@@ -3010,25 +3010,25 @@
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "Template",
-                    "target": "Template"
+                    "target": "模板"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "Capture",
-                    "target": "Capture"
+                    "target": "捕获"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "Macro",
-                    "target": "Macro"
+                    "target": "宏"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "SCRIPT FILE",
-                    "target": "SCRIPT FILE"
+                    "target": "脚本文件"
                 },
                 {
                     "type": "ObjectProperty",
@@ -3040,13 +3040,13 @@
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "AI TOOLS",
-                    "target": "AI TOOLS"
+                    "target": "AI 工具"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "OPEN FILE",
-                    "target": "OPEN FILE"
+                    "target": "打开文件"
                 },
                 {
                     "type": "ObjectProperty",
@@ -3070,43 +3070,43 @@
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "File name",
-                    "target": "File name"
+                    "target": "文件名"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "New note name",
-                    "target": "New note name"
+                    "target": "新笔记名称"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "message",
                     "source": "Preview unavailable.",
-                    "target": "Preview unavailable."
+                    "target": "预览不可用。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "message",
                     "source": "Property capture target needs a field name, e.g. property:type=draft.",
-                    "target": "Property capture target needs a field name, e.g. property:type=draft."
+                    "target": "属性捕获目标需要字段名称，例如 property:type=draft。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "message",
                     "source": "Capture target filters select one destination file. Use {{FILE:...|multi}} in the capture format for multi-value metadata.",
-                    "target": "Capture target filters select one destination file. Use {{FILE:...|multi}} in the capture format for multi-value metadata."
+                    "target": "捕获目标筛选器选择一个目标文件。请在捕获格式中使用 {{FILE:...|multi}} 以支持多值元数据。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "message",
                     "source": "Leave empty to pick the note each time this choice runs.",
-                    "target": "Leave empty to pick the note each time this choice runs."
+                    "target": "留空以在每次运行此选项时选择笔记。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "message",
                     "source": "Contains format syntax — resolved at run time.",
-                    "target": "Contains format syntax — resolved at run time."
+                    "target": "包含格式语法——在运行时解析。"
                 },
                 {
                     "type": "ObjectProperty",
@@ -3124,13 +3124,13 @@
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "arrow",
-                    "target": "arrow"
+                    "target": "箭头"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "flip",
-                    "target": "flip"
+                    "target": "翻转"
                 },
                 {
                     "type": "ObjectProperty",
@@ -3160,13 +3160,13 @@
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Link destination",
-                    "target": "Link destination"
+                    "target": "链接目标"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Link placement",
-                    "target": "Link placement"
+                    "target": "链接放置位置"
                 },
                 {
                     "type": "ObjectProperty",
@@ -3178,37 +3178,37 @@
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Link display text",
-                    "target": "Link display text"
+                    "target": "链接显示文本"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Frontmatter property",
-                    "target": "Frontmatter property"
+                    "target": "Frontmatter 属性"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Property handling",
-                    "target": "Property handling"
+                    "target": "属性处理方式"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Destination file",
-                    "target": "Destination file"
+                    "target": "目标文件"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Open",
-                    "target": "Open"
+                    "target": "打开"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "File opening location",
-                    "target": "File opening location"
+                    "target": "文件打开位置"
                 },
                 {
                     "type": "ObjectProperty",
@@ -3220,7 +3220,7 @@
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "View mode",
-                    "target": "View mode"
+                    "target": "视图模式"
                 },
                 {
                     "type": "ObjectProperty",
@@ -3256,7 +3256,7 @@
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Choose heading when capturing",
-                    "target": "Choose heading when capturing"
+                    "target": "捕获时选择标题"
                 },
                 {
                     "type": "ObjectProperty",
@@ -3304,31 +3304,31 @@
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Sort sections by",
-                    "target": "Sort sections by"
+                    "target": "按以下方式排序章节"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Section order",
-                    "target": "Section order"
+                    "target": "章节顺序"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Date format",
-                    "target": "Date format"
+                    "target": "日期格式"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Existing unparseable headings",
-                    "target": "Existing unparseable headings"
+                    "target": "现有无法解析的标题"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Insert before",
-                    "target": "Insert before"
+                    "target": "插入位置之前"
                 },
                 {
                     "type": "ObjectProperty",
@@ -3340,13 +3340,13 @@
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Icon",
-                    "target": "Icon"
+                    "target": "图标"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Location",
-                    "target": "Location"
+                    "target": "位置"
                 },
                 {
                     "type": "ObjectProperty",
@@ -3358,37 +3358,37 @@
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Create file with a template",
-                    "target": "Create file with a template"
+                    "target": "使用模板创建文件"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Position",
-                    "target": "Position"
+                    "target": "位置"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Linking",
-                    "target": "Linking"
+                    "target": "链接"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Copy link to clipboard",
-                    "target": "Copy link to clipboard"
+                    "target": "复制链接到剪贴板"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Content",
-                    "target": "Content"
+                    "target": "内容"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Task",
-                    "target": "Task"
+                    "target": "任务"
                 },
                 {
                     "type": "ObjectProperty",
@@ -3400,7 +3400,7 @@
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Behavior",
-                    "target": "Behavior"
+                    "target": "行为"
                 },
                 {
                     "type": "ObjectProperty",
@@ -3412,19 +3412,19 @@
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Run Templater on entire destination file after capture",
-                    "target": "Run Templater on entire destination file after capture"
+                    "target": "捕获后在目标文件上运行 Templater"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Template",
-                    "target": "Template"
+                    "target": "模板"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Template path",
-                    "target": "Template path"
+                    "target": "模板路径"
                 },
                 {
                     "type": "ObjectProperty",
@@ -3436,7 +3436,7 @@
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "New note location",
-                    "target": "New note location"
+                    "target": "新笔记位置"
                 },
                 {
                     "type": "ObjectProperty",
@@ -3448,19 +3448,19 @@
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Search existing notes before creating",
-                    "target": "Search existing notes before creating"
+                    "target": "创建前搜索现有笔记"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "If the target file already exists",
-                    "target": "If the target file already exists"
+                    "target": "如果目标文件已存在"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Temperature",
-                    "target": "Temperature"
+                    "target": "温度"
                 },
                 {
                     "type": "ObjectProperty",
@@ -3472,13 +3472,13 @@
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Frequency penalty",
-                    "target": "Frequency penalty"
+                    "target": "频率惩罚"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Presence penalty",
-                    "target": "Presence penalty"
+                    "target": "存在惩罚"
                 },
                 {
                     "type": "ObjectProperty",
@@ -3526,31 +3526,31 @@
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Custom",
-                    "target": "Custom"
+                    "target": "自定义"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Choices",
-                    "target": "Choices"
+                    "target": "选项"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Packages",
-                    "target": "Packages"
+                    "target": "包"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Search nested choices",
-                    "target": "Search nested choices"
+                    "target": "搜索嵌套选项"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "“New note from template” in the launcher",
-                    "target": "“New note from template” in the launcher"
+                    "target": "启动器中的“从模板新建笔记”"
                 },
                 {
                     "type": "ObjectProperty",
@@ -3562,7 +3562,7 @@
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Persist input prompt drafts",
-                    "target": "Persist input prompt drafts"
+                    "target": "持久化输入提示草稿"
                 },
                 {
                     "type": "ObjectProperty",
@@ -3574,7 +3574,7 @@
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "One-page input for choices",
-                    "target": "One-page input for choices"
+                    "target": "单页输入以进行选择"
                 },
                 {
                     "type": "ObjectProperty",
@@ -3586,49 +3586,49 @@
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Template folder paths",
-                    "target": "Template folder paths"
+                    "target": "模板文件夹路径"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Convert string front matter variables to typed properties (Beta)",
-                    "target": "Convert string front matter variables to typed properties (Beta)"
+                    "target": "将字符串前置变量转换为类型化属性（测试版）"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Announce updates",
-                    "target": "Announce updates"
+                    "target": "宣布更新"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Show capture notifications",
-                    "target": "Show capture notifications"
+                    "target": "显示捕获通知"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Show input cancellation notifications",
-                    "target": "Show input cancellation notifications"
+                    "target": "显示输入取消通知"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Global variables",
-                    "target": "Global variables"
+                    "target": "全局变量"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Disable AI & online features",
-                    "target": "Disable AI & online features"
+                    "target": "禁用 AI 与在线功能"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Allow URI x-callback-url",
-                    "target": "Allow URI x-callback-url"
+                    "target": "允许 URI x-callback-url"
                 },
                 {
                     "type": "ObjectProperty",
@@ -3640,7 +3640,7 @@
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Development information",
-                    "target": "Development information"
+                    "target": "开发信息"
                 },
                 {
                     "type": "ObjectProperty",
@@ -3658,19 +3658,19 @@
                     "type": "ObjectProperty",
                     "name": "placeholder",
                     "source": "Insert before",
-                    "target": "Insert before"
+                    "target": "在前插入"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "placeholder",
                     "source": "Template path",
-                    "target": "Template path"
+                    "target": "模板路径"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "placeholder",
                     "source": "Format",
-                    "target": "Format"
+                    "target": "格式"
                 },
                 {
                     "type": "ObjectProperty",
@@ -3682,7 +3682,7 @@
                     "type": "ObjectProperty",
                     "name": "placeholder",
                     "source": "Select a script (.js file or note with a ```js block)",
-                    "target": "Select a script (.js file or note with a ```js block)"
+                    "target": "选择一个脚本（.js 文件或包含 ```js 代码块的笔记）"
                 },
                 {
                     "type": "ObjectProperty",
@@ -3694,37 +3694,37 @@
                     "type": "ObjectProperty",
                     "name": "placeholder",
                     "source": "Type a new note name in the capture target picker",
-                    "target": "Type a new note name in the capture target picker"
+                    "target": "在捕获目标选择器中输入新的笔记名称"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "text",
                     "source": "Skip (leave empty)",
-                    "target": "Skip (leave empty)"
+                    "target": "跳过（留空）"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "text",
                     "source": "Optional — leave empty, press Skip, or ctrl/cmd+shift+↵.",
-                    "target": "Optional — leave empty, press Skip, or ctrl/cmd+shift+↵."
+                    "target": "可选 — 留空、点击跳过，或按 ctrl/cmd+shift+↵。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "text",
                     "source": "Today",
-                    "target": "Today"
+                    "target": "今天"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "text",
                     "source": "Clear",
-                    "target": "Clear"
+                    "target": "清除"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "text",
                     "source": "Time",
-                    "target": "Time"
+                    "target": "时间"
                 },
                 {
                     "type": "ObjectProperty",
@@ -3736,13 +3736,13 @@
                     "type": "ObjectProperty",
                     "name": "text",
                     "source": "Ctrl/Cmd+Enter to submit · Tab to jump to the cursor marker",
-                    "target": "Ctrl/Cmd+Enter to submit · Tab to jump to the cursor marker"
+                    "target": "按 Ctrl/Cmd+Enter 提交 · 按 Tab 跳转到光标标记"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "text",
                     "source": "The AI requested this tool call with the arguments below.",
-                    "target": "The AI requested this tool call with the arguments below."
+                    "target": "AI 请求调用此工具，参数如下。"
                 },
                 {
                     "type": "ObjectProperty",
@@ -3754,13 +3754,13 @@
                     "type": "ObjectProperty",
                     "name": "text",
                     "source": "Estimated locally. Providers enforce exact context limits.",
-                    "target": "Estimated locally. Providers enforce exact context limits."
+                    "target": "本地估算。提供方强制执行精确的上下文限制。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "text",
                     "source": "Configure conditional command",
-                    "target": "Configure conditional command"
+                    "target": "配置条件命令"
                 },
                 {
                     "type": "ObjectProperty",
@@ -3772,25 +3772,25 @@
                     "type": "ObjectProperty",
                     "name": "text",
                     "source": "Docs",
-                    "target": "Docs"
+                    "target": "文档"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "text",
                     "source": "AI Assistant settings",
-                    "target": "AI Assistant settings"
+                    "target": "AI 助手设置"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "text",
                     "source": "No folders added yet.",
-                    "target": "No folders added yet."
+                    "target": "尚未添加文件夹。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "text",
                     "source": "Unresolved link",
-                    "target": "Unresolved link"
+                    "target": "未解析的链接"
                 },
                 {
                     "type": "ObjectProperty",
@@ -3808,73 +3808,73 @@
                     "type": "ObjectProperty",
                     "name": "title",
                     "source": "Runs automatically every time Obsidian starts",
-                    "target": "Runs automatically every time Obsidian starts"
+                    "target": "每次 Obsidian 启动时自动运行"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "title",
                     "source": "Runs custom JavaScript with full access to your vault and the network",
-                    "target": "Runs custom JavaScript with full access to your vault and the network"
+                    "target": "运行自定义 JavaScript，可完全访问您的库和网络"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "title",
                     "source": "Runs custom JavaScript chosen by a condition",
-                    "target": "Runs custom JavaScript chosen by a condition"
+                    "target": "运行由条件选择的自定义 JavaScript"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "title",
                     "source": "Triggers another Obsidian command",
-                    "target": "Triggers another Obsidian command"
+                    "target": "触发另一个 Obsidian 命令"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "title",
                     "source": "Sends note content to your AI provider over the network",
-                    "target": "Sends note content to your AI provider over the network"
+                    "target": "通过网络将笔记内容发送至您的 AI 提供商"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "title",
                     "source": "Unknown capability. Review it manually.",
-                    "target": "Unknown capability. Review it manually."
+                    "target": "未知能力。请手动审查。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "title",
                     "source": "Runs a file as code even though it is labeled a template",
-                    "target": "Runs a file as code even though it is labeled a template"
+                    "target": "运行标记为模板的文件作为代码"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "title",
                     "source": "Bundles a file that will be written to your vault and can be run as code",
-                    "target": "Bundles a file that will be written to your vault and can be run as code"
+                    "target": "捆绑将写入您的库并可作为代码运行的文件"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "title",
                     "source": "Lets an AI model read and write your vault",
-                    "target": "Lets an AI model read and write your vault"
+                    "target": "允许AI模型读写您的仓库"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "title",
                     "source": "Adds commands to the command palette",
-                    "target": "Adds commands to the command palette"
+                    "target": "向命令面板添加命令"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "title",
                     "source": "Replaces choices that already exist in your vault",
-                    "target": "Replaces choices that already exist in your vault"
+                    "target": "替换仓库中已存在的选项"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "title",
                     "source": "Overwrites existing files in your vault",
-                    "target": "Overwrites existing files in your vault"
+                    "target": "覆盖仓库中的现有文件"
                 }
             ],
             "regex": [

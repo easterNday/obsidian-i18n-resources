@@ -70,7 +70,7 @@
                     "type": "CallExpression",
                     "name": "appendText",
                     "source": "Do you want to forcefully run it on mobile anyways?",
-                    "target": "Do you want to forcefully run it on mobile anyways?"
+                    "target": "您是否仍要在移动设备上强制运行它？"
                 },
                 {
                     "type": "CallExpression",
@@ -136,103 +136,103 @@
                     "type": "CallExpression",
                     "name": "error",
                     "source": "error in grabCommmunityPluginList",
-                    "target": "error in grabCommmunityPluginList"
+                    "target": "获取社区插件列表时出错"
                 },
                 {
                     "type": "CallExpression",
                     "name": "error",
                     "source": "error in grabCommmunityThemesList",
-                    "target": "error in grabCommmunityThemesList"
+                    "target": "获取社区主题列表时出错"
                 },
                 {
                     "type": "CallExpression",
                     "name": "error",
                     "source": "error in grabCommmunityThemeCssFile",
-                    "target": "error in grabCommmunityThemeCssFile"
+                    "target": "获取社区主题CSS文件时出错"
                 },
                 {
                     "type": "CallExpression",
                     "name": "error",
                     "source": "error in grabCommmunityThemeManifestFile",
-                    "target": "error in grabCommmunityThemeManifestFile"
+                    "target": "获取社区主题清单文件时出错"
                 },
                 {
                     "type": "CallExpression",
                     "name": "error",
                     "source": "error in grabLastCommitInfoForAFile",
-                    "target": "error in grabLastCommitInfoForAFile"
+                    "target": "获取文件最近提交信息时出错"
                 },
                 {
                     "type": "CallExpression",
                     "name": "error",
                     "source": "BRAT\nGitHub API rate limit exceeded:",
-                    "target": "BRAT\nGitHub API rate limit exceeded:"
+                    "target": "BRAT\nGitHub API 速率限制已超出："
                 },
                 {
                     "type": "CallExpression",
                     "name": "error",
                     "source": "GitHub request failed:",
-                    "target": "GitHub request failed:"
+                    "target": "GitHub 请求失败："
                 },
                 {
                     "type": "CallExpression",
                     "name": "error",
                     "source": "Token validation error:",
-                    "target": "Token validation error:"
+                    "target": "令牌验证错误："
                 },
                 {
                     "type": "CallExpression",
                     "name": "error",
                     "source": "BRAT: validateRepository",
-                    "target": "BRAT: validateRepository"
+                    "target": "BRAT：验证仓库"
                 },
                 {
                     "type": "CallExpression",
                     "name": "error",
                     "source": "BRAT - Local Manifest Load",
-                    "target": "BRAT - Local Manifest Load"
+                    "target": "BRAT - 本地清单加载"
                 },
                 {
                     "type": "CallExpression",
                     "name": "error",
                     "source": "reload plugin",
-                    "target": "reload plugin"
+                    "target": "重新加载插件"
                 },
                 {
                     "type": "CallExpression",
                     "name": "error",
                     "source": "BRAT: Failed to migrate tokens to SecretStorage:",
-                    "target": "BRAT: Failed to migrate tokens to SecretStorage:"
+                    "target": "BRAT：无法将令牌迁移至 SecretStorage："
                 },
                 {
                     "type": "CallExpression",
                     "name": "error",
                     "source": "Failed to copy repository identifier",
-                    "target": "Failed to copy repository identifier"
+                    "target": "无法复制仓库标识符"
                 },
                 {
                     "type": "CallExpression",
                     "name": "error",
                     "source": "Failed to load settings:",
-                    "target": "Failed to load settings:"
+                    "target": "无法加载设置："
                 },
                 {
                     "type": "CallExpression",
                     "name": "setText",
                     "source": "No token provided",
-                    "target": "No token provided"
+                    "target": "未提供令牌"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setText",
                     "source": "Failed to validate token",
-                    "target": "Failed to validate token"
+                    "target": "无法验证令牌"
                 },
                 {
                     "type": "CallExpression",
                     "name": "setTooltip",
                     "source": "Failed to validate token",
-                    "target": "Failed to validate token"
+                    "target": "无法验证令牌"
                 },
                 {
                     "type": "ObjectProperty",
@@ -244,241 +244,241 @@
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "Wenn aktiviert, werden neu installierte Beta-Plugins standardmäßig automatisch aktiviert. Diese Option kann im Formular zum Hinzufügen eines Plugins pro Plugin angepasst werden.",
-                    "target": "Wenn aktiviert, werden neu installierte Beta-Plugins standardmäßig automatisch aktiviert. Diese Option kann im Formular zum Hinzufügen eines Plugins pro Plugin angepasst werden."
+                    "target": "若启用，新安装的 Beta 插件将默认自动激活。此选项可在添加插件的表单中按插件进行调整。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "Wenn aktiviert, prüft BRAT bei jedem Start von Obsidian alle Beta-Plugins auf Updates. Plugins mit fixierter Version werden nicht aktualisiert.",
-                    "target": "Wenn aktiviert, prüft BRAT bei jedem Start von Obsidian alle Beta-Plugins auf Updates. Plugins mit fixierter Version werden nicht aktualisiert."
+                    "target": "若启用，BRAT 将在 Obsidian 每次启动时检查所有 Beta 插件的更新。固定版本的插件将不会被更新。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "Wenn aktiviert, prüft BRAT bei jedem Start von Obsidian alle Beta-Themes auf Updates.",
-                    "target": "Wenn aktiviert, prüft BRAT bei jedem Start von Obsidian alle Beta-Themes auf Updates."
+                    "target": "如果启用，BRAT 将在 Obsidian 每次启动时检查所有 Beta 主题的更新。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "Wenn aktiviert, wird beim Hinzufügen eines neuen Plugins standardmäßig die neueste Version ausgewählt.",
-                    "target": "Wenn aktiviert, wird beim Hinzufügen eines neuen Plugins standardmäßig die neueste Version ausgewählt."
+                    "target": "如果启用，添加新插件时将默认选择最新版本。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "Wenn aktiviert, können Plugins installiert werden, die eine höhere Obsidian-Version voraussetzen. Außerdem können Desktop-only-Plugins auf Mobilgeräten installiert werden.",
-                    "target": "Wenn aktiviert, können Plugins installiert werden, die eine höhere Obsidian-Version voraussetzen. Außerdem können Desktop-only-Plugins auf Mobilgeräten installiert werden."
+                    "target": "如果启用，可以安装需要更高 Obsidian 版本的插件。此外，也可以在移动设备上安装仅限桌面的插件。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "Wenn aktiviert, zeigt BRAT Popup-Benachrichtigungen zu verschiedenen Aktivitäten an. Wenn deaktiviert, werden keine Benachrichtigungen angezeigt.",
-                    "target": "Wenn aktiviert, zeigt BRAT Popup-Benachrichtigungen zu verschiedenen Aktivitäten an. Wenn deaktiviert, werden keine Benachrichtigungen angezeigt."
+                    "target": "如果启用，BRAT 将针对各种活动显示弹出通知。如果禁用，则不会显示任何通知。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "Plugin-Updates werden in eine Protokolldatei geschrieben.",
-                    "target": "Plugin-Updates werden in eine Protokolldatei geschrieben."
+                    "target": "插件更新将写入日志文件。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "Protokolle werden in dieser Datei gespeichert. Füge dem Dateinamen kein .md hinzu.",
-                    "target": "Protokolle werden in dieser Datei gespeichert. Füge dem Dateinamen kein .md hinzu."
+                    "target": "日志将保存在此文件中。请勿在文件名中添加 .md 扩展名。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "Schreibt deutlich mehr Informationen in das Protokoll.",
-                    "target": "Schreibt deutlich mehr Informationen in das Protokoll."
+                    "target": "向日志中写入更多详细信息。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "Sehr ausführliche Konsolenprotokollierung. Kann zur Fehlerbehebung und Entwicklung verwendet werden.",
-                    "target": "Sehr ausführliche Konsolenprotokollierung. Kann zur Fehlerbehebung und Entwicklung verwendet werden."
+                    "target": "非常详细的控制台日志记录。可用于故障排除和开发。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "Wähle ein Secret als Token für dieses Repository aus (optional)",
-                    "target": "Wähle ein Secret als Token für dieses Repository aus (optional)"
+                    "target": "为此仓库选择一个 Secret 作为令牌（可选）"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "If enabled beta plugins will be automatically enabled after installtion by default. Note: you can toggle this on and off for each plugin in the \"add plugin\" form.",
-                    "target": "If enabled beta plugins will be automatically enabled after installtion by default. Note: you can toggle this on and off for each plugin in the \"add plugin\" form."
+                    "target": "如果启用，Beta 插件将在安装后默认自动启用。注意：您可以在“添加插件”表单中为每个插件单独切换此选项。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "If enabled all beta plugins will be checked for updates each time Obsidian starts. Note: this does not update frozen version plugins.",
-                    "target": "If enabled all beta plugins will be checked for updates each time Obsidian starts. Note: this does not update frozen version plugins."
+                    "target": "如果启用，Obsidian 每次启动时都将检查所有 Beta 版插件的更新。注意：此操作不会更新冻结版本的插件。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "If enabled all beta themes will be checked for updates each time Obsidian starts.",
-                    "target": "If enabled all beta themes will be checked for updates each time Obsidian starts."
+                    "target": "如果启用，Obsidian 每次启动时都将检查所有 Beta 版主题的更新。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "If enabled the latest version will be selected by default when adding a new plugin.",
-                    "target": "If enabled the latest version will be selected by default when adding a new plugin."
+                    "target": "如果启用，添加新插件时将默认选择最新版本。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "If enabled, plugins with higher app versions will be allowed to be installed. Also it allows desktop-only plugins to be installed on mobile devices.",
-                    "target": "If enabled, plugins with higher app versions will be allowed to be installed. Also it allows desktop-only plugins to be installed on mobile devices."
+                    "target": "如果启用，将允许安装需要更高应用版本的插件，同时也允许在移动设备上安装仅限桌面版的插件。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "BRAT will provide popup notifications for its various activities. Turn this off means no notifications.",
-                    "target": "BRAT will provide popup notifications for its various activities. Turn this off means no notifications."
+                    "target": "BRAT 将为其各项活动提供弹出通知。关闭此选项则不会显示任何通知。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "Plugin updates will be logged to a file in the log file.",
-                    "target": "Plugin updates will be logged to a file in the log file."
+                    "target": "插件更新将被记录到日志文件中的文件中。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "Logs will be saved to this file. Don't add .md to the file name.",
-                    "target": "Logs will be saved to this file. Don't add .md to the file name."
+                    "target": "日志将保存到此文件。请勿在文件名中添加 .md 后缀。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "Get a lot  more information in  the log.",
-                    "target": "Get a lot  more information in  the log."
+                    "target": "在日志中获取更多详细信息。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "Atomic bomb level console logging. Can be used for troubleshooting and development.",
-                    "target": "Atomic bomb level console logging. Can be used for troubleshooting and development."
+                    "target": "原子弹级别的控制台日志记录，可用于故障排除和开发。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "Select a secret as token for this repository (optional)",
-                    "target": "Select a secret as token for this repository (optional)"
+                    "target": "为此仓库选择一个密钥作为令牌（可选）"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "有効にすると、新しくインストールした Beta プラグインは既定で自動的に有効になります。個別のプラグインについては「プラグインを追加」フォームで切り替えられます。",
-                    "target": "有効にすると、新しくインストールした Beta プラグインは既定で自動的に有効になります。個別のプラグインについては「プラグインを追加」フォームで切り替えられます。"
+                    "target": "启用后，新安装的 Beta 插件将默认自动启用。对于个别插件，可在“添加插件”表单中进行切换。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "有効にすると、Obsidian の起動時にすべての Beta プラグインの更新を確認します。固定バージョンのプラグインは更新されません。",
-                    "target": "有効にすると、Obsidian の起動時にすべての Beta プラグインの更新を確認します。固定バージョンのプラグインは更新されません。"
+                    "target": "启用后，Obsidian 启动时将检查所有 Beta 插件的更新。固定版本的插件不会被更新。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "有効にすると、Obsidian の起動時にすべての Beta テーマの更新を確認します。",
-                    "target": "有効にすると、Obsidian の起動時にすべての Beta テーマの更新を確認します。"
+                    "target": "启用后，Obsidian 启动时将检查所有 Beta 主题的更新。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "有効にすると、新しいプラグインを追加するときに最新バージョンが既定で選択されます。",
-                    "target": "有効にすると、新しいプラグインを追加するときに最新バージョンが既定で選択されます。"
+                    "target": "启用后，添加新插件时将默认选择最新版本。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "有効にすると、より新しい Obsidian バージョンを必要とするプラグインをインストールできます。また、デスクトップ専用プラグインをモバイル端末にインストールすることも許可されます。",
-                    "target": "有効にすると、より新しい Obsidian バージョンを必要とするプラグインをインストールできます。また、デスクトップ専用プラグインをモバイル端末にインストールすることも許可されます。"
+                    "target": "启用后，您可以安装需要更新版本 Obsidian 的插件。同时，也允许在移动设备上安装桌面专用插件。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "有効にすると、BRAT は各種アクティビティについてポップアップ通知を表示します。オフにすると通知は表示されません。",
-                    "target": "有効にすると、BRAT は各種アクティビティについてポップアップ通知を表示します。オフにすると通知は表示されません。"
+                    "target": "启用后，BRAT 将针对各种活动显示弹出通知。关闭后，将不会显示通知。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "プラグインの更新はログファイルに記録されます。",
-                    "target": "プラグインの更新はログファイルに記録されます。"
+                    "target": "插件更新将记录在日志文件中。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "ログはこのファイルに保存されます。ファイル名に .md は追加しないでください。",
-                    "target": "ログはこのファイルに保存されます。ファイル名に .md は追加しないでください。"
+                    "target": "日志将保存到此文件中。请勿在文件名中添加 .md 扩展名。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "ログにより多くの情報を記録します。",
-                    "target": "ログにより多くの情報を記録します。"
+                    "target": "在日志中记录更多信息。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "非常に詳細なコンソールログを出力します。トラブルシューティングや開発に使用できます。",
-                    "target": "非常に詳細なコンソールログを出力します。トラブルシューティングや開発に使用できます。"
+                    "target": "输出非常详细的控制台日志。可用于故障排除或开发。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "このリポジトリ用のトークンとして使用するシークレットを選択します（任意）",
-                    "target": "このリポジトリ用のトークンとして使用するシークレットを選択します（任意）"
+                    "target": "选择用于此仓库令牌的密钥（可选）"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "开启后，新安装的 Beta 插件会默认自动启用。你仍然可以在“添加插件”表单中为单个插件单独调整。",
-                    "target": "开启后，新安装的 Beta 插件会默认自动启用。你仍然可以在“添加插件”表单中为单个插件单独调整。"
+                    "target": "启用后，新安装的 Beta 插件将默认自动启用。您仍可在“添加插件”表单中为单个插件单独调整。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "开启后，每次 Obsidian 启动时都会检查并安装 Beta 插件更新。固定版本不会自动更新。",
-                    "target": "开启后，每次 Obsidian 启动时都会检查并安装 Beta 插件更新。固定版本不会自动更新。"
+                    "target": "启用后，每次 Obsidian 启动时都会检查并安装 Beta 插件更新。固定版本不会自动更新。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "开启后，每次 Obsidian 启动时都会检查并安装 Beta 主题更新。",
-                    "target": "开启后，每次 Obsidian 启动时都会检查并安装 Beta 主题更新。"
+                    "target": "启用后，每次 Obsidian 启动时都会检查并安装 Beta 主题更新。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "开启后，添加新插件时会默认选择最新版本。",
-                    "target": "开启后，添加新插件时会默认选择最新版本。"
+                    "target": "启用后，添加新插件时会默认选择最新版本。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "开启后，可以安装要求更高 Obsidian 版本的插件，也可以在移动端安装仅支持桌面端的插件。",
-                    "target": "开启后，可以安装要求更高 Obsidian 版本的插件，也可以在移动端安装仅支持桌面端的插件。"
+                    "target": "启用后，可以安装要求更高 Obsidian 版本的插件，也可以在移动端安装仅支持桌面端的插件。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "开启后，BRAT 会用弹窗提示安装、更新等操作状态。关闭后不再显示这些通知。",
-                    "target": "开启后，BRAT 会用弹窗提示安装、更新等操作状态。关闭后不再显示这些通知。"
+                    "target": "启用后，BRAT 会用弹窗提示安装、更新等操作状态。关闭后不再显示这些通知。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "开启后，插件更新记录会写入日志文件。",
-                    "target": "开启后，插件更新记录会写入日志文件。"
+                    "target": "启用后，插件更新记录会写入日志文件。"
                 },
                 {
                     "type": "ObjectProperty",
@@ -490,7 +490,7 @@
                     "type": "ObjectProperty",
                     "name": "desc",
                     "source": "开启后，日志会记录更多排查信息。",
-                    "target": "开启后，日志会记录更多排查信息。"
+                    "target": "启用后，日志会记录更多排查信息。"
                 },
                 {
                     "type": "ObjectProperty",
@@ -508,55 +508,55 @@
                     "type": "ObjectProperty",
                     "name": "heading",
                     "source": "Überwachung",
-                    "target": "Überwachung"
+                    "target": "监控"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "heading",
                     "source": "GitHub Personal Access Token",
-                    "target": "GitHub Personal Access Token"
+                    "target": "GitHub 个人访问令牌"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "heading",
                     "source": "Monitoring",
-                    "target": "Monitoring"
+                    "target": "监控"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "heading",
                     "source": "Beta plugin list",
-                    "target": "Beta plugin list"
+                    "target": "Beta 插件列表"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "heading",
                     "source": "Beta themes list",
-                    "target": "Beta themes list"
+                    "target": "Beta 主题列表"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "heading",
                     "source": "監視",
-                    "target": "監視"
+                    "target": "监控"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "heading",
                     "source": "GitHub 個人アクセストークン",
-                    "target": "GitHub 個人アクセストークン"
+                    "target": "GitHub 个人访问令牌"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "heading",
                     "source": "Beta プラグイン一覧",
-                    "target": "Beta プラグイン一覧"
+                    "target": "Beta 插件列表"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "heading",
                     "source": "Beta テーマ一覧",
-                    "target": "Beta テーマ一覧"
+                    "target": "Beta 主题列表"
                 },
                 {
                     "type": "ObjectProperty",
@@ -586,13 +586,13 @@
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "Repository",
-                    "target": "Repository"
+                    "target": "仓库"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "label",
                     "source": "リポジトリ",
-                    "target": "リポジトリ"
+                    "target": "仓库"
                 },
                 {
                     "type": "ObjectProperty",
@@ -604,229 +604,229 @@
                     "type": "ObjectProperty",
                     "name": "message",
                     "source": "Invalid token format",
-                    "target": "Invalid token format"
+                    "target": "令牌格式无效"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "message",
                     "source": "No error",
-                    "target": "No error"
+                    "target": "无错误"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "message",
                     "source": "Token has expired",
-                    "target": "Token has expired"
+                    "target": "令牌已过期"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "message",
                     "source": "Token lacks required scopes. Check documentation for requirements.",
-                    "target": "Token lacks required scopes. Check documentation for requirements."
+                    "target": "令牌缺少所需的作用域。请查阅文档了解相关要求。"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Beta-Plugins nach der Installation automatisch aktivieren",
-                    "target": "Beta-Plugins nach der Installation automatisch aktivieren"
+                    "target": "安装后自动启用 Beta 插件"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Beta-Plugins beim Start automatisch aktualisieren",
-                    "target": "Beta-Plugins beim Start automatisch aktualisieren"
+                    "target": "启动时自动更新 Beta 插件"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Beta-Themes beim Start automatisch aktualisieren",
-                    "target": "Beta-Themes beim Start automatisch aktualisieren"
+                    "target": "启动时自动更新 Beta 主题"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Neueste Plugin-Version standardmäßig auswählen",
-                    "target": "Neueste Plugin-Version standardmäßig auswählen"
+                    "target": "默认选择最新插件版本"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Inkompatible Plugins erlauben",
-                    "target": "Inkompatible Plugins erlauben"
+                    "target": "允许不兼容的插件"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Benachrichtigungen aktivieren",
-                    "target": "Benachrichtigungen aktivieren"
+                    "target": "启用通知"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Protokollierung aktivieren",
-                    "target": "Protokollierung aktivieren"
+                    "target": "启用日志记录"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Speicherort der BRAT-Protokolldatei",
-                    "target": "Speicherort der BRAT-Protokolldatei"
+                    "target": "BRAT 日志文件存储位置"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Ausführliche Protokollierung aktivieren",
-                    "target": "Ausführliche Protokollierung aktivieren"
+                    "target": "启用详细日志记录"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Persönliches Zugriffstoken",
-                    "target": "Persönliches Zugriffstoken"
+                    "target": "个人访问令牌"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Auto-enable plugins after installation",
-                    "target": "Auto-enable plugins after installation"
+                    "target": "安装后自动启用插件"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Auto-update plugins at startup",
-                    "target": "Auto-update plugins at startup"
+                    "target": "启动时自动更新插件"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Auto-update themes at startup",
-                    "target": "Auto-update themes at startup"
+                    "target": "启动时自动更新主题"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Select latest plugin version by default",
-                    "target": "Select latest plugin version by default"
+                    "target": "默认选择最新插件版本"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Allow incompatible plugins",
-                    "target": "Allow incompatible plugins"
+                    "target": "允许不兼容的插件"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Enable notifications",
-                    "target": "Enable notifications"
+                    "target": "启用通知"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Enable logging",
-                    "target": "Enable logging"
+                    "target": "启用日志记录"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "BRAT log file location",
-                    "target": "BRAT log file location"
+                    "target": "BRAT 日志文件位置"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Enable verbose logging",
-                    "target": "Enable verbose logging"
+                    "target": "启用详细日志记录"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Debugging mode",
-                    "target": "Debugging mode"
+                    "target": "调试模式"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Personal access token",
-                    "target": "Personal access token"
+                    "target": "个人访问令牌"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "GitHub token",
-                    "target": "GitHub token"
+                    "target": "GitHub 令牌"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "インストール後に Beta プラグインを自動で有効化",
-                    "target": "インストール後に Beta プラグインを自動で有効化"
+                    "target": "安装后自动启用 Beta 插件"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "起動時に Beta プラグインを自動更新",
-                    "target": "起動時に Beta プラグインを自動更新"
+                    "target": "启动时自动更新 Beta 插件"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "起動時に Beta テーマを自動更新",
-                    "target": "起動時に Beta テーマを自動更新"
+                    "target": "启动时自动更新 Beta 主题"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "既定で最新のプラグインバージョンを選択",
-                    "target": "既定で最新のプラグインバージョンを選択"
+                    "target": "默认选择最新插件版本"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "互換性のないプラグインを許可",
-                    "target": "互換性のないプラグインを許可"
+                    "target": "允许不兼容的插件"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "通知を有効化",
-                    "target": "通知を有効化"
+                    "target": "启用通知"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "ログを有効化",
-                    "target": "ログを有効化"
+                    "target": "启用日志"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "BRAT ログファイルの場所",
-                    "target": "BRAT ログファイルの場所"
+                    "target": "BRAT 日志文件位置"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "詳細ログを有効化",
-                    "target": "詳細ログを有効化"
+                    "target": "启用详细日志"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "デバッグモード",
-                    "target": "デバッグモード"
+                    "target": "调试模式"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "個人アクセストークン",
-                    "target": "個人アクセストークン"
+                    "target": "个人访问令牌"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "GitHub トークン",
-                    "target": "GitHub トークン"
+                    "target": "GitHub 令牌"
                 },
                 {
                     "type": "ObjectProperty",
@@ -904,139 +904,139 @@
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Plugins: Add a beta plugin for testing (with or without version)",
-                    "target": "Plugins: Add a beta plugin for testing (with or without version)"
+                    "target": "插件：添加一个用于测试的测试版插件（带或不带版本号）"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Plugins: Check for updates to all beta plugins and UPDATE",
-                    "target": "Plugins: Check for updates to all beta plugins and UPDATE"
+                    "target": "插件：检查所有测试版插件的更新并更新"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Plugins: Only check for updates to beta plugins, but don't Update",
-                    "target": "Plugins: Only check for updates to beta plugins, but don't Update"
+                    "target": "插件：仅检查测试版插件的更新，但不进行更新"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Plugins: Choose a single plugin version to update",
-                    "target": "Plugins: Choose a single plugin version to update"
+                    "target": "插件：选择要更新的单个插件版本"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Plugins: Choose a single plugin to reinstall",
-                    "target": "Plugins: Choose a single plugin to reinstall"
+                    "target": "插件：选择要重新安装的单个插件"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Plugins: Restart a plugin that is already installed",
-                    "target": "Plugins: Restart a plugin that is already installed"
+                    "target": "插件：重新启动已安装的插件"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Plugins: Disable a plugin - toggle it off",
-                    "target": "Plugins: Disable a plugin - toggle it off"
+                    "target": "插件：禁用插件 - 将其切换为关闭"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Plugins: Enable a plugin - toggle it on",
-                    "target": "Plugins: Enable a plugin - toggle it on"
+                    "target": "插件：启用插件 - 将其切换为开启"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Plugins: Open the GitHub repository for a plugin",
-                    "target": "Plugins: Open the GitHub repository for a plugin"
+                    "target": "插件：打开插件的 GitHub 仓库"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Plugins: Open the community page for a plugin",
-                    "target": "Plugins: Open the community page for a plugin"
+                    "target": "插件：打开插件的社区页面"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Themes: Open the GitHub repository for a theme (appearance)",
-                    "target": "Themes: Open the GitHub repository for a theme (appearance)"
+                    "target": "主题：打开主题（外观）的 GitHub 仓库"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Plugins: Open Plugin Settings Tab",
-                    "target": "Plugins: Open Plugin Settings Tab"
+                    "target": "插件：打开插件设置选项卡"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Themes: Grab a beta theme for testing from a Github repository",
-                    "target": "Themes: Grab a beta theme for testing from a Github repository"
+                    "target": "主题：从 GitHub 仓库获取测试版主题"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Themes: Update beta themes",
-                    "target": "Themes: Update beta themes"
+                    "target": "主题：更新测试版主题"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Plugins: Remove a graduated plugin from BRAT (keep installed)",
-                    "target": "Plugins: Remove a graduated plugin from BRAT (keep installed)"
+                    "target": "插件：从 BRAT 中移除已毕业插件（保留已安装版本）"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "Plugins: Update a graduated plugin to stable release and remove from BRAT",
-                    "target": "Plugins: Update a graduated plugin to stable release and remove from BRAT"
+                    "target": "插件：将已毕业插件更新至稳定版并从 BRAT 中移除"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "name",
                     "source": "All Commands list",
-                    "target": "All Commands list"
+                    "target": "全部命令列表"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "placeholder",
                     "source": "Beispiel: BRAT-log",
-                    "target": "Beispiel: BRAT-log"
+                    "target": "示例：BRAT-log"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "placeholder",
                     "source": "Repository (Beispiel: https://GitHub.com/githubusername/repository-name)",
-                    "target": "Repository (Beispiel: https://GitHub.com/githubusername/repository-name)"
+                    "target": "仓库（示例：https://GitHub.com/githubusername/repository-name）"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "placeholder",
                     "source": "Example: BRAT-log",
-                    "target": "Example: BRAT-log"
+                    "target": "示例：BRAT-log"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "placeholder",
                     "source": "Repository (example: https://GitHub.com/githubusername/repository-name)",
-                    "target": "Repository (example: https://GitHub.com/githubusername/repository-name)"
+                    "target": "仓库（示例：https://GitHub.com/githubusername/repository-name）"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "placeholder",
                     "source": "例：BRAT-log",
-                    "target": "例：BRAT-log"
+                    "target": "示例：BRAT-log"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "placeholder",
                     "source": "リポジトリ（例：https://GitHub.com/githubusername/repository-name）",
-                    "target": "リポジトリ（例：https://GitHub.com/githubusername/repository-name）"
+                    "target": "仓库（示例：https://GitHub.com/githubusername/repository-name）"
                 },
                 {
                     "type": "ObjectProperty",
@@ -1054,7 +1054,7 @@
                     "type": "ObjectProperty",
                     "name": "text",
                     "source": "✓ Valid token",
-                    "target": "✓ Valid token"
+                    "target": "✓ 有效令牌"
                 },
                 {
                     "type": "ObjectProperty",
@@ -1078,13 +1078,13 @@
                     "type": "ObjectProperty",
                     "name": "text",
                     "source": "Learn more",
-                    "target": "Learn more"
+                    "target": "了解更多"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "title",
                     "source": "Version auswählen",
-                    "target": "Version auswählen"
+                    "target": "选择版本"
                 },
                 {
                     "type": "ObjectProperty",
@@ -1096,7 +1096,7 @@
                     "type": "ObjectProperty",
                     "name": "title",
                     "source": "バージョンを選択",
-                    "target": "バージョンを選択"
+                    "target": "选择版本"
                 },
                 {
                     "type": "ObjectProperty",

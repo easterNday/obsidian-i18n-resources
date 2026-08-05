@@ -1,0 +1,3510 @@
+{
+    "schemaVersion": 1,
+    "metadata": {
+        "plugin": "obsidian-excalidraw-plugin",
+        "version": "1.0.0",
+        "title": "Excalidraw",
+        "description": "Excalidraw Localization & Tweaks",
+        "language": "zh-cn",
+        "supportedVersions": "2.26.3",
+        "author": ""
+    },
+    "dict": {
+        "main.js": {
+            "ast": [
+                {
+                    "type": "AssignmentExpression",
+                    "name": "innerText",
+                    "source": "未发现过期文件。",
+                    "target": "未发现过期文件。"
+                },
+                {
+                    "type": "AssignmentExpression",
+                    "name": "innerText",
+                    "source": "选择要打开的文件。",
+                    "target": "选择要打开的文件。"
+                },
+                {
+                    "type": "AssignmentExpression",
+                    "name": "textContent",
+                    "source": "\n              .metadata-container { display: none !important; }\n              .cm-line:has(.cm-hmd-frontmatter) { display: none !important; }\n            ",
+                    "target": "\n              .metadata-container { display: none !important; }\n              .cm-line:has(.cm-hmd-frontmatter) { display: none !important; }\n            "
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "marker",
+                    "target": "marker"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "fountain",
+                    "target": "fountain"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "finetip",
+                    "target": "finetip"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "highlighter",
+                    "target": "highlighter"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "default",
+                    "target": "default"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "solid",
+                    "target": "solid"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "hachure",
+                    "target": "hachure"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "dashed",
+                    "target": "虚线"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "zigzag",
+                    "target": "锯齿线"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "dots",
+                    "target": "点线"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "bold",
+                    "target": "粗体"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "medium",
+                    "target": "中等"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "thin",
+                    "target": "细体"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "false",
+                    "target": "否"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "true",
+                    "target": "是"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "save",
+                    "target": "保存"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "dark",
+                    "target": "深色"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "light",
+                    "target": "浅色"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "transparent",
+                    "target": "透明"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "selected",
+                    "target": "已选择"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "all",
+                    "target": "全部"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "embed",
+                    "target": "嵌入"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "tray",
+                    "target": "托盘"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "compact",
+                    "target": "紧凑"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "full",
+                    "target": "完整"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "mobile",
+                    "target": "移动"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "xai",
+                    "target": "xai"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "google",
+                    "target": "google"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "anthropic",
+                    "target": "anthropic"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "openai",
+                    "target": "openai"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "vault",
+                    "target": "vault"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "几乎从不（每 15 分钟）",
+                    "target": "几乎从不（每 15 分钟）"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "很少（每 5 分钟）",
+                    "target": "很少（每 5 分钟）"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "中等（每 60 秒）",
+                    "target": "中等（每 60 秒）"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "频繁（每 30 秒）",
+                    "target": "频繁（每 30 秒）"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "非常频繁（每15秒）",
+                    "target": "非常频繁（每15秒）"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "几乎不刷新（每5分钟）",
+                    "target": "几乎不刷新（每5分钟）"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "较少（每1分钟）",
+                    "target": "较少（每1分钟）"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "中等（每30秒）",
+                    "target": "中等（每30秒）"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "频繁（每20秒）",
+                    "target": "频繁（每20秒）"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "非常频繁（每10秒）",
+                    "target": "非常频繁（每10秒）"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "gray",
+                    "target": "gray"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "colorful",
+                    "target": "colorful"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "none",
+                    "target": "none"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "view",
+                    "target": "view"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "zen",
+                    "target": "zen"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "normal",
+                    "target": "normal"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "always",
+                    "target": "始终"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "never",
+                    "target": "从不"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "excalidraw",
+                    "target": "excalidraw"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "Excalidraw",
+                    "target": "Excalidraw"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "PNG",
+                    "target": "PNG"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "SVG",
+                    "target": "SVG"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createDiv",
+                    "source": "excalidraw-search document-search-container",
+                    "target": "excalidraw-search document-search-container"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createDiv",
+                    "source": "search-input-container document-search-input",
+                    "target": "search-input-container document-search-input"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createDiv",
+                    "source": "suggestion",
+                    "target": "suggestion"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createDiv",
+                    "source": "setting-item-description excalidraw-settings-links-container",
+                    "target": "setting-item-description excalidraw-settings-links-container"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createDiv",
+                    "source": "coffee",
+                    "target": "coffee"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createDiv",
+                    "source": "div",
+                    "target": "div"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "audio",
+                    "target": "audio"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "select",
+                    "target": "select"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "button",
+                    "target": "button"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "option",
+                    "target": "option"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "canvas",
+                    "target": "canvas"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "img",
+                    "target": "img"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "iframe",
+                    "target": "iframe"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "input",
+                    "target": "input"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "mark",
+                    "target": "mark"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "hr",
+                    "target": "hr"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "label",
+                    "target": "label"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "small",
+                    "target": "small"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "table",
+                    "target": "table"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "tr",
+                    "target": "tr"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "thead",
+                    "target": "thead"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "th",
+                    "target": "th"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "tbody",
+                    "target": "tbody"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "td",
+                    "target": "td"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "tfoot",
+                    "target": "tfoot"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "details",
+                    "target": "details"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "summary",
+                    "target": "summary"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "br",
+                    "target": "br"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "code",
+                    "target": "code"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "Error loading locale",
+                    "target": "加载语言环境时出错"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "unexpected error in getFileFromURLFallback",
+                    "target": "getFileFromURLFallback 中出现意外错误"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "unexpected error in parsing sidepanel tab entry",
+                    "target": "解析侧面板标签条目时出现意外错误"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "unexpected error in canCreateWorkerFromBlob",
+                    "target": "canCreateWorkerFromBlob 中出现意外错误"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "unexpected error in getResolvedCacheData",
+                    "target": "getResolvedCacheData 中出现意外错误"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "unexpected error in resolveTitleFromOEmbed",
+                    "target": "在 resolveTitleFromOEmbed 中发生意外错误"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "unexpected error in resolveTitleFromPage",
+                    "target": "在 resolveTitleFromPage 中发生意外错误"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "unexpected error in addTextWithOEmbed",
+                    "target": "在 addTextWithOEmbed 中发生意外错误"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "导出为 PDF 失败：",
+                    "target": "导出为 PDF 失败："
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "复制 SVG 到剪贴板失败：",
+                    "target": "复制 SVG 到剪贴板失败："
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "开始编辑出错：",
+                    "target": "开始编辑出错："
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "停止编辑出错：",
+                    "target": "停止编辑出错："
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "unexpected error in decodeBase64",
+                    "target": "在 decodeBase64 中发生意外错误"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "unexpected error in decodeObfuscatedAPIKeyPayload",
+                    "target": "在 decodeObfuscatedAPIKeyPayload 中发生意外错误"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "unexpected error in pasteCodeBlock",
+                    "target": "在 pasteCodeBlock 中发生意外错误"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "unexpected error in renderEmbeddable",
+                    "target": "渲染可嵌入内容时出现意外错误"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "解析给定 SVG 时出错：",
+                    "target": "解析给定 SVG 时出错："
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "Failed to parse Excalidraw clipboard string:",
+                    "target": "解析 Excalidraw 剪贴板字符串失败："
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "Invalid input. Expected array of elements or clipboard string.",
+                    "target": "输入无效。应为元素数组或剪贴板字符串。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "unexpected error in getSVG",
+                    "target": "获取 SVG 时出现意外错误"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "加载字体出错：",
+                    "target": "加载字体出错："
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "添加 ObserverManager 出错",
+                    "target": "添加 ObserverManager 出错"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "加载 Excalidraw 包出错",
+                    "target": "加载 Excalidraw 包出错"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "注册命令出错",
+                    "target": "注册命令出错"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "注册事件监听器出错",
+                    "target": "注册事件监听器出错"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "Error parsing pasted Excalidraw element",
+                    "target": "解析粘贴的 Excalidraw 元素时出错"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "Stencil library migration failed",
+                    "target": "模板库迁移失败"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "Could not reload stencil libraries",
+                    "target": "无法重新加载模板库"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "加载插件设置出错",
+                    "target": "加载插件设置出错"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "初始化 Excalidraw Automate 时出错",
+                    "target": "初始化 Excalidraw Automate 时出错"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "Error adding Markdown post processor",
+                    "target": "添加 Markdown 后处理器时出错"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "初始化压缩工作线程时出错",
+                    "target": "初始化压缩工作线程时出错"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "初始化 Excalidraw 配置时出错",
+                    "target": "初始化 Excalidraw 配置时出错"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "注册 monkey patches 时出错",
+                    "target": "注册 monkey patches 时出错"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "初始化样式管理器时出错",
+                    "target": "初始化样式管理器时出错"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "初始化脚本引擎时出错",
+                    "target": "初始化脚本引擎时出错"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "初始化图像缓存时出错",
+                    "target": "初始化图像缓存时出错"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "切换视图到 Excalidraw 时出错",
+                    "target": "切换视图到 Excalidraw 时出错"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "打开发布说明时出错",
+                    "target": "打开发布说明时出错"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "运行启动脚本时出错",
+                    "target": "运行启动脚本时出错"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "设置编辑器处理器时出错",
+                    "target": "设置编辑器处理器时出错"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "注册脚本 install-codeblock 处理器时出错",
+                    "target": "注册脚本 install-codeblock 处理器时出错"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "注册编辑器建议器时出错",
+                    "target": "注册编辑器建议器时出错"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "设置属性类型时出错",
+                    "target": "设置属性类型时出错"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "log",
+                    "source": "正在添加 CMAP 格式 12（必需！）",
+                    "target": "正在添加 CMAP 格式 12（必需！）"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "log",
+                    "source": "ISECT[], ",
+                    "target": "ISECT[], "
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "log",
+                    "source": "从此处返回",
+                    "target": "从此处返回"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "log",
+                    "source": "WS",
+                    "target": "WS"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "log",
+                    "source": "RS",
+                    "target": "RS"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "log",
+                    "source": "by",
+                    "target": "by"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "log",
+                    "source": "(d =",
+                    "target": "(d ="
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "log",
+                    "source": "---执行 FPGM---",
+                    "target": "---执行 FPGM---"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "log",
+                    "source": "---执行 PREP---",
+                    "target": "---执行 PREP---"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "log",
+                    "source": "注意：后续的提示错误已被静默处理",
+                    "target": "注意：后续的提示错误已被静默处理"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "log",
+                    "source": "---执行 COMPOSITE---",
+                    "target": "---执行 COMPOSITE---"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "log",
+                    "source": "---执行 GLYPH---",
+                    "target": "---执行 GLYPH---"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "log",
+                    "source": "正在处理字形",
+                    "target": "正在处理字形"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "log",
+                    "source": "字形处理完成",
+                    "target": "字形处理完成"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setButtonText",
+                    "source": "5 Min",
+                    "target": "5 分钟"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setButtonText",
+                    "source": "30 Min",
+                    "target": "30 分钟"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setButtonText",
+                    "source": "1 Hour",
+                    "target": "1 小时"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setButtonText",
+                    "source": "导入 PDF",
+                    "target": "导入 PDF"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setButtonText",
+                    "source": "OK",
+                    "target": "确定"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "例如：1,3-5,7,9-10",
+                    "target": "例如：1,3-5,7,9-10"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "请先选择文档",
+                    "target": "请先选择文档"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "导入后在画布上锁定页面",
+                    "target": "导入后在画布上锁定页面"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "导入方向",
+                    "target": "导入方向"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "列数",
+                    "target": "列数"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "行数",
+                    "target": "行数"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "页面间距大小",
+                    "target": "页面间距大小"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "导入页面尺寸",
+                    "target": "导入页面尺寸"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setPlaceholder",
+                    "source": "YYYY-MM-DD HH.mm.ss",
+                    "target": "YYYY-MM-DD HH.mm.ss"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setPlaceholder",
+                    "source": "输入数字",
+                    "target": "输入数字"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setPlaceholder",
+                    "source": "输入数字，例如 500",
+                    "target": "输入数字，例如 500"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setPlaceholder",
+                    "source": "输入数字，例如 800",
+                    "target": "输入数字，例如 800"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setPlaceholder",
+                    "source": "例如：preamble.sty",
+                    "target": "例如：preamble.sty"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setText",
+                    "source": "Excalidraw sidepanel is empty. Run a panel-enabled Excalidraw script to add a panel.",
+                    "target": "Excalidraw 侧面板为空。请运行支持面板的 Excalidraw 脚本以添加面板。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setText",
+                    "source": "导入 PDF",
+                    "target": "导入 PDF"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setText",
+                    "source": "无匹配结果",
+                    "target": "无匹配结果"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setText",
+                    "source": "恭喜你，光荣的骑士！",
+                    "target": "恭喜你，光荣的骑士！"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setText",
+                    "source": "过期的 SVG 文件",
+                    "target": "过期的 SVG 文件"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTooltip",
+                    "source": "ESC",
+                    "target": "ESC"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "warn",
+                    "source": "TTD loadChats 失败",
+                    "target": "TTD loadChats 失败"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "warn",
+                    "source": "TTD saveChats 失败",
+                    "target": "TTD saveChats 失败"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "warn",
+                    "source": "PolyBool：警告：检测到零长度线段；你的 epsilon 可能过小或过大",
+                    "target": "PolyBool：警告：检测到零长度线段；你的 epsilon 可能过小或过大"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "warn",
+                    "source": "Undefined CHARARRAY encountered and treated as an empty string. This is probably caused by a missing glyph name.",
+                    "target": "遇到未定义的 CHARARRAY，已将其视为空字符串。这可能是由于缺少字形名称所致。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "warn",
+                    "source": "Font.toBuffer 已弃用。请改用 Font.toArrayBuffer。",
+                    "target": "Font.toBuffer 已弃用。请改用 Font.toArrayBuffer。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "warn",
+                    "source": "无法下载字体文件。请尝试使用其他浏览器。",
+                    "target": "无法下载字体文件。请尝试使用其他浏览器。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "warn",
+                    "source": "仅支持第一个字距子表。",
+                    "target": "仅支持第一个字距子表。"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "Excalidraw 图像缓存已初始化 - 现在可以重新尝试打开受损的绘图。",
+                    "target": "Excalidraw 图像缓存已初始化 - 现在可以重新尝试打开受损的绘图。"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "Mermaid 图像仅在 Obsidian 1.4.14 及以上版本受支持。请更新 Obsidian 以查看此绘图中的 Mermaid 图像。Obsidian 移动版 1.4.14 目前仅对 Obsidian 内测用户可用",
+                    "target": "Mermaid 图像仅在 Obsidian 1.4.14 及以上版本受支持。请更新 Obsidian 以查看此绘图中的 Mermaid 图像。Obsidian 移动版 1.4.14 目前仅对 Obsidian 内测用户可用"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "无法固定此操作",
+                    "target": "无法固定此操作"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "Sorry, cannot edit rotated Markdown documents",
+                    "target": "抱歉，无法编辑旋转的 Markdown 文档"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "AI API key is not set. Please set it in plugin settings.",
+                    "target": "AI API 密钥未设置。请在插件设置中进行设置。"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "On drop hook error. See console log for details",
+                    "target": "拖放钩子出错。详情请参阅控制台日志。"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "Not imported to vault. Embedded with local uri.",
+                    "target": "未导入到仓库。已通过本地 URI 嵌入。"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "保存成功",
+                    "target": "保存成功"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "未知错误，保存耗时过长",
+                    "target": "未知错误，保存耗时过长"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "Selected element already has a link. Inserting link as text.",
+                    "target": "所选元素已有链接。链接将作为文本插入。"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "意外错误",
+                    "target": "意外错误"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "未找到图像",
+                    "target": "未找到图像"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "Attempting to download image from URL. This may take a long while. The operation will time out after max 1 minute",
+                    "target": "正在尝试从 URL 下载图像。此操作可能需要较长时间，最长将在 1 分钟后超时。"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "失败。无法下载图像！",
+                    "target": "失败。无法下载图像！"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "图像已成功转换为本地文件",
+                    "target": "图像已成功转换为本地文件"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "图像裁剪不支持多帧。将从遮罩中丢弃帧。",
+                    "target": "图像裁剪不支持多帧。将从遮罩中丢弃帧。"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "未找到图像。无法裁剪。",
+                    "target": "未找到图像。无法裁剪。"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "未找到文件。NewExcalidraw Drawing 创建时间过长。请重试。",
+                    "target": "未找到文件。NewExcalidraw Drawing 创建时间过长。请重试。"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "添加 ObserverManager 时出错",
+                    "target": "添加 ObserverManager 时出错"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "加载 Excalidraw 包时出错。某些功能可能无法正常工作。",
+                    "target": "加载 Excalidraw 包时出错。某些功能可能无法正常工作。"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "Aborting OCR because there are no image or freedraw elements on the canvas.",
+                    "target": "中止 OCR，因为画布上没有图像或自由绘制元素。"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "该绘图已处理完毕，你将在 Markdown 视图模式的 frontmatter 中找到结果。如果你是在 Excalidraw 的 Obsidian 面板中运行该命令，则可以按 CTRL(CMD)+单击该命令以强制重新扫描。",
+                    "target": "该绘图已处理完毕，你将在 Markdown 视图模式的 frontmatter 中找到结果。如果你是在 Excalidraw 的 Obsidian 面板中运行该命令，则可以按 CTRL(CMD)+单击该命令以强制重新扫描。"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "处理你的请求时出现问题。请查看开发者控制台以获取更多信息。",
+                    "target": "处理你的请求时出现问题。请查看开发者控制台以获取更多信息。"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "注册命令时出错",
+                    "target": "注册命令时出错"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "压缩字符串已损坏。无法解压数据。",
+                    "target": "压缩字符串已损坏。无法解压数据。"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "Select a single embeddable element and try again",
+                    "target": "请选择一个可嵌入的元素，然后重试。"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "Select at least one embeddable element and try again",
+                    "target": "请至少选择一个可嵌入元素后重试"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "Select a single image element and try again",
+                    "target": "请选择单个图像元素后重试"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "请重试。",
+                    "target": "请重试。"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "请选择一张笔记背面的卡片后重试",
+                    "target": "请选择一张笔记背面的卡片后重试"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "The selected embeddable is not a back-of-the-note card.",
+                    "target": "所选的可嵌入对象并非笔记背面的卡片。"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "Select a single PDF embeddable and try again",
+                    "target": "请选择单个 PDF 可嵌入对象后重试"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "Select a single image element or single PDF embeddable and try again",
+                    "target": "请选择单个图像元素或单个 PDF 可嵌入对象后重试"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "加载插件设置时出错",
+                    "target": "加载插件设置时出错"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "Error adding Markdown post processor",
+                    "target": "添加 Markdown 后处理器时出错"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "初始化压缩工作线程时出错",
+                    "target": "初始化压缩工作线程时出错"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "初始化 Excalidraw 配置时出错",
+                    "target": "初始化 Excalidraw 配置时出错"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "注册 monkey patches 时出错",
+                    "target": "注册 monkey patches 时出错"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "初始化样式管理器时出错",
+                    "target": "初始化样式管理器时出错"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "初始化脚本引擎时出错",
+                    "target": "初始化脚本引擎时出错"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "初始化图像缓存时出错",
+                    "target": "初始化图像缓存时出错"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "切换视图到 Excalidraw 时出错",
+                    "target": "切换视图到 Excalidraw 时出错"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "打开发布说明时出错",
+                    "target": "打开发布说明时出错"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "运行启动脚本时出错",
+                    "target": "运行启动脚本时出错"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "设置编辑器处理器时出错",
+                    "target": "设置编辑器处理器时出错"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "注册脚本 install-codeblock 处理器时出错",
+                    "target": "注册脚本 install-codeblock 处理器时出错"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "注册编辑器建议器时出错",
+                    "target": "注册编辑器建议器时出错"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "设置属性类型时出错",
+                    "target": "设置属性类型时出错"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "aria-label",
+                    "source": "关闭侧边面板标签页",
+                    "target": "关闭侧边面板标签页"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "boxStrokeColor",
+                    "source": "transparent",
+                    "target": "transparent"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "caption",
+                    "source": "Area",
+                    "target": "区域"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "caption",
+                    "source": "Link",
+                    "target": "链接"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "caption",
+                    "source": "Group",
+                    "target": "分组"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "caption",
+                    "source": "Frame",
+                    "target": "框架"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "caption",
+                    "source": "剪裁框架",
+                    "target": "剪裁框架"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "excalidraw-prompt-center filepath",
+                    "target": "excalidraw-prompt-center filepath"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "dropdown excalidraw-font-picker",
+                    "target": "dropdown excalidraw-font-picker"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "excalidraw-markdown-image-editor__appearance excalidraw-markdown-image-editor__transclusion-appearance",
+                    "target": "excalidraw-markdown-image-editor__appearance excalidraw-markdown-image-editor__transclusion-appearance"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "ToolIcon_type_button ToolIcon_size_small ToolIcon_type_button--show ToolIcon",
+                    "target": "ToolIcon_type_button ToolIcon_size_small ToolIcon_type_button--show ToolIcon"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "embeddable-menu excalidraw-selected-element-menu is-hidden",
+                    "target": "embeddable-menu excalidraw-selected-element-menu is-hidden"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "Island",
+                    "target": "Island"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "excalidraw-path-warning mod-warning",
+                    "target": "excalidraw-path-warning mod-warning"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "setting-item-description excalidraw-mastery-promo",
+                    "target": "setting-item-description excalidraw-mastery-promo"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "提供 ExcalidrawAutomate 函数和属性帮助的实用函数。建议从开发者控制台调用此函数，将帮助信息输出到控制台。",
+                    "target": "提供 ExcalidrawAutomate 函数和属性帮助的实用函数。建议从开发者控制台调用此函数，将帮助信息输出到控制台。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "如果文件是 Excalidraw Mask 文件则返回 true。如果未提供文件，函数将使用 ea.targetView.file",
+                    "target": "如果文件是 Excalidraw Mask 文件则返回 true。如果未提供文件，函数将使用 ea.targetView.file"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "ExcalidrawPlugin 对象",
+                    "target": "ExcalidrawPlugin 对象"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Obsidian.Modal 类的修改版，允许对话框在屏幕上拖动，并且不会使背景变暗。",
+                    "target": "Obsidian.Modal 类的修改版，允许对话框在屏幕上拖动，并且不会使背景变暗。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "The {} dictionary object, contains the ExcalidrawElements currently edited in Automate indexed by el.id",
+                    "target": "The {} dictionary object, contains the ExcalidrawElements currently edited in Automate indexed by el.id"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "包含 DataURL 的图片文件，以 fileId 为索引",
+                    "target": "包含 DataURL 的图片文件，以 fileId 为索引"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "对象的旋转角度（弧度）",
+                    "target": "对象的旋转角度（弧度）"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "'hachure' | 'cross-hatch' | 'solid'",
+                    "target": "'hachure' | 'cross-hatch' | 'solid'"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "'solid' | 'dashed' | 'dotted'",
+                    "target": "'solid' | 'dashed' | 'dotted'"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "0:建筑师\n1:艺术家\n2:漫画家",
+                    "target": "0:建筑师\n1:艺术家\n2:漫画家"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "100: 完全不透明\n0: 完全透明",
+                    "target": "100: 完全不透明\n0: 完全透明"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "设为 null 为“sharp”，否则笔画将为“round”<br>type: 1==LEGACY,<br>2==PROPORTIONAL RADIUS,<br>3==ADAPTIVE RADIUS, value: adaptive factor defaults to 32",
+                    "target": "设为 null 为“sharp”，否则笔画将为“round”<br>type: 1==LEGACY,<br>2==PROPORTIONAL RADIUS,<br>3==ADAPTIVE RADIUS, value: adaptive factor defaults to 32"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "1: Virgil，2:Helvetica，3:Cascadia，4:Local Font，5: Excalifont，6: Nunito，7: Lilita One，8: Comic Shanns，9: Liberation Sans",
+                    "target": "1: Virgil，2:Helvetica，3:Cascadia，4:Local Font，5: Excalifont，6: Nunito，7: Lilita One，8: Comic Shanns，9: Liberation Sans"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "'left' | 'right' | 'center'",
+                    "target": "'left' | 'right' | 'center'"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "供未来使用，目前无效果；'top' | 'bottom' | 'middle'",
+                    "target": "供未来使用，目前无效果；'top' | 'bottom' | 'middle'"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "'triangle' | 'dot' | 'arrow' | 'bar' | null",
+                    "target": "'triangle' | 'dot' | 'arrow' | 'bar' | null"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "'dark' | 'light'",
+                    "target": "'dark' | 'light'"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "设置 ea.style.roundness。0：为旧版值，3：为当前默认值，null 为尖角",
+                    "target": "设置 ea.style.roundness。0：为旧版值，3：为当前默认值，null 为尖角"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Add, modify keys in element customData and preserve existing keys.\nCreates customData={} if it does not exist.\nTakes the element ID for an element in the elementsDict and the new data to add or modify.\nTo delete keys set key value in newData to undefined. so {keyToBeDeleted:undefined} will be deleted.",
+                    "target": "在元素 customData 中添加、修改键，并保留现有键。\n如果 customData 不存在，则创建 customData={}。\n接受 elementsDict 中元素的 ID 以及要添加或修改的新数据。\n要删除键，请将 newData 中的键值设置为 undefined。因此 {keyToBeDeleted:undefined} 将被删除。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Copies current elements using template to clipboard, ready to be pasted into an excalidraw canvas",
+                    "target": "使用模板将当前元素复制到剪贴板，准备粘贴到 excalidraw 画布中"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "returns the elements and appState from a file, if the file is not an excalidraw file, it will return null",
+                    "target": "从文件中返回元素和 appState，如果该文件不是 excalidraw 文件，则返回 null"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Get all elements from ExcalidrawAutomate elementsDict",
+                    "target": "从 ExcalidrawAutomate elementsDict 获取所有元素"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Get single element from ExcalidrawAutomate elementsDict",
+                    "target": "从 ExcalidrawAutomate elementsDict 获取单个元素"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Returns an object describing the bound text element.\n@param element: ExcalidrawElement | ExcalidrawElement[] - The selected container with text (an array of 2 elements) to check.\nIf a text element is provided:\n - returns { eaElement } if the element is in ea.elementsDict\n - else (if searchInView is true) returns { sceneElement } if found in the targetView scene\nIf a container element is provided, searches for the bound text element:\n - returns { eaElement } if found in ea.elementsDict\n - else (if searchInView is true) returns { sceneElement } if found in the targetView scene\nIf not found, returns {}.\nDoes not add the text element to elementsDict.",
+                    "target": "返回一个描述绑定文本元素的对象。\n@param element: ExcalidrawElement | ExcalidrawElement[] - 所选容器及其文本（包含2个元素的数组）以进行检查。\n如果提供的是文本元素：\n - 如果该元素在 ea.elementsDict 中，则返回 { eaElement }\n - 否则（如果 searchInView 为 true），如果在 targetView 场景中找到，则返回 { sceneElement }\n如果提供的是容器元素，则搜索绑定的文本元素：\n - 如果找到于 ea.elementsDict 中，则返回 { eaElement }\n - 否则（如果 searchInView 为 true），如果在 targetView 场景中找到，则返回 { sceneElement }\n如果未找到，则返回 {}。\n不会将文本元素添加到 elementsDict。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Create a drawing and save it to filename.\nIf filename is null: default filename as defined in Excalidraw settings.\nIf folder is null: default folder as defined in Excalidraw settings\nReturns the path to the created file.\nfrontmatterKeys: {\n  \"excalidraw-plugin\"?: \"raw\" | \"parsed\";\n  \"excalidraw-link-prefix\"?: string;\n  \"excalidraw-link-brackets\"?: boolean;\n  \"excalidraw-url-prefix\"?: string;\n  \"excalidraw-export-transparent\"?: boolean;\n  \"excalidraw-export-dark\"?: boolean;\n  \"excalidraw-export-padding\"?: number;\n  \"excalidraw-export-pngscale\"?: number;\n  \"excalidraw-export-embed-scene\"?: boolean;\n  \"excalidraw-default-mode\"?: \"view\" | \"zen\";\n  \"excalidraw-onload-script\"?: string;\n  \"excalidraw-linkbutton-opacity\"?: number;\n  \"excalidraw-autoexport\"?: boolean;\n  \"excalidraw-mask\"?: boolean;\n  \"excalidraw-export-internal-links\"?: boolean;\n  \"cssclasses\"?: string;\n}",
+                    "target": "创建绘图并保存到文件名。\n如果文件名为 null：使用 Excalidraw 设置中定义的默认文件名。\n如果文件夹为 null：使用 Excalidraw 设置中定义的默认文件夹。\n返回创建文件的路径。\nfrontmatterKeys: {\n  \"excalidraw-plugin\"?: \"raw\" | \"parsed\";\n  \"excalidraw-link-prefix\"?: string;\n  \"excalidraw-link-brackets\"?: boolean;\n  \"excalidraw-url-prefix\"?: string;\n  \"excalidraw-export-transparent\"?: boolean;\n  \"excalidraw-export-dark\"?: boolean;\n  \"excalidraw-export-padding\"?: number;\n  \"excalidraw-export-pngscale\"?: number;\n  \"excalidraw-export-embed-scene\"?: boolean;\n  \"excalidraw-default-mode\"?: \"view\" | \"zen\";\n  \"excalidraw-onload-script\"?: string;\n  \"excalidraw-linkbutton-opacity\"?: number;\n  \"excalidraw-autoexport\"?: boolean;\n  \"excalidraw-mask\"?: boolean;\n  \"excalidraw-export-internal-links\"?: boolean;\n  \"cssclasses\"?: string;\n}"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Use ExcalidrawAutomate.getExportSettings(boolean,boolean) to create an ExportSettings object.\nUse ExcalidrawAutomate.getEmbeddedFilesLoader(boolean?) to create an EmbeddedFilesLoader object.",
+                    "target": "使用 ExcalidrawAutomate.getExportSettings(boolean,boolean) 创建 ExportSettings 对象。\n使用 ExcalidrawAutomate.getEmbeddedFilesLoader(boolean?) 创建 EmbeddedFilesLoader 对象。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Creates a PDF from the provided SVG elements with specified scaling and page properties.\n\n@param {Object} params - The parameters for creating the PDF.\n@param {SVGSVGElement[]} params.SVG - An array of SVG elements to be included in the PDF. If multiple SVGs are provided, each will be added to a new page.\n@param {PDFExportScale} [params.scale={ fitToPage: true, zoom: 1 }] - The scaling options for the SVG elements.\n@param {PDFPageProperties} [params.pageProps] - The properties for the PDF pages.\n@param {string} params.filename - The name of the PDF file to be created.\n@returns {Promise<ArrayBuffer>} - A promise that resolves to an ArrayBuffer containing the PDF data.\n\n@typedef {Object} PDFExportScale\n@property {boolean} fitToPage - Whether to fit the SVG to the page.\n@property {number} [zoom=1] - The zoom level for the SVG. Used only if fitToPage is false. If the SVG does not fit the page, it will be tiled over multiple pages.\n\n@typedef {Object} PDFPageProperties\n@property {{width: number, height: number}} [dimensions] - The dimensions of the PDF pages in pixels. Use getPageDimensions to get standard page sizes.\n@property {string} [backgroundColor] - The background color of the PDF pages.\n@property {PDFMargin} margin - The margins of the PDF pages in pixels.\n@property {PDFPageAlignment} alignment - The alignment of the SVG on the PDF pages.",
+                    "target": "根据提供的 SVG 元素及指定的缩放和页面属性创建 PDF。\n\n@param {Object} params - 创建 PDF 的参数。\n@param {SVGSVGElement[]} params.SVG - 要包含在 PDF 中的 SVG 元素数组。如果提供多个 SVG，每个将添加到新页面。\n@param {PDFExportScale} [params.scale={ fitToPage: true, zoom: 1 }] - SVG 元素的缩放选项。\n@param {PDFPageProperties} [params.pageProps] - PDF 页面的属性。\n@param {string} params.filename - 要创建的 PDF 文件名。\n@returns {Promise<ArrayBuffer>} - 解析为包含 PDF 数据的 ArrayBuffer 的 Promise。\n\n@typedef {Object} PDFExportScale\n@property {boolean} fitToPage - 是否将 SVG 适应页面。\n@property {number} [zoom=1] - SVG 的缩放级别。仅在 fitToPage 为 false 时使用。如果 SVG 不适合页面，将平铺到多个页面。\n\n@typedef {Object} PDFPageProperties\n@property {{width: number, height: number}} [dimensions] - PDF 页面的像素尺寸。使用 getPageDimensions 获取标准页面尺寸。\n@property {string} [backgroundColor] - PDF 页面的背景颜色。\n@property {PDFMargin} margin - PDF 页面的像素边距。\n@property {PDFPageAlignment} alignment - SVG 在 PDF 页面上的对齐方式。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Creates an SVG representation of the current view with specified options.\n\n@param {Object} options - The options for creating the SVG.\n@param {boolean} [options.withBackground=true] - Whether to include the background in the SVG.\n@param {\"light\" | \"dark\"} [options.theme] - The theme to use for the SVG.\n@param {FrameRenderingOptions} [options.frameRendering={enabled: true, name: true, outline: true, clip: true}] - The frame rendering options.\n@param {number} [options.padding] - The padding to apply around the SVG.\n@param {boolean} [options.selectedOnly=false] - Whether to include only the selected elements in the SVG.\n@param {boolean} [options.skipInliningFonts=false] - Whether to skip inlining fonts in the SVG.\n@param {boolean} [options.embedScene=false] - Whether to embed the scene in the SVG.\n@returns {Promise<SVGSVGElement>} A promise that resolves to the SVG element.\n\n@typedef {Object} FrameRenderingOptions\n@property {boolean} enabled - Whether frame rendering is enabled.\n@property {boolean} name - Whether to include the name in the frame rendering.\n@property {boolean} outline - Whether to include the outline in the frame rendering.\n@property {boolean} clip - Whether to clip the frame rendering.\n",
+                    "target": "使用指定选项创建当前视图的 SVG 表示。\n\n@param {Object} options - 创建 SVG 的选项。\n@param {boolean} [options.withBackground=true] - 是否在 SVG 中包含背景。\n@param {\"light\" | \"dark\"} [options.theme] - 用于 SVG 的主题。\n@param {FrameRenderingOptions} [options.frameRendering={enabled: true, name: true, outline: true, clip: true}] - 框架渲染选项。\n@param {number} [options.padding] - 应用于 SVG 周围的填充。\n@param {boolean} [options.selectedOnly=false] - 是否仅包含所选元素。\n@param {boolean} [options.skipInliningFonts=false] - 是否跳过在 SVG 中内联字体。\n@param {boolean} [options.embedScene=false] - 是否在 SVG 中嵌入场景。\n@returns {Promise<SVGSVGElement>} 解析为 SVG 元素的 Promise。\n\n@typedef {Object} FrameRenderingOptions\n@property {boolean} enabled - 是否启用框架渲染。\n@property {boolean} name - 是否在框架渲染中包含名称。\n@property {boolean} outline - 是否在框架渲染中包含轮廓。\n@property {boolean} clip - 是否裁剪框架渲染。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "返回标准页面尺寸的像素尺寸。\n\n@param {PageSize} pageSize - 标准页面尺寸。可能的值为 \"A0\"、\"A1\"、\"A2\"、\"A3\"、\"A4\"、\"A5\"、\"Letter\"、\"Legal\"、\"Tabloid\"。\n@param {PageOrientation} orientation - 页面方向。可能的值为 \"portrait\" 和 \"landscape\"。\n@returns {PageDimensions} - 包含页面像素宽度和高度的对象。\n\n@typedef {Object} PageDimensions\n@property {number} width - 页面像素宽度。\n@property {number} height - 页面像素高度。\n\n@typedef {\"A0\" | \"A1\" | \"A2\" | \"A3\" | \"A4\" | \"A5\" | \"Letter\" | \"Legal\" | \"Tabloid\"} PageSize\n\n@typedef {\"portrait\" | \"landscape\"} PageOrientation",
+                    "target": "返回标准页面尺寸的像素尺寸。\n\n@param {PageSize} pageSize - 标准页面尺寸。可能的值为 \"A0\"、\"A1\"、\"A2\"、\"A3\"、\"A4\"、\"A5\"、\"Letter\"、\"Legal\"、\"Tabloid\"。\n@param {PageOrientation} orientation - 页面方向。可能的值为 \"portrait\" 和 \"landscape\"。\n@returns {PageDimensions} - 包含页面像素宽度和高度的对象。\n\n@typedef {Object} PageDimensions\n@property {number} width - 页面像素宽度。\n@property {number} height - 页面像素高度。\n\n@typedef {\"A0\" | \"A1\" | \"A2\" | \"A3\" | \"A4\" | \"A5\" | \"Letter\" | \"Legal\" | \"Tabloid\"} PageSize\n\n@typedef {\"portrait\" | \"landscape\"} PageOrientation"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Create an image based on the objects in ea.getElements(). The elements in ea will be merged with the elements from the provided template file - if any. Use ExcalidrawAutomate.getExportSettings(boolean,boolean) to create an ExportSettings object.\nUse ExcalidrawAutomate.getEmbeddedFilesLoader(boolean?) to create an EmbeddedFilesLoader object.",
+                    "target": "根据 ea.getElements() 中的对象创建图像。如果提供了模板文件，ea 中的元素将与模板文件中的元素合并。使用 ExcalidrawAutomate.getExportSettings(boolean,boolean) 创建 ExportSettings 对象。\n使用 ExcalidrawAutomate.getEmbeddedFilesLoader(boolean?) 创建 EmbeddedFilesLoader 对象。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "与 createPNG 相同，但返回 base64 编码字符串而不是文件。",
+                    "target": "与 createPNG 相同，但返回 base64 编码字符串而不是文件。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Refreshes the size of the text element. Intended to be used when you copyViewElementsToEAforEditing() and then change the text in a text element and want to update the size of the text element to fit the modifid contents.",
+                    "target": "刷新文本元素的大小。旨在用于当您使用 copyViewElementsToEAforEditing() 并更改文本元素中的文本后，希望更新文本元素的大小以适应修改后的内容时。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "If box is !null, then text will be boxed\nThe function returns the id of the TextElement. If the text element is boxed i.e. it is a sticky note, then the id of the container object.\nDefault value for autoResize is true. Setting autoResize to false will wrap the text in the text element without the need for the container. If set to false, you must provide a width value as well.\nwrapAt will be ignored if autoResize is set to false (and a width is also provided)",
+                    "target": "如果 box 不为 null，则文本将被框住。\n该函数返回 TextElement 的 ID。如果文本元素被框住，即它是便签，则返回容器对象的 ID。\nautoResize 的默认值为 true。将 autoResize 设置为 false 将把文本包裹在文本元素中，而无需容器。如果设置为 false，则还必须提供宽度值。\n如果 autoResize 设置为 false（并且也提供了宽度），则 wrapAt 将被忽略。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Adds an arrow element.\nArrowheads: \"arrow\"|\"bar\"|\"circle\"|\"circle_outline\"|\"triangle\"|\"triangle_outline\"|\"diamond\"|\"diamond_outline\"|null.\nBindings: \"inside\" | \"outside\" Sets startObjectId/endObjectId to bind the arrow ends to shapes. Bind mode: \"orbit\" (default) or \"inside\".\nFixed point: [xRatio,yRatio] in 0..1 (percentage of bound element width/height) to bind to a specific point on the element. In case of orbit mode, the orbit will happen around this immaginary point.\nElbowed: true will create an elbowed arrow.",
+                    "target": "添加一个箭头元素。\n箭头类型：\"arrow\"|\"bar\"|\"circle\"|\"circle_outline\"|\"triangle\"|\"triangle_outline\"|\"diamond\"|\"diamond_outline\"|null。\n绑定：\"inside\" | \"outside\" 设置 startObjectId/endObjectId 以将箭头两端绑定到形状。绑定模式：\"orbit\"（默认）或 \"inside\"。\n固定点：[xRatio,yRatio]，取值范围 0..1（绑定元素宽度/高度的百分比），用于绑定到元素上的特定点。在 orbit 模式下，轨道将围绕该虚拟点进行。\nElbowed: true 将创建折线箭头。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "imageFile may be a TFile or a string containing an http(s)/ftp/file hyperlink, a vault path, or a data URL such as 'data:image/png;base64,...'.\nimageFile may also be an obsidian filepath including a reference eg.: 'path/my.pdf#page=3'\nSet scale to false if you want to embed the image at 100% of its original size. Default is true which will insert a scaled image.\nanchor will only be evaluated if scale is false. anchor true will add |100% to the end of the filename, resulting in an image that will always pop back to 100% when the source file is updated or when the Excalidraw file is reopened.\ncolorMap is only used for SVG images and nested Excalidraw images. See the Shade Master script and the Deconstruct Selected Elements script for examples using colorMap.\ntype ColorMap = { [color: string]: string; }",
+                    "target": "imageFile 可以是 TFile 或包含 http(s)/ftp/file 超链接、库路径或数据 URL（如 'data:image/png;base64,...'）的字符串。\nimageFile 也可以是包含引用的 obsidian 文件路径，例如：'path/my.pdf#page=3'。\n如果希望以原始尺寸的 100% 嵌入图像，请将 scale 设置为 false。默认值为 true，将插入缩放后的图像。\nanchor 仅在 scale 为 false 时才会被评估。anchor 为 true 时将在文件名末尾添加 |100%，从而使图像在源文件更新或 Excalidraw 文件重新打开时始终恢复为 100% 显示。\ncolorMap 仅用于 SVG 图像和嵌套的 Excalidraw 图像。有关使用 colorMap 的示例，请参阅 Shade Master 脚本和 Deconstruct Selected Elements 脚本。\ntype ColorMap = { [color: string]: string; }"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "If the url or file attribute is provided then the iframe will insert an embeddable component (technically calling ea.addEmbeddable() in the background with the same parameters). The function is depricated in that case use addEmbeddable instead. \nIf the html attribute is provided, then the function will create an 'iframe' element with the provided html content.",
+                    "target": "如果提供了 url 或 file 属性，则 iframe 将插入一个可嵌入组件（技术上会在后台使用相同参数调用 ea.addEmbeddable()）。该函数已弃用，在这种情况下请改用 addEmbeddable。\n如果提供了 html 属性，则该函数将创建一个包含所提供 html 内容的 'iframe' 元素。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Creates a mermaid diagram and returns the ids of the created elements as a string[]. The elements will be added to ea. To add them to the canvas you'll need to use addElementsToView. Depending on the diagram type the result will be either a single SVG image, or a number of excalidraw elements.<br>If there is an error, the function returns a string with the error message.",
+                    "target": "创建 mermaid 图表，并以 string[] 形式返回所创建元素的 ID。这些元素将被添加到 ea 中。要将它们添加到画布，您需要使用 addElementsToView。根据图表类型，结果将是单个 SVG 图像或若干 Excalidraw 元素。<br>如果出现错误，该函数将返回包含错误消息的字符串。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "This is an async function, you need to avait the results. Adds a LaTex element to the drawing. The tex string is the LaTex code. The function returns the id of the created element.",
+                    "target": "这是一个异步函数，您需要等待结果。向绘图中添加一个 LaTeX 元素。tex 字符串是 LaTeX 代码。该函数返回所创建元素的 ID。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "返回渲染为 SVG 的 LaTeX 公式的 base64 dataURL。tex 是 LaTeX 公式字符串",
+                    "target": "返回渲染为 SVG 的 LaTeX 公式的 base64 dataURL。tex 是 LaTeX 公式字符串"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "type ConnectionPoint = \"top\" | \"bottom\" | \"left\" | \"right\" | null\n当将 null 作为 ConnectionPoint 传入时，Excalidraw 将自动决定\nnumberOfPoints 是线上的点数。默认值为 0，即线只有起点和终点。\nArrowHead: \"arrow\"|\"bar\"|\"circle\"|\"circle_outline\"|\"triangle\"|\"triangle_outline\"|\"diamond\"|\"diamond_outline\"|null",
+                    "target": "type ConnectionPoint = \"top\" | \"bottom\" | \"left\" | \"right\" | null\n当将 null 作为 ConnectionPoint 传入时，Excalidraw 将自动决定\nnumberOfPoints 是线上的点数。默认值为 0，即线只有起点和终点。\nArrowHead: \"arrow\"|\"bar\"|\"circle\"|\"circle_outline\"|\"triangle\"|\"triangle_outline\"|\"diamond\"|\"diamond_outline\"|null"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "为线或箭头添加文本标签。目前仅适用于简单的直线 2 点（起点与终点）线段",
+                    "target": "为线或箭头添加文本标签。目前仅适用于简单的直线 2 点（起点与终点）线段"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Clears elementsDict and imagesDict only",
+                    "target": "仅清除 elementsDict 和 imagesDict"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "clear() + 将所有样式值重置为默认值",
+                    "target": "clear() + 将所有样式值重置为默认值"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "如果 MD 文件是 Excalidraw 文件则返回 true",
+                    "target": "如果 MD 文件是 Excalidraw 文件则返回 true"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "当前正在编辑的 Obsidian 视图",
+                    "target": "当前正在编辑的 Obsidian 视图"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Sets the target view for EA. All the view operations and the access to Excalidraw API will be performed on this view. Typically you will use setView() (to pick a sensible default) or setView(excalidrawView) (to explicitly target a specific view).\n\"auto\" is equivalent to calling setView() and can read nicer when you want to show the view (e.g. setView(\"auto\", true)).\n\"active\" and \"first\" are deprecated and are kept for backward compatibility.\nIf view is null or undefined (or \"auto\"), EA will pick a sensible default: first the currently active Excalidraw view (if any), otherwise the last active Excalidraw view (if it is still available), otherwise the \"first\" Excalidraw view in the workspace.\nIf show is true, the view will be brought to front and focused.\nIf \"first\" is provided, the target will be the first Excalidraw view returned by Obsidian's workspace leaf collection (i.e., the first item in getExcalidrawViews()). This ordering is managed by Obsidian and does not necessarily match what a user would consider the “first” view; from a user's perspective it may appear random.\nIf \"active\" is provided, the currently active Excalidraw view in the workspace will be used. If that is not available, then the last active Excalidraw view will be used.\nThe function returns the ExcalidrawView that was set as targetView.",
+                    "target": "为 EA 设置目标视图。所有视图操作及对 Excalidraw API 的访问都将在此视图上执行。通常，您将使用 setView()（以选择合理的默认视图）或 setView(excalidrawView)（以显式指定特定视图）。\n\"auto\" 等同于调用 setView()，在您希望显示视图时（例如 setView(\"auto\", true)）可读性更佳。\n\"active\" 和 \"first\" 已弃用，仅为向后兼容而保留。\n如果视图为 null 或 undefined（或 \"auto\"），EA 将选择合理的默认视图：首先为当前活动的 Excalidraw 视图（如有），否则为最后活动的 Excalidraw 视图（若仍可用），否则为工作区中的 \"first\" Excalidraw 视图。\n如果 show 为 true，该视图将被置于前台并获得焦点。\n如果提供 \"first\"，目标将为 Obsidian 工作区叶子集合返回的第一个 Excalidraw 视图（即 getExcalidrawViews() 中的第一项）。此排序由 Obsidian 管理，不一定与用户认为的“第一个”视图相符；从用户角度看，可能显得随机。\n如果提供 \"active\"，将使用工作区中当前活动的 Excalidraw 视图。若不可用，则使用最后活动的 Excalidraw 视图。\n该函数返回被设置为 targetView 的 ExcalidrawView。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Get elements in View",
+                    "target": "获取视图中的元素"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Get the selected element in the view, if more are selected, get the first",
+                    "target": "获取视图中选中的元素，若选中多个，则获取第一个"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "If a frame is selected this function will return the frame and all its elements unless includeFrameChildren is set to false",
+                    "target": "若选中框架，此函数将返回该框架及其所有元素，除非 includeFrameChildren 设置为 false"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Returns the TFile file handle for the image element",
+                    "target": "返回图像元素的 TFile 文件句柄"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Returns the vault or external URI path for an image identified by its Excalidraw fileId. Note: this will only return a path for images that have appeared in an open drawing during the current Obsidian session. Excalidraw does not maintain a persistent index of fileIds to paths — it only caches them at runtime to support copy/paste of image references between drawings without duplicating files.",
+                    "target": "返回由 Excalidraw fileId 标识的图像对应的 vault 或外部 URI 路径。注意：此函数仅对当前 Obsidian 会话期间在打开的绘图中出现过的图像返回路径。Excalidraw 不维护 fileId 到路径的持久索引——仅在运行时缓存它们，以支持在绘图之间复制/粘贴图像引用而无需复制文件。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Updates the color map of an SVG image element in the view. If a ColorMap is provided, it will be used directly. If an SVGColorInfo is provided, it will be converted to a ColorMap. The view will be marked as dirty (i.e. will be saved at next scheduled time) and the image will be reset using the color map.\nSee \"Shade Master\" scritp in Script Library for an example of using this function.\n\ntype SVGColorInfo = Map<string, { mappedTo: string; fill: boolean; stroke: boolean; }>\ntype ColorMap = { [color: string]: string; invertInDarkMode?: boolean; }",
+                    "target": "更新视图中 SVG 图像元素的颜色映射。若提供 ColorMap，则直接使用。若提供 SVGColorInfo，则将其转换为 ColorMap。视图将被标记为脏（即将在下次计划时间保存），并使用颜色映射重置图像。\n有关此函数的用法示例，请参阅脚本库中的 \"Shade Master\" 脚本。\n\ntype SVGColorInfo = Map<string, { mappedTo: string; fill: boolean; stroke: boolean; }>\ntype ColorMap = { [color: string]: string; invertInDarkMode?: boolean; }"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Retrieves the color map for an image element. The color map contains information about the mapping of colors used in the image. If the element already has a color map, it will be returned. The colorMap does not include all colors in the image, only those that have been mapped.\nSee \"Shade Master\" scritp in Script Library for an example of using this function.\n\ntype ColorMap = { [color: string]: string; invertInDarkMode?: boolean; }",
+                    "target": "检索图像元素的颜色映射。颜色映射包含图像中所用颜色映射的信息。若元素已有颜色映射，则返回该映射。colorMap 不包含图像中的所有颜色，仅包含已映射的颜色。\n有关此函数的用法示例，请参阅脚本库中的 \"Shade Master\" 脚本。\n\ntype ColorMap = { [color: string]: string; invertInDarkMode?: boolean; }"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "This function must be awaited. Retrieves the color map for an SVG image element. The color map contains information about the fill and stroke colors used in the SVG. If the element already has a color map, it will be merged with the colors extracted from the SVG.\nSee \"Shade Master\" scritp in Script Library for an example of using this function.\n\ntype SVGColorInfo = Map<string, { mappedTo: string; fill: boolean; stroke: boolean; }>",
+                    "target": "此函数必须被等待。检索 SVG 图像元素的颜色映射。颜色映射包含 SVG 中使用的填充和描边颜色信息。如果元素已有颜色映射，则会与从 SVG 提取的颜色合并。\n有关使用此函数的示例，请参阅脚本库中的 \"Shade Master\" 脚本。\n\ntype SVGColorInfo = Map<string, { mappedTo: string; fill: boolean; stroke: boolean; }>"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Must be awaited. Extracts the fill (background) and stroke colors from an excalidraw file and returns them as an SVGColorInfo. The SVGColorInfo is a map where the keys are the colors used in the SVG and the values contain information about whether the color is used for fill, stroke, or both.\nSee \"Shade Master\" scritp in Script Library for an example of using this function.\n\ntype SVGColorInfo = Map<string, { mappedTo: string; fill: boolean; stroke: boolean; }>",
+                    "target": "必须被等待。从 excalidraw 文件中提取填充（背景）和描边颜色，并将其作为 SVGColorInfo 返回。SVGColorInfo 是一个映射，其中键是 SVG 中使用的颜色，值包含该颜色是用于填充、描边还是两者的信息。\n有关使用此函数的示例，请参阅脚本库中的 \"Shade Master\" 脚本。\n\ntype SVGColorInfo = Map<string, { mappedTo: string; fill: boolean; stroke: boolean; }>"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Extracts the fill and stroke colors from an SVG string and returns them as an SVGColorInfo. The SVGColorInfo is a map where the keys are the colors used in the SVG and the values contain information about whether the color is used for fill, stroke, or both.\nSee \"Shade Master\" scritp in Script Library for an example of using this function.\n\ntype SVGColorInfo = Map<string, { mappedTo: string; fill: boolean; stroke: boolean; }>",
+                    "target": "从 SVG 字符串中提取填充和描边颜色，并将其作为 SVGColorInfo 返回。SVGColorInfo 是一个映射，其中键是 SVG 中使用的颜色，值包含该颜色是用于填充、描边还是两者的信息。\n有关使用此函数的示例，请参阅脚本库中的 \"Shade Master\" 脚本。\n\ntype SVGColorInfo = Map<string, { mappedTo: string; fill: boolean; stroke: boolean; }>"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Copies elements from view to elementsDict for editing. If copyImages is true, then relevant entries from scene.files will also be copied. This is required if you want to generate a PNG for a subset of the elements in the drawing (e.g. for AI generation)",
+                    "target": "将元素从视图复制到 elementsDict 以供编辑。如果 copyImages 为 true，则 scene.files 中的相关条目也将被复制。如果您想为绘图中的元素子集生成 PNG（例如用于 AI 生成），则此操作是必需的。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Connect an object to the selected element in the view\nSee tooltip for connectObjects for details",
+                    "target": "将对象连接到视图中选定的元素。\n有关详细信息，请参阅 connectObjects 的工具提示。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Adds elements from elementsDict to the current view\nrepositionToCursor: default is false\nsave: default is true\nnewElementsOnTop: default is false, i.e. the new elements get to the bottom of the stack\nnewElementsOnTop controls whether elements created with ExcalidrawAutomate are added at the bottom of the stack or the top of the stack of elements already in the view\nNote that elements copied to the view with copyViewElementsToEAforEditing retain their position in the stack of elements in the view even if modified using EA\ncaptureUpdate controls undo/redo capture: 'IMMEDIATELY' records immediately (use for local updates), 'NEVER' skips undo tracking (remote/init changes), and 'EVENTUALLY' defers capture as part of multi-step async flows.",
+                    "target": "将 elementsDict 中的元素添加到当前视图。\nrepositionToCursor：默认为 false。\nsave：默认为 true。\nnewElementsOnTop：默认为 false，即新元素位于堆栈底部。\nnewElementsOnTop 控制使用 ExcalidrawAutomate 创建的元素是添加到视图中已有元素堆栈的底部还是顶部。\n请注意，使用 copyViewElementsToEAforEditing 复制到视图的元素即使通过 EA 修改，也会保留其在视图元素堆栈中的位置。\ncaptureUpdate 控制撤销/重做捕获：'IMMEDIATELY' 立即记录（用于本地更新），'NEVER' 跳过撤销跟踪（远程/初始化更改），'EVENTUALLY' 将捕获延迟为多步骤异步流程的一部分。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Markdown 渲染器会在此处保留最近的 SVG 副本以供调试",
+                    "target": "Markdown 渲染器会在此处保留最近的 SVG 副本以供调试"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Utility function to generate EmbeddedFilesLoader object",
+                    "target": "生成 EmbeddedFilesLoader 对象的实用函数。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Utility function to generate ExportSettings object\nexport interface ExportSettings {\n  withBackground: boolean;\n  withTheme: boolean;\n  isMask: boolean; //if true elements will be processed as mask, clipping, etc.\n  frameRendering?: { //optional, overrides relevant appState settings for rendering the frame\n    enabled: boolean;\n    name: boolean;\n    outline: boolean;\n    clip: boolean;\n  };\n  skipInliningFonts?: boolean;\n}",
+                    "target": "生成 ExportSettings 对象的实用函数。\nexport interface ExportSettings {\n  withBackground: boolean;\n  withTheme: boolean;\n  isMask: boolean; //如果为 true，则元素将作为蒙版、裁剪等处理。\n  frameRendering?: { //可选，覆盖用于渲染框架的相关 appState 设置\n    enabled: boolean;\n    name: boolean;\n    outline: boolean;\n    clip: boolean;\n  };\n  skipInliningFonts?: boolean;\n}"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Filter the elements and returns only those within the specific area.",
+                    "target": "过滤元素，仅返回特定区域内的元素。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Gets the bounding box of elements. The bounding box is the box encapsulating all of the elements completely.",
+                    "target": "获取元素的边界框。边界框是完整封装所有元素的矩形区域。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Elements grouped by the highest level groups",
+                    "target": "按最高层级分组进行分组后的元素"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Gets the largest element from a group. useful when a text element is grouped with a box, and you want to connect an arrow to the box",
+                    "target": "从分组中获取最大的元素。当文本元素与框分组在一起，且您希望将箭头连接到该框时，此功能非常有用。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "If gap is given, the element is inflated by this value.\nReturns 2 or 0 intersection points between line going through `a` and `b` and the `element`, in ascending order of distance from `a`.",
+                    "target": "如果提供了 gap 参数，则元素将按此值向外扩展。\n返回经过 `a` 和 `b` 的直线与 `element` 之间的 2 个或 0 个交点，按与 `a` 的距离升序排列。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Gets the groupId for the group that contains all the elements, or null if such a group does not exist",
+                    "target": "获取包含所有元素的组的 groupId，如果此类组不存在，则返回 null。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Gets all the elements from elements[] that share one or more groupIds with element.<br>If includeFrameElements is true, then if the frame is part of the group all the elements that are in the frame will also be included in the result set",
+                    "target": "从 elements[] 中获取与 element 共享一个或多个 groupId 的所有元素。<br>如果 includeFrameElements 为 true，则当 frame 属于该组时，frame 内的所有元素也将包含在结果集中。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Gets all the elements from elements[] that are inside the frameElement. If shouldIncludeFrame is true, the frameElement will also be included in the result.",
+                    "target": "从 elements[] 中获取位于 frameElement 内部的所有元素。如果 shouldIncludeFrame 为 true，则 frameElement 也将包含在结果中。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "根据 Excalidraw 插件设置，在新的 workspaceleaf 中打开文件，或复用现有的相邻 leaf",
+                    "target": "根据 Excalidraw 插件设置，在新的 workspaceleaf 中打开文件，或复用现有的相邻 leaf。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "根据当前样式设置测量文本大小",
+                    "target": "根据当前样式设置测量文本大小。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Returns the size of the image element at 100% (i.e. the original size) or undefined if the data URL is not available.\nIf shouldWaitForImage is true, the function will wait for the view to load the image before returning the size.\nThis is an async function, you need to await the result.",
+                    "target": "以 100% 比例（即原始大小）返回图像元素的尺寸，如果数据 URL 不可用，则返回 undefined。\n如果 shouldWaitForImage 为 true，函数将等待视图加载图像后再返回尺寸。\n这是一个异步函数，您需要等待结果。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Resets the image to its original aspect ratio.\nIf the image is resized then the function returns true.\nIf the image element is not in EA (only in the view), then if the image is resized, the element is copied to EA for Editing using copyViewElementsToEAforEditing([imgEl]).\nNote you need to run await ea.addElementsToView(false); to add the modified image to the view.",
+                    "target": "将图像重置为其原始宽高比。\n如果图像被调整大小，则函数返回 true。\n如果图像元素不在 EA 中（仅在视图中），则如果图像被调整大小，该元素将被复制到 EA 中，以便使用 copyViewElementsToEAforEditing([imgEl]) 进行编辑。\n注意，您需要运行 await ea.addElementsToView(false); 以将修改后的图像添加到视图中。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "如果插件版本 >= 所需版本则返回 true\n推荐用法：\n<code>if(!ea.verifyMinimumPluginVersion || !ea.verifyMinimumPluginVersion(\"1.5.20\")) {new Notice(\"message\");return;}<code>",
+                    "target": "如果插件版本 >= 所需版本则返回 true\n推荐用法：\n<code>if(!ea.verifyMinimumPluginVersion || !ea.verifyMinimumPluginVersion(\"1.5.20\")) {new Notice(\"message\");return;}<code>"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "You can supply a list of Excalidraw Elements or the string IDs of those elements. The elements provided will be set as selected in the targetView.",
+                    "target": "您可以提供 Excalidraw 元素列表或这些元素的字符串 ID。所提供的元素将在 targetView 中被设置为选中状态。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "返回一个长度为 8 个字符的随机 id",
+                    "target": "返回一个长度为 8 个字符的随机 id"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Returns a clone of the element with a new element id",
+                    "target": "返回具有新元素 ID 的元素克隆"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Clones an array of Excalidraw elements or a clipboard string, ensuring that relationships (containers, bound elements, groups, bindings) are correctly remapped to the newly generated IDs.",
+                    "target": "克隆 Excalidraw 元素数组或剪贴板字符串，确保关系（容器、绑定元素、组、绑定）正确映射到新生成的 ID。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Moves the element to a specific position in the z-index",
+                    "target": "将元素移动到 z-index 中的特定位置"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "将 HEX 颜色转换为 RGB 数字数组。#FF0000 到 [255,0,0]",
+                    "target": "将 HEX 颜色转换为 RGB 数字数组。#FF0000 到 [255,0,0]"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "将 RGB 数字数组转换为 HEX 字符串。[255,0,0] 到 #FF0000",
+                    "target": "将 RGB 数字数组转换为 HEX 字符串。[255,0,0] 到 #FF0000"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "将 HSL 数字数组转换为 RGB 数字数组。[0,100,50] 到 [255,0,0]",
+                    "target": "将 HSL 数字数组转换为 RGB 数字数组。[0,100,50] 到 [255,0,0]"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "将 RGB 数字数组转换为 HSL 数字数组。[255,0,0] 到 [0,100,50]",
+                    "target": "将 RGB 数字数组转换为 HSL 数字数组。[255,0,0] 到 [0,100,50]"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "将 CSS 颜色名称转换为对应的 HEX 颜色。'White' 到 #FFFFFF",
+                    "target": "将 CSS 颜色名称转换为对应的 HEX 颜色。'White' 到 #FFFFFF"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Returns the current view's palette for canvas background, element background, or element stroke colors. Falls back to the default palette when no view is loaded or the palette is unavailable.",
+                    "target": "返回当前视图的调色板，用于画布背景、元素背景或元素描边颜色。当未加载视图或调色板不可用时，回退到默认调色板。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Opens a palette popover anchored to the provided element and resolves with the selected color; returns null when dismissed.\n\nExample Usage:\nconst selected = await ea.showColorPicker(button.buttonEl, \"elementStroke\");\nif(selected) {console.log(\"User selected color: \" + selected);} else {console.log(\"User cancelled color selection\");}",
+                    "target": "打开一个锚定到所提供元素的调色板弹出框，并解析为所选颜色；当被取消时返回 null。\n\n示例用法：\nconst selected = await ea.showColorPicker(button.buttonEl, \"elementStroke\");\nif(selected) {console.log(\"用户选择的颜色：\" + selected);} else {console.log(\"用户取消了颜色选择\");}"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Returns a list of files in the template folder. If the Excalidraw Template is set as a single file, it returns a single element in the list. If no template is set, it returns null.",
+                    "target": "返回模板文件夹中的文件列表。如果 Excalidraw 模板设置为单个文件，则返回列表中包含单个元素。如果未设置模板，则返回 null。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Retruns the embedded images in the scene recursively. If excalidrawFile is not provided, the function will use ea.targetView.file",
+                    "target": "递归返回场景中嵌入的图像。如果未提供 excalidrawFile，该函数将使用 ea.targetView.file"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "返回 ExcalidrawAutomate 的新实例。",
+                    "target": "返回 ExcalidrawAutomate 的新实例。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "此异步函数应被 await。它会检索新文件的文件路径，并考虑 Obsidian 的附件偏好设置。如果附件文件夹不存在，则创建它。该函数返回文件的完整路径。如果提供的文件名已存在，函数会在扩展名前附加 '_[number]' 以生成唯一文件名。提示用户通过对话框选择新文件操作。<br> - 创建 markdown 文件<br> - 创建 excalidraw 文件<br> - 取消操作<br>新文件将相对于 this.targetView.file.path，除非提供了 parentFile。如果 shouldOpenNewFile 为 true，新文件将在工作区叶中打开。targetPane 控制用于新文件的叶。<br>返回新文件的 TFile，若用户取消操作则返回 null。<br><code>type PaneTarget = \"active-pane\"|\"new-pane\"|\"popout-window\"|\"new-tab\"|\"md-properties\";</code>",
+                    "target": "此异步函数应被 await。它会检索新文件的文件路径，并考虑 Obsidian 的附件偏好设置。如果附件文件夹不存在，则创建它。该函数返回文件的完整路径。如果提供的文件名已存在，函数会在扩展名前附加 '_[number]' 以生成唯一文件名。提示用户通过对话框选择新文件操作。<br> - 创建 markdown 文件<br> - 创建 excalidraw 文件<br> - 取消操作<br>新文件将相对于 this.targetView.file.path，除非提供了 parentFile。如果 shouldOpenNewFile 为 true，新文件将在工作区叶中打开。targetPane 控制用于新文件的叶。<br>返回新文件的 TFile，若用户取消操作则返回 null。<br><code>type PaneTarget = \"active-pane\"|\"new-pane\"|\"popout-window\"|\"new-tab\"|\"md-properties\";</code>"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Returns the editor or leaf.view of the currently active embedded obsidian file.<br>If view is not provided, ea.targetView is used.<br>If the embedded file is an eligible Obsidian canvas node document the function will return<br><code>{file:TFile, editor:Editor}</code> of {node: ObsidianCanvasNode}, otherwise it will return {view:any}. You can check view type with view.getViewType();",
+                    "target": "返回当前激活的嵌入式 Obsidian 文件的编辑器或叶视图。<br>如果未提供视图，则使用 ea.targetView。<br>如果嵌入式文件是符合条件的 Obsidian 画布节点文档，该函数将返回<br><code>{file:TFile, editor:Editor}</code> 的 {node: ObsidianCanvasNode}，否则返回 {view:any}。您可以使用 view.getViewType() 检查视图类型；"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "@returns Excalidraw 画布上最后记录的指针位置",
+                    "target": "@returns Excalidraw 画布上最后记录的指针位置"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "@returns 当前视图在 Excalidraw 坐标中的中心位置",
+                    "target": "@returns 当前视图在 Excalidraw 坐标中的中心位置"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "返回给定脚本的活动侧边栏标签页，如果不存在则返回 null。如果省略 scriptName，函数会检查 ea.activeScript。每个脚本最多只能打开一个侧边栏标签页。返回的 ExcalidrawSidepanelTab 可能由不同的 ExcalidrawAutomate 实例托管——比较 sidepanelTab.getHostEA() === ea 来确定归属。适用于检测或复用已有标签页而不是新建。",
+                    "target": "返回给定脚本的活动侧边栏标签页，如果不存在则返回 null。如果省略 scriptName，函数会检查 ea.activeScript。每个脚本最多只能打开一个侧边栏标签页。返回的 ExcalidrawSidepanelTab 可能由不同的 ExcalidrawAutomate 实例托管——比较 sidepanelTab.getHostEA() === ea 来确定归属。适用于检测或复用已有标签页而不是新建。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "创建此 EA 实例的侧边栏标签页；使用返回的 ExcalidrawSidepanelTab（setContent/setTitle, onOpen/onClose/onFocus, contentEl）来构建 UI 和生命周期钩子。\n如果脚本想替换先前创建的侧边栏标签页，请先调用 closeSidepanelTab()，再调用 createSidepanelTab()。",
+                    "target": "创建此 EA 实例的侧边栏标签页；使用返回的 ExcalidrawSidepanelTab（setContent/setTitle, onOpen/onClose/onFocus, contentEl）来构建 UI 和生命周期钩子。\n如果脚本想替换先前创建的侧边栏标签页，请先调用 closeSidepanelTab()，再调用 createSidepanelTab()。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "返回托管 Excalidraw 侧边栏视图的 WorkspaceLeaf；如果侧边栏不存在则返回 null。",
+                    "target": "返回托管 Excalidraw 侧边栏视图的 WorkspaceLeaf；如果侧边栏不存在则返回 null。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "排入一次性跳过标记，使侧边栏持久化恢复不会重新运行脚本。用于启动竞态场景：在侧边栏尚未打开前从命令面板/热键启动脚本。如果省略 scriptName，函数使用 ea.activeScript。仅当 getSidepanelLeaf() 为 null 时才会排入标记；排入时返回 true，否则返回 false。",
+                    "target": "排入一次性跳过标记，使侧边栏持久化恢复不会重新运行脚本。用于启动竞态场景：在侧边栏尚未打开前从命令面板/热键启动脚本。如果省略 scriptName，函数使用 ea.activeScript。仅当 getSidepanelLeaf() 为 null 时才会排入标记；排入时返回 true，否则返回 false。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "当侧边栏托管在左/右工作区分栏时切换 Excalidraw 侧边栏可见性。如果侧边栏未附加到左/右侧边栏，则不执行任何操作。",
+                    "target": "当侧边栏托管在左/右工作区分栏时切换 Excalidraw 侧边栏可见性。如果侧边栏未附加到左/右侧边栏，则不执行任何操作。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "固定活动脚本的侧边栏标签页，使其在 Obsidian 重启后仍保留，并返回该标签页。",
+                    "target": "固定活动脚本的侧边栏标签页，使其在 Obsidian 重启后仍保留，并返回该标签页。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Attaches an inline [[link]] suggester to an input. Optionally align width to a wrapper element. Returns a KeyBlocker so host scripts can skip their own keydown handlers while the suggester is active via isBlockingKeys(); call close() on the returned suggester to detach.",
+                    "target": "将内联 [[link]] 建议器附加到输入元素。可选择将宽度对齐到包装元素。返回一个 KeyBlocker，使宿主脚本能够在建议器激活时通过 isBlockingKeys() 跳过自身的 keydown 处理程序；调用返回的建议器的 close() 以解除附加。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Parses raw text through targetView.excalidrawData using the same parsing pipeline as ExcalidrawData (including transclusion resolution, link brackets, and link/url prefixes from frontmatter). Works only when ea.targetView is set and loaded.",
+                    "target": "使用与 ExcalidrawData 相同的解析管道（包括嵌入解析、链接方括号以及来自 frontmatter 的链接/URL 前缀）通过 targetView.excalidrawData 解析原始文本。仅在 ea.targetView 已设置并加载时有效。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "根据 Excalidraw 插件设置生成新的 Obsidian 叶片，例如是否在主工作区打开、如有可用则在相邻窗格打开等。<br>@param origo: 当前活动的叶片，新叶片的起点<br>@param targetPane: <code>type PaneTarget = \"active-pane\"|\"new-pane\"|\"popout-window\"|\"new-tab\"|\"md-properties\";",
+                    "target": "根据 Excalidraw 插件设置生成新的 Obsidian 叶片，例如是否在主工作区打开、如有可用则在相邻窗格打开等。<br>@param origo: 当前活动的叶片，新叶片的起点<br>@param targetPane: <code>type PaneTarget = \"active-pane\"|\"new-pane\"|\"popout-window\"|\"new-tab\"|\"md-properties\";"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "返回当前设备类型。可能的值为：<br><code>type DeviceType = {<br>  isDesktop: boolean,<br>  isPhone: boolean,<br>  isTablet: boolean,<br>  isMobile: boolean,<br>  isLinux: boolean,<br>  isMacOS: boolean,<br>  isWindows: boolean,<br>  isIOS: boolean,<br>  isAndroid: boolean<br>};",
+                    "target": "返回当前设备类型。可能的值为：<br><code>type DeviceType = {<br>  isDesktop: boolean,<br>  isPhone: boolean,<br>  isTablet: boolean,<br>  isMobile: boolean,<br>  isLinux: boolean,<br>  isMacOS: boolean,<br>  isWindows: boolean,<br>  isIOS: boolean,<br>  isAndroid: boolean<br>};</code>"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "检查文件夹是否存在，不存在则创建。",
+                    "target": "检查文件夹是否存在，不存在则创建。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "检查文件路径是否已存在；若存在，则返回在文件名后追加数字的新路径，否则返回原路径。",
+                    "target": "检查文件路径是否已存在；若存在，则返回在文件名后追加数字的新路径，否则返回原路径。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "This asynchronous function should be awaited. It posts the supplied request to the currently configured AI provider and returns a normalized OpenAI-compatible response payload for backwards compatibility.<br><b>AIRequest</b> supports these fields:<br><code>{ provider?, baseURL?, apiKey?, model?, image?, text?, instruction?, systemPrompt?, messages?, temperature?, maxOutgoingTokens?, maxTokens?, imageGenerationProperties? }</code><br><b>provider</b>: optional override for the configured provider. Supported values are openai, anthropic, google, xai, and openai-compatible.<br><b>baseURL</b>: optional request-level provider base URL override. Use this for local models, custom gateways, or temporary endpoint switching.<br><b>apiKey</b>: optional request-level API key override.<br><b>model</b>: optional request-level model override. This applies to text, vision, and image-generation requests.<br><b>image</b>: either a data URL string or <code>{url:string}|{dataURL:string}</code>. Use this with vision requests or image edits.<br><b>text</b>: the main user prompt.<br><b>instruction</b>: optional extra user instruction appended after the main prompt.<br><b>systemPrompt</b>: optional system message.<br><b>messages</b>: optional chat history in the form <code>{role:\"system\"|\"user\"|\"assistant\", content:string | [{type:\"text\", text:string} | {type:\"image\", image:string | {url:string}|{dataURL:string}} | {type:\"file\", file:string | {url:string}|{dataURL:string}} | {type:\"audio\", audio:string | {url:string}|{dataURL:string}}]}</code>.<br>This enables chat-style interfaces by preserving prior turns in <code>messages</code>, similar to Mermaid chat.<br><b>temperature</b>: optional generation control.<br><b>maxOutgoingTokens</b>: optional approximate budget for outgoing text content. Excalidraw trims older text content first while keeping the latest messages and attached files.<br><b>maxTokens</b>: optional response-size limit.<br><b>imageGenerationProperties</b>: <code>{ size?, quality?, n?, mask? }</code>. If present, Excalidraw uses the image generation/edit pipeline. <code>mask</code> accepts the same format as <code>image</code>.<br><b>File support by provider</b>: Google accepts inline file/audio parts such as PDFs and voice clips. Anthropic currently accepts PDF document parts. OpenAI/OpenAI-compatible/xAI remain limited to text plus images in the current chat-completions pipeline.<br><b>RequestUrlResponse</b> returns:<br><code>{ status:number, headers:Record<string,string>, text:string, json:Record<string,unknown>, arrayBuffer:ArrayBuffer }</code><br>For text models, <code>json</code> is normalized to an OpenAI-style chat completion object, so existing scripts can continue reading <code>json.choices[0].message.content</code>. For image models, <code>json</code> preserves the image endpoint response such as <code>json.data[0].url</code>.",
+                    "target": "此异步函数应被等待执行。它将提供的请求发送至当前配置的AI提供商，并返回规范化的OpenAI兼容响应负载，以保持向后兼容性。<br><b>AIRequest</b>支持以下字段：<br><code>{ provider?, baseURL?, apiKey?, model?, image?, text?, instruction?, systemPrompt?, messages?, temperature?, maxOutgoingTokens?, maxTokens?, imageGenerationProperties? }</code><br><b>provider</b>：可选，用于覆盖已配置的提供商。支持的值包括openai、anthropic、google、xai和openai-compatible。<br><b>baseURL</b>：可选，请求级别的提供商基础URL覆盖。适用于本地模型、自定义网关或临时端点切换。<br><b>apiKey</b>：可选，请求级别的API密钥覆盖。<br><b>model</b>：可选，请求级别的模型覆盖。适用于文本、视觉和图像生成请求。<br><b>image</b>：可以是数据URL字符串或<code>{url:string}|{dataURL:string}</code>。用于视觉请求或图像编辑。<br><b>text</b>：主要用户提示词。<br><b>instruction</b>：可选，附加的用户指令，追加在主提示词之后。<br><b>systemPrompt</b>：可选的系统消息。<br><b>messages</b>：可选的聊天历史，格式为<code>{role:\"system\"|\"user\"|\"assistant\", content:string | [{type:\"text\", text:string} | {type:\"image\", image:string | {url:string}|{dataURL:string}} | {type:\"file\", file:string | {url:string}|{dataURL:string}} | {type:\"audio\", audio:string | {url:string}|{dataURL:string}}]}</code>。<br>这通过在<code>messages</code>中保留先前的对话轮次来支持聊天式界面，类似于Mermaid聊天。<br><b>temperature</b>：可选的生成控制参数。<br><b>maxOutgoingTokens</b>：可选的传出文本内容近似预算。Excalidraw会优先裁剪较旧的文本内容，同时保留最新消息和附加文件。<br><b>maxTokens</b>：可选的响应大小限制。<br><b>imageGenerationProperties</b>：<code>{ size?, quality?, n?, mask? }</code>。如果存在，Excalidraw将使用图像生成/编辑流水线。<code>mask</code>接受与<code>image</code>相同的格式。<br><b>各提供商的文件支持</b>：Google接受内联文件/音频部分，如PDF和语音片段。Anthropic目前接受PDF文档部分。OpenAI/OpenAI兼容/xAI在当前聊天补全流水线中仍仅限于文本和图像。<br><b>RequestUrlResponse</b>返回：<br><code>{ status:number, headers:Record<string,string>, text:string, json:Record<string,unknown>, arrayBuffer:ArrayBuffer }</code><br>对于文本模型，<code>json</code>被规范化为OpenAI风格的聊天补全对象，因此现有脚本可以继续读取<code>json.choices[0].message.content</code>。对于图像模型，<code>json</code>保留图像端点响应，如<code>json.data[0].url</code>。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Returns the sanitized AI configuration currently available to ExcalidrawAutomate scripts.<br>The returned object includes enabled state, provider profiles with <code>provider</code>, <code>baseURL</code>, and <code>hasApiKey</code>, the configured text/image model maps, the default text/image model IDs, and the default outgoing/response token budgets.<br>Use this instead of reading <code>ea.plugin.settings</code> directly when building AI-driven scripts.",
+                    "target": "返回当前可供ExcalidrawAutomate脚本使用的经过净化的AI配置。<br>返回的对象包括启用状态、带有<code>provider</code>、<code>baseURL</code>和<code>hasApiKey</code>的提供商配置文件、已配置的文本/图像模型映射、默认文本/图像模型ID，以及默认传出/响应令牌预算。<br>在构建AI驱动脚本时，请使用此方法，而非直接读取<code>ea.plugin.settings</code>。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "High-level wrapper around <code>postAI()</code> for text and multimodal chat requests.<br>Returns an object with <code>response</code>, <code>json</code>, <code>content</code>, <code>rateLimit</code>, and <code>rateLimitRemaining</code>.<br>Use this when you want the assistant text directly instead of manually reading <code>json.choices[0].message.content</code>.",
+                    "target": "围绕<code>postAI()</code>的高层封装，用于文本和多模态聊天请求。<br>返回一个包含<code>response</code>、<code>json</code>、<code>content</code>、<code>rateLimit</code>和<code>rateLimitRemaining</code>的对象。<br>当您希望直接获取助手文本，而不必手动读取<code>json.choices[0].message.content</code>时，请使用此方法。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "High-level wrapper for multimodal image-analysis requests.<br>Supply an image in <code>request.image</code> or in message parts and optionally add <code>text</code>, <code>instruction</code>, or <code>messages</code>.<br>The configured text model must have multimodal support enabled.",
+                    "target": "用于多模态图像分析请求的高层封装。<br>在<code>request.image</code>或消息部分中提供图像，并可选择添加<code>text</code>、<code>instruction</code>或<code>messages</code>。<br>所配置的文本模型必须启用多模态支持。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Generates a new image using the configured image model.<br>Returns <code>{ response, json, images, firstImage, revisedPrompt }</code> where <code>images</code> contains normalized image results with <code>url</code>, <code>b64_json</code>, <code>dataURL</code>, <code>mimeType</code>, and optional <code>revisedPrompt</code>.",
+                    "target": "使用所配置的图像模型生成新图像。<br>返回<code>{ response, json, images, firstImage, revisedPrompt }</code>，其中<code>images</code>包含规范化的图像结果，包括<code>url</code>、<code>b64_json</code>、<code>dataURL</code>、<code>mimeType</code>以及可选的<code>revisedPrompt</code>。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Applies a prompt-based transform to an input image using the configured image model.<br>Requires <code>request.image</code>. This is intended for providers/models that support image plus prompt edits without a mask.",
+                    "target": "使用所配置的图像模型对输入图像应用基于提示词的变换。<br>需要<code>request.image</code>。此方法适用于支持图像加提示词编辑且无需遮罩的提供商/模型。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Applies a mask-based edit to an input image using the configured image model.<br>Requires both <code>request.image</code> and <code>request.imageGenerationProperties.mask</code>.",
+                    "target": "使用所配置的图像模型对输入图像应用基于遮罩的编辑。<br>需要同时提供<code>request.image</code>和<code>request.imageGenerationProperties.mask</code>。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Creates a lightweight AI chat session helper that preserves prior conversation turns between calls.<br>The returned object exposes <code>getMessages()</code>, <code>reset()</code>, and <code>send(message, requestOverrides?)</code>.<br>Use this when a script needs Mermaid-style iterative prompting without manually maintaining the message array.",
+                    "target": "创建一个轻量级 AI 聊天会话辅助工具，可在多次调用之间保留先前的对话轮次。<br>返回的对象暴露了 <code>getMessages()</code>、<code>reset()</code> 和 <code>send(message, requestOverrides?)</code> 方法。<br>当脚本需要 Mermaid 风格的迭代提示而无需手动维护消息数组时，请使用此工具。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Returns accumulated AI token usage for the current Obsidian session, keyed by model identifier.<br><code>AIUsageData</code> contains <code>textModels</code> (inputTokens, outputTokens per model), <code>imageModels</code> (generations per model), and session totals.<br>Usage is not persisted and resets when Obsidian is restarted.",
+                    "target": "返回当前 Obsidian 会话中累积的 AI 令牌使用量，按模型标识符进行键控。<br><code>AIUsageData</code> 包含 <code>textModels</code>（每个模型的 inputTokens、outputTokens）、<code>imageModels</code>（每个模型的生成次数）以及会话总计。<br>使用量不会被持久化，并在 Obsidian 重启时重置。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Opens a modal dialog showing per-model AI token usage for the current session.<br>The dialog includes a 'Copy as Markdown' button so the table can be pasted elsewhere.",
+                    "target": "打开一个模态对话框，显示当前会话中每个模型的 AI 令牌使用量。<br>该对话框包含一个“复制为 Markdown”按钮，以便将表格粘贴到其他位置。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Returns a compact label string summarising total session token usage.<br>Format: <code>\"AI Usage: 355k/23k\"</code> (input tokens / output tokens).<br>Appends image generation count when present, e.g. <code>\"AI Usage: 355k/23k + 3 imgs\"</code>.",
+                    "target": "返回一个简洁的标签字符串，总结会话令牌使用总量。<br>格式：<code>\"AI Usage: 355k/23k\"</code>（输入令牌 / 输出令牌）。<br>当存在图像生成次数时，会附加显示，例如 <code>\"AI Usage: 355k/23k + 3 imgs\"</code>。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "从提供的 Markdown 字符串中提取代码块内容。返回包含代码块内容和类型的字典数组。",
+                    "target": "从提供的 Markdown 字符串中提取代码块内容。返回包含代码块内容和类型的字典数组。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Backwards-compatible alias for <code>postAI()</code>. Existing scripts can keep calling this function without changes. The request object and response object are the same as documented for <code>postAI()</code>, but the function name is preserved for compatibility with older ExcalidrawAutomate scripts.",
+                    "target": "<code>postAI()</code> 的向后兼容别名。现有脚本可以继续调用此函数而无需更改。请求对象和响应对象与 <code>postAI()</code> 文档中所述相同，但保留此函数名称以兼容较旧的 ExcalidrawAutomate 脚本。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "将字符串转换为 DataURL。",
+                    "target": "将字符串转换为 DataURL。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "将 targetView 中的 Excalidraw 设为查看模式。",
+                    "target": "将 targetView 中的 Excalidraw 设为查看模式。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "将文件路径拆分为各个组成部分。",
+                    "target": "将文件路径拆分为各个组成部分。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Calls the ExcalidrawAPI updateScene function for the targetView. When restore=true, excalidraw will try to correct errors in the scene such as setting default values to missing element properties. Use captureUpdate to control undo/redo behavior: 'IMMEDIATELY' for immediate undoable updates (most local changes), 'NEVER' for updates that should never be undoable, or 'EVENTUALLY' for updates that should be undoable as part of an async multi-step process. See the ExcalidrawAPI documentation for more information.",
+                    "target": "为 targetView 调用 ExcalidrawAPI 的 updateScene 函数。当 restore=true 时，excalidraw 将尝试纠正场景中的错误，例如为缺失的元素属性设置默认值。使用 captureUpdate 来控制撤销/重做行为：'IMMEDIATELY' 用于立即撤销的更新（大多数本地更改），'NEVER' 用于不应撤销的更新，或 'EVENTUALLY' 用于作为异步多步骤过程的一部分应可撤销的更新。有关更多信息，请参阅 ExcalidrawAPI 文档。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Zoom tarteView to fit elements provided as input. elements === [] will zoom to fit the entire scene. SelectElements toggles whether the elements should be in a selected state at the end of the operation.",
+                    "target": "缩放 tarteView 以适配作为输入提供的元素。若 elements === []，则将缩放以适配整个场景。SelectElements 用于切换操作结束时元素是否应处于选中状态。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "使用 LZString 将字符串压缩为 Base64 字符串。",
+                    "target": "使用 LZString 将字符串压缩为 Base64 字符串。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "使用 LZString 解压 Base64 压缩字符串。",
+                    "target": "使用 LZString 解压 Base64 压缩字符串。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "If set, this callback is triggered when the scene changes in the target view.\nYou can use this to react to appState or element changes. Any script can sign up for updates via this hook.\nBecause this hook fires extremely frequently (dozens of times per second during drawing), you MUST specify the appState keys you want to track (e.g., ['zoom', 'scrollX', 'scrollY']) OR set trackElements to true.\nIf trackElements is falsy and appStateKeys is empty or undefined, the hook is ignored to prevent severe performance degradation.\nFor sidepanel tabs, there is an additional filter: if triggerWhenInvisible is false, the callback will only trigger when the sidepanel is visible and the tab is active.",
+                    "target": "若已设置，当目标视图中的场景发生变化时，将触发此回调。\n您可利用此回调响应 appState 或元素的变化。任何脚本均可通过此钩子注册以获取更新。\n由于此钩子触发极为频繁（绘制期间每秒可达数十次），您必须指定要跟踪的 appState 键（例如 ['zoom', 'scrollX', 'scrollY']），或将 trackElements 设为 true。\n若 trackElements 为假值且 appStateKeys 为空或未定义，则忽略此钩子，以避免严重的性能退化。\n对于侧边栏选项卡，存在额外过滤条件：若 triggerWhenInvisible 为 false，则仅当侧边栏可见且选项卡处于活动状态时，回调才会触发。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "If set, this callback is triggered when the user closes an Excalidraw view.",
+                    "target": "若已设置，当用户关闭 Excalidraw 视图时，将触发此回调。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "If set, this callback is triggered when the user changes the view mode.",
+                    "target": "若已设置，当用户更改视图模式时，将触发此回调。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "If set, this callback is triggered when the user hovers a link in the scene. Return false to prevent the native Excalidraw onLinkHover management flow.",
+                    "target": "若已设置，当用户在场景中悬停链接时，将触发此回调。返回 false 可阻止 Excalidraw 原生的 onLinkHover 管理流程。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "If set, this callback is triggered when the user clicks a link in the scene. Return false to prevent the native Excalidraw onLinkClick management flow.",
+                    "target": "若已设置，当用户在场景中点击链接时，将触发此回调。返回 false 可阻止 Excalidraw 原生的 onLinkClick 管理流程。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "If set, this callback is triggered when Excalidraw receives an onDrop event. Return false to prevent the native Excalidraw onDrop management flow.",
+                    "target": "若已设置，当 Excalidraw 接收到 onDrop 事件时，将触发此回调。返回 false 可阻止 Excalidraw 原生的 onDrop 管理流程。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "If set, this callback is triggered when Excalidraw receives an onPaste event. Return false to prevent the native Excalidraw onPaste management flow.",
+                    "target": "若已设置，当 Excalidraw 接收到 onPaste 事件时，将触发此回调。返回 false 可阻止 Excalidraw 原生的 onPaste 管理流程。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "If set, this callback is triggered when an image is being saved in Excalidraw. You can use this to customize the naming and path of pasted images. Return null or undefined to continue with the default behavior. If a filepath is returned, it will be used.",
+                    "target": "若已设置，当图像在 Excalidraw 中被保存时，将触发此回调。您可以使用它来自定义粘贴图像的命名和路径。返回 null 或 undefined 以继续使用默认行为。如果返回文件路径，则将使用该路径。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "If set, this callback is triggered when an image is exported to .svg, .png, or .excalidraw. Customize the naming and path for the exported image. Return null or undefined to use the default path.",
+                    "target": "若已设置，当图像被导出为 .svg、.png 或 .excalidraw 格式时，将触发此回调。自定义导出图像的命名和路径。返回 null 或 undefined 以使用默认路径。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "If set, this callback is triggered when an Excalidraw file is being saved. Allows overriding auto-export settings on the fly. Return a modified AutoexportConfig to override, or null to use defaults.",
+                    "target": "若已设置，当 Excalidraw 文件被保存时，将触发此回调。允许在运行时覆盖自动导出设置。返回修改后的 AutoexportConfig 以进行覆盖，或返回 null 以使用默认设置。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "If set, this callback is triggered when an Excalidraw file is opened. It runs before the file-level script defined in the excalidraw-onload-script frontmatter.",
+                    "target": "若已设置，当 Excalidraw 文件被打开时，将触发此回调。它会在 excalidraw-onload-script frontmatter 中定义的文件级脚本之前运行。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "If set, this callback is triggered when a new Excalidraw file is created.",
+                    "target": "若已设置，当创建新的 Excalidraw 文件时，将触发此回调。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "If set, this callback is triggered whenever the active canvas color changes.",
+                    "target": "若已设置，当活动画布颜色发生变化时，将触发此回调。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "If set, this callback is triggered whenever a drawing is exported to SVG. The string returned will replace the internal Obsidian link in the exported SVG.",
+                    "target": "若已设置，当绘图被导出为 SVG 时，将触发此回调。返回的字符串将替换导出 SVG 中的内部 Obsidian 链接。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Returns CodeMirror 6 constructor classes and utilities for creating advanced embedded editors (EditorView, EditorState, keymap, LRLanguage, etc.).",
+                    "target": "返回 CodeMirror 6 构造函数类及用于创建高级嵌入式编辑器的实用工具（EditorView、EditorState、keymap、LRLanguage 等）。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Returns the pre-configured CodeMirror 6 extensions used by Excalidraw's LaTeX editor. Includes the internal math parser required to trigger 'obsidian-latex-suite'.",
+                    "target": "返回 Excalidraw 的 LaTeX 编辑器所使用的预配置 CodeMirror 6 扩展。包含触发 'obsidian-latex-suite' 所需的内部数学解析器。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Opens a prompt that asks for an input.\nReturns a string with the input.\nYou need to await the result of inputPrompt.\nEditor buttons are text editing buttons like delete, enter, allcaps - these are only displayed if lines is greater than 1 \nCustom components are components that you can add to the prompt. These will be displayed between the text input area and the buttons.\nblockPointerInputOutsideModal will block pointer input outside the modal. This is useful if you want to prevent the user accidently closing the modal or interacting with the excalidraw canvas while the prompt is open.\ncontrolsOnTop when set to true will move all the buttons to the top of the modal, leaving the text area at the bottom. This feature was developed for Scribble Helper script to avoid your palm pressing buttons while scribbling.\nbuttons.action(input: string) => string\nThe button action function will receive the actual input string. If action returns null, input will be unchanged. If action returns a string, input will receive that value when the promise is resolved. iconId is the lucide.dev icon name. If iconId is provided caption will be ignored, simply submit \"\" as caption in that case. \nexample:\n<code>let fileType = '';\nconst filename = await utils.inputPrompt (\n  'Filename',\n  '',\n  '',\n,  [\n    {\n      caption: 'Markdown',\n      action: ()=>{fileType='md';return;}\n    },\n    {\n      caption: 'Excalidraw',\n      action: ()=>{fileType='ex';return;}\n    }\n  ]\n);</code>",
+                    "target": "打开一个提示框以请求输入。\n返回包含输入的字符串。\n您需要等待 inputPrompt 的结果。\n编辑器按钮是文本编辑按钮，如删除、回车、全大写——这些仅在行数大于 1 时显示。\n自定义组件是您可以添加到提示框中的组件。它们将显示在文本输入区域和按钮之间。\nblockPointerInputOutsideModal 将阻止模态框外部的指针输入。如果您希望防止用户在提示框打开时意外关闭模态框或与 Excalidraw 画布交互，此功能非常有用。\ncontrolsOnTop 设置为 true 时，会将所有按钮移至模态框顶部，将文本区域保留在底部。此功能专为 Scribble Helper 脚本开发，以避免在书写时手掌误触按钮。\nbuttons.action(input: string) => string\n按钮操作函数将接收实际的输入字符串。如果操作返回 null，则输入保持不变。如果操作返回字符串，则在 Promise 解析时输入将接收该值。iconId 是 lucide.dev 图标名称。如果提供了 iconId，则忽略 caption，此时只需提交 \"\" 作为 caption。\n示例：\n<code>let fileType = '';\nconst filename = await utils.inputPrompt (\n  'Filename',\n  '',\n  '',\n,  [\n    {\n      caption: 'Markdown',\n      action: ()=>{fileType='md';return;}\n    },\n    {\n      caption: 'Excalidraw',\n      action: ()=>{fileType='ex';return;}\n    }\n  ]\n);</code>"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Opens a suggester. Displays the displayItems and returns the corresponding item from items[]\nYou need to await the result of suggester.\nIf the user cancels (ESC), suggester will return undefined\nHint and instructions are optional\n\n<code>interface Instruction {command: string;purpose: string;}</code>",
+                    "target": "打开建议器。显示 displayItems 并返回 items[] 中对应的项。\n您需要等待 suggester 的结果。\n如果用户取消（ESC），suggester 将返回 undefined。\n提示和说明是可选的。\n\n<code>interface Instruction {command: string;purpose: string;}</code>"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "当前正在运行脚本的 TFile。",
+                    "target": "当前正在运行脚本的 TFile。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "标识为 excalidraw 文件。若不存在该键，文件将不会被识别为 Excalidraw 文件。有效值为 'parsed' 和 'raw'。",
+                    "target": "标识为 excalidraw 文件。若不存在该键，文件将不会被识别为 Excalidraw 文件。有效值为 'parsed' 和 'raw'。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Set custom prefix to denote text element containing a valid internal link. Set to empty string if you do not want to show a prefix",
+                    "target": "设置自定义前缀以标识包含有效内部链接的文本元素。若不想显示前缀，请设置为空字符串。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Set custom prefix to denote text element containing a valid external link. Set to empty string if you do not want to show a prefix",
+                    "target": "设置自定义前缀以标识包含有效外部链接的文本元素。若不想显示前缀，请设置为空字符串。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Set to true, if you want to display [[square brackets]] around the links in Text Elements",
+                    "target": "若要在文本元素中的链接周围显示 [[方括号]]，请设置为 true。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "指定 Excalidraw 的默认打开方式。有效值为：view|zen",
+                    "target": "指定 Excalidraw 的默认打开方式。有效值为：view|zen。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "The opacity of the blue link button in the top right of the element overriding the respective setting in plugin settings. Valid values are between 0 and 1, where 0 means the button is transparent.",
+                    "target": "元素右上角蓝色链接按钮的不透明度，覆盖插件设置中的相应设置。有效值介于 0 和 1 之间，其中 0 表示按钮为透明。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "此字段的值将在 Script Engine 环境中作为 javascript 代码执行。可用于在加载绘图时启动自定义操作或逻辑。",
+                    "target": "此字段的值将在 Script Engine 环境中作为 javascript 代码执行。可用于在加载绘图时启动自定义操作或逻辑。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "This key applies to Markdown Embeds. You can control the appearance of the embedded markdown file on a file by file bases by adding the this frontmatter key to your markdown document. Valid values are: Virgil|Cascadia|font_file_name.extension",
+                    "target": "此键适用于 Markdown 嵌入。您可以通过在 Markdown 文档中添加此 frontmatter 键，按文件控制嵌入 Markdown 文件的外观。有效值为：Virgil|Cascadia|font_file_name.extension。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "This key applies to Markdown Embeds. You can control the appearance of the embedded markdown file on a file by file bases by adding the this frontmatter key to your markdown document. Valid values are: css-color-name|#HEXcolor|any-other-html-standard-format",
+                    "target": "此键适用于 Markdown 嵌入。您可以通过在 Markdown 文档中添加此 frontmatter 键，逐文件控制嵌入 Markdown 文件的外观。有效值为：css-color-name|#HEXcolor|any-other-html-standard-format"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "This key applies to Markdown Embeds. You can control the appearance of the embedded markdown file on a file by file bases by adding the this front matter keys to your markdown document. Valid values are: \"css-filename|css snippet\"",
+                    "target": "此键适用于 Markdown 嵌入。您可以通过在 Markdown 文档中添加此 front matter 键，逐文件控制嵌入 Markdown 文件的外观。有效值为：\"css-filename|css snippet\""
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "If this key is present it will override the default excalidraw embed and export setting. true == Transparent / false == with background",
+                    "target": "如果存在此键，它将覆盖默认的 Excalidraw 嵌入和导出设置。true == 透明 / false == 带背景"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "If this key is present it will override the default excalidraw embed and export setting. true == Dark mode / false == light mode",
+                    "target": "如果存在此键，它将覆盖默认的 Excalidraw 嵌入和导出设置。true == 深色模式 / false == 浅色模式"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "If this key is present it will override the default excalidraw embed and export setting. This only affects both SVG and PNG export. Specify the export padding for the image.",
+                    "target": "如果存在此键，它将覆盖默认的 Excalidraw 嵌入和导出设置。此设置仅影响 SVG 和 PNG 导出。指定图像的导出内边距。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "If this key is present it will override the default excalidraw embed and export setting. This only affects export to PNG. Specify the export scale for the image. The typical range is between 0.5 and 5, but you can experiment with other values as well.",
+                    "target": "如果存在此键，它将覆盖默认的 Excalidraw 嵌入和导出设置。此设置仅影响 PNG 导出。指定图像的导出缩放比例。典型范围在 0.5 到 5 之间，但您也可以尝试其他值。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "If this key is present it will override the default excalidraw embed and export setting.",
+                    "target": "如果存在此键，它将覆盖默认的 Excalidraw 嵌入和导出设置。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "默认值（未设置时）为 true；若设为 false，内部链接将不会导出到 SVG 图像和 PDF。",
+                    "target": "默认值（未设置时）为 true；若设为 false，内部链接将不会导出到 SVG 图像和 PDF。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "如果存在此键，文件将在编辑器中作为 markdown 文件打开",
+                    "target": "如果存在此键，文件将在编辑器中作为 markdown 文件打开"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "If this key is present, when embedding the ![[image]] into a markdown document, it will be embedded as markdown, not as an image.\nIf however you embed ![[image#^as-image]], i.e. you reference the 'as-image' block, then the image will be embedded as an image.",
+                    "target": "如果存在此键，当将 ![[image]] 嵌入到 Markdown 文档中时，它将作为 Markdown 而非图像嵌入。\n但是，如果您嵌入 ![[image#^as-image]]（即引用 'as-image' 块），则图像将作为图像嵌入。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "覆盖此文件的自动导出设置。有效值为\nnone\nboth\npng\nsvg",
+                    "target": "覆盖此文件的自动导出设置。有效值为\nnone\nboth\npng\nsvg"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Override embeddable's theme plugin-settings for this file. 'auto' will match the Excalidraw theme, 'default' will match the Obsidian theme. Valid values are\ndark\nlight\nauto\ndefault",
+                    "target": "覆盖此文件的可嵌入主题插件设置。'auto' 将匹配 Excalidraw 主题，'default' 将匹配 Obsidian 主题。有效值为\ndark\nlight\nauto\ndefault"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "如果存在此键，该绘图将作为遮罩用于裁剪图像。",
+                    "target": "如果存在此键，该绘图将作为遮罩用于裁剪图像。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "down",
+                    "source": "Top > Down",
+                    "target": "从上到下"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "error",
+                    "source": "不支持 GPOS Lookup 3",
+                    "target": "不支持 GPOS 查找表 3"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "error",
+                    "source": "不支持 GPOS Lookup 4",
+                    "target": "不支持 GPOS 查找表 4"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "error",
+                    "source": "不支持 GPOS Lookup 5",
+                    "target": "不支持 GPOS 查找表 5"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "error",
+                    "source": "不支持 GPOS Lookup 6",
+                    "target": "不支持 GPOS 查找表 6"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "error",
+                    "source": "不支持 GPOS Lookup 7",
+                    "target": "不支持 GPOS 查找表 7"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "error",
+                    "source": "不支持 GPOS Lookup 8",
+                    "target": "不支持 GPOS 查找表 8"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "error",
+                    "source": "不支持 GPOS Lookup 9",
+                    "target": "不支持 GPOS Lookup 9"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "error",
+                    "source": "新绘图未被识别为 excalidraw 文件",
+                    "target": "新绘图未被识别为 excalidraw 文件"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "id",
+                    "source": "fullscreen",
+                    "target": "fullscreen"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "id",
+                    "source": "save",
+                    "target": "save"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "message",
+                    "source": "Excalidraw 不可用",
+                    "target": "Excalidraw 不可用"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "message",
+                    "source": "unexpected error in getFileFromURL",
+                    "target": "getFileFromURL 中出现意外错误"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "message",
+                    "source": "Unexpected block-seq-ind on same line with key",
+                    "target": "同一行中键与块序列缩进意外共存"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "message",
+                    "source": "Non-fatal: proceed with whatever state MathJax left the DOM in.",
+                    "target": "非致命错误：继续处理 MathJax 在 DOM 中遗留的任何状态。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "message",
+                    "source": "unexpected error in suggester",
+                    "target": "suggester 中出现意外错误"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "message",
+                    "source": "Failed to release modal scope",
+                    "target": "释放模态作用域失败"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "message",
+                    "source": "Failed to restore focus to previous element",
+                    "target": "无法将焦点恢复到先前元素"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "message",
+                    "source": "unexpected error in initializeNonInitializedFields",
+                    "target": "initializeNonInitializedFields 中出现意外错误"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "message",
+                    "source": "unexpected error in loadData",
+                    "target": "loadData 中出现意外错误"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "message",
+                    "source": "ea.onCanvasColorChangeHook 异常",
+                    "target": "ea.onCanvasColorChangeHook 异常"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "message",
+                    "source": "targetView 未设置或已不再处于活动状态。调用此函数前请使用 setView",
+                    "target": "targetView 未设置或已不再处于活动状态。调用此函数前请使用 setView"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "message",
+                    "source": "此功能在 Obsidian Mobile 上不可用",
+                    "target": "此功能在 Obsidian Mobile 上不可用"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "message",
+                    "source": "LaTeX Insertion aborted",
+                    "target": "LaTeX 插入已中止"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "message",
+                    "source": "Dynamic styling deferred update failed",
+                    "target": "动态样式延迟更新失败"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "message",
+                    "source": "Dynamic styling failed",
+                    "target": "动态样式失败"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "css",
+                    "target": "css"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "arrow",
+                    "target": "arrow"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "flip",
+                    "target": "flip"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "hide",
+                    "target": "hide"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "offset",
+                    "target": "offset"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "PDF 文件",
+                    "target": "PDF 文件"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "所有文件",
+                    "target": "所有文件"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "model",
+                    "target": "model"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "prompt",
+                    "target": "prompt"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "size",
+                    "target": "size"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "quality",
+                    "target": "quality"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "image",
+                    "target": "image"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "mask",
+                    "target": "mask"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "ttd",
+                    "target": "ttd"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "version",
+                    "target": "version"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "format",
+                    "target": "format"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "language",
+                    "target": "language"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "notice",
+                    "target": "notice"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "copyright",
+                    "target": "copyright"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "weight",
+                    "target": "weight"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "xuid",
+                    "target": "xuid"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "charset",
+                    "target": "charset"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "encoding",
+                    "target": "encoding"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "private",
+                    "target": "private"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "ros",
+                    "target": "ros"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "subrs",
+                    "target": "subrs"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "major",
+                    "target": "major"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "minor",
+                    "target": "minor"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "names",
+                    "target": "names"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "dict",
+                    "target": "dict"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "strings",
+                    "target": "strings"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "width",
+                    "target": "width"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "dx",
+                    "target": "dx"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "dy",
+                    "target": "dy"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "rmoveto",
+                    "target": "rmoveto"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "rlineto",
+                    "target": "rlineto"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "rrcurveto",
+                    "target": "rrcurveto"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "endchar",
+                    "target": "endchar"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "header",
+                    "target": "header"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "charsets",
+                    "target": "charsets"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "flags",
+                    "target": "flags"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "created",
+                    "target": "created"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "modified",
+                    "target": "modified"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "ascender",
+                    "target": "ascender"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "descender",
+                    "target": "descender"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "length",
+                    "target": "length"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "count",
+                    "target": "count"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "scripts",
+                    "target": "scripts"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "features",
+                    "target": "features"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "lookups",
+                    "target": "lookups"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "coverage",
+                    "target": "coverage"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "tag",
+                    "target": "tag"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "padding",
+                    "target": "padding"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "plugin",
+                    "source": "Excalidraw",
+                    "target": "Excalidraw"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "right",
+                    "source": "Left > Right",
+                    "target": "Left > Right"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "tab",
+                    "source": "mermaid",
+                    "target": "mermaid"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "&#8203;",
+                    "target": "&#8203;"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Close",
+                    "target": "关闭"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "关于 Obsidian Publish 支持的视频",
+                    "target": "关于 Obsidian Publish 支持的视频"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "正在收集数据...",
+                    "target": "正在收集数据..."
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "状态：",
+                    "target": "状态："
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "递归检查",
+                    "target": "递归检查"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "打开所选项",
+                    "target": "打开所选项"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "title",
+                    "source": "unknown",
+                    "target": "未知"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "title",
+                    "source": "速写笔记学徒",
+                    "target": "速写笔记学徒"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "title",
+                    "source": "空间思维冠军",
+                    "target": "空间思维冠军"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "title",
+                    "source": "视觉笔记英雄",
+                    "target": "视觉笔记英雄"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "title",
+                    "source": "视觉思维传奇",
+                    "target": "视觉思维传奇"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "title",
+                    "source": "Excalidraw Embedded Content",
+                    "target": "Excalidraw 嵌入内容"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "type",
+                    "source": "text",
+                    "target": "text"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "type",
+                    "source": "button",
+                    "target": "button"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "type",
+                    "source": "color",
+                    "target": "颜色"
+                }
+            ],
+            "regex": [
+                {
+                    "source": "setButtonText(\"5 Min\")",
+                    "target": "setButtonText(\"5 Min\")"
+                },
+                {
+                    "source": "setButtonText(\"30 Min\")",
+                    "target": "setButtonText(\"30 Min\")"
+                },
+                {
+                    "source": "setButtonText(\"1 Hour\")",
+                    "target": "setButtonText(\"1 Hour\")"
+                },
+                {
+                    "source": "Notice(`The folder cannot be created because it already exists as a file: ${e}.`)",
+                    "target": "Notice(`The folder cannot be created because it already exists as a file: ${e}.`)"
+                },
+                {
+                    "source": "setText(\"Excalidraw sidepanel is empty. Run a panel-enabled Excalidraw script to add a panel.\")",
+                    "target": "setText(\"Excalidraw sidepanel is empty. Run a panel-enabled Excalidraw script to add a panel.\")"
+                },
+                {
+                    "source": "error(\"unexpected error in parsing sidepanel tab entry\",e,n),e.includes(\"::\")",
+                    "target": "error(\"unexpected error in parsing sidepanel tab entry\",e,n),e.includes(\"::\")"
+                },
+                {
+                    "source": "Notice(\"Excalidraw 图像缓存已初始化 - 现在可以重新尝试打开受损的绘图。\")",
+                    "target": "Notice(\"Excalidraw 图像缓存已初始化 - 现在可以重新尝试打开受损的绘图。\")"
+                },
+                {
+                    "source": "Notice(`Loading of ${l.path}. Please check if there is an inifinite loop of one file embedded in the other.`)",
+                    "target": "Notice(`Loading of ${l.path}. Please check if there is an inifinite loop of one file embedded in the other.`)"
+                },
+                {
+                    "source": "error(\"unexpected error in resolveTitleFromOEmbed\",a,e),null}},s=async()=>{try{const e=await obsidian_module.requestUrl({url:t,method:\"GET\",throw:!1}),i=e?.text;if(!i)return null;const n=new DOMParser().parseFromString(i,\"text/html\")",
+                    "target": "error(\"unexpected error in resolveTitleFromOEmbed\",a,e),null}},s=async()=>{try{const e=await obsidian_module.requestUrl({url:t,method:\"GET\",throw:!1}),i=e?.text;if(!i)return null;const n=new DOMParser().parseFromString(i,\"text/html\")"
+                },
+                {
+                    "source": "Notice(`${t$d(\"MARKDOWN_IMAGE_CREATE_NOTE_ERROR\")}: ${t}`)",
+                    "target": "Notice(`${t$d(\"MARKDOWN_IMAGE_CREATE_NOTE_ERROR\")}: ${t}`)"
+                },
+                {
+                    "source": "setText(\"导入 PDF\")",
+                    "target": "setText(\"导入 PDF\")"
+                },
+                {
+                    "source": "setDesc(\"例如：1,3-5,7,9-10\")",
+                    "target": "setDesc(\"例如：1,3-5,7,9-10\")"
+                },
+                {
+                    "source": "setName(\"导入后在画布上锁定页面\")",
+                    "target": "setName(\"导入后在画布上锁定页面\")"
+                },
+                {
+                    "source": "setName(\"导入方向\")",
+                    "target": "setName(\"导入方向\")"
+                },
+                {
+                    "source": "setName(\"列数\")",
+                    "target": "setName(\"列数\")"
+                },
+                {
+                    "source": "setName(\"行数\")",
+                    "target": "setName(\"行数\")"
+                },
+                {
+                    "source": "setName(\"页面间距大小\")",
+                    "target": "setName(\"页面间距大小\")"
+                },
+                {
+                    "source": "setName(\"导入页面尺寸\")",
+                    "target": "setName(\"导入页面尺寸\")"
+                },
+                {
+                    "source": "setDesc(`${Math.round(S.width*this.importScale)} x ${Math.round(S.height*this.importScale)}`)",
+                    "target": "setDesc(`${Math.round(S.width*this.importScale)} x ${Math.round(S.height*this.importScale)}`)"
+                },
+                {
+                    "source": "setDesc(\"请先选择文档\")",
+                    "target": "setDesc(\"请先选择文档\")"
+                },
+                {
+                    "source": "setButtonText(\"导入 PDF\")",
+                    "target": "setButtonText(\"导入 PDF\")"
+                },
+                {
+                    "source": "error(\"导出为 PDF 失败：\",e),new obsidian_module.Notice(t$d(\"EXPORTDIALOG_PDF_PROGRESS_ERROR\")",
+                    "target": "error(\"导出为 PDF 失败：\",e),new obsidian_module.Notice(t$d(\"EXPORTDIALOG_PDF_PROGRESS_ERROR\")"
+                },
+                {
+                    "source": "Notice(\"Sorry, cannot edit rotated Markdown documents\")",
+                    "target": "Notice(\"Sorry, cannot edit rotated Markdown documents\")"
+                },
+                {
+                    "source": "error(\"unexpected error in decodeBase64\",decodeBase64,e),null}return null},isObfuscatedAPIKey=e=>\"string\"==typeof e&&e.startsWith(\"ex-obf:v1:\")",
+                    "target": "error(\"unexpected error in decodeBase64\",decodeBase64,e),null}return null},isObfuscatedAPIKey=e=>\"string\"==typeof e&&e.startsWith(\"ex-obf:v1:\")"
+                },
+                {
+                    "source": "Notice(\"AI API key is not set. Please set it in plugin settings.\")",
+                    "target": "Notice(\"AI API key is not set. Please set it in plugin settings.\")"
+                },
+                {
+                    "source": "Notice(\"On drop hook error. See console log for details\")",
+                    "target": "Notice(\"On drop hook error. See console log for details\")"
+                },
+                {
+                    "source": "Notice(\"Not imported to vault. Embedded with local uri.\")",
+                    "target": "Notice(\"Not imported to vault. Embedded with local uri.\")"
+                },
+                {
+                    "source": "Notice(\"保存成功\",1e3))}addTabTitlebarButtons(){this.actionButtons=this.plugin.settings.showTabTitlebarButtons?{scriptInstall:this.addAction(\"ScriptEngine\",DEVICE.isMobile?\"\":t$d(\"INSTALL_SCRIPT_BUTTON\")",
+                    "target": "Notice(\"保存成功\",1e3))}addTabTitlebarButtons(){this.actionButtons=this.plugin.settings.showTabTitlebarButtons?{scriptInstall:this.addAction(\"ScriptEngine\",DEVICE.isMobile?\"\":t$d(\"INSTALL_SCRIPT_BUTTON\")"
+                },
+                {
+                    "source": "Notice(\"未知错误，保存耗时过长\")",
+                    "target": "Notice(\"未知错误，保存耗时过长\")"
+                },
+                {
+                    "source": "Notice(\"Selected element already has a link. Inserting link as text.\")",
+                    "target": "Notice(\"Selected element already has a link. Inserting link as text.\")"
+                },
+                {
+                    "source": "Notice(\"意外错误\")",
+                    "target": "Notice(\"意外错误\")"
+                },
+                {
+                    "source": "Notice(`Unexpected error: ${e.message}`)",
+                    "target": "Notice(`Unexpected error: ${e.message}`)"
+                },
+                {
+                    "source": "error(\"unexpected error in pasteCodeBlock\",this.pasteCodeBlock.bind(this),e)}}async convertImageElWithURLToLocalFile(e){const{imageEl:t,embeddedFile:i}=e,n=i.getImage(!1);if(!n&&!n.startsWith(\"data:\")",
+                    "target": "error(\"unexpected error in pasteCodeBlock\",this.pasteCodeBlock.bind(this),e)}}async convertImageElWithURLToLocalFile(e){const{imageEl:t,embeddedFile:i}=e,n=i.getImage(!1);if(!n&&!n.startsWith(\"data:\")"
+                },
+                {
+                    "source": "Notice(\"未找到图像\")",
+                    "target": "Notice(\"未找到图像\")"
+                },
+                {
+                    "source": "Notice(\"Attempting to download image from URL. This may take a long while. The operation will time out after max 1 minute\")",
+                    "target": "Notice(\"Attempting to download image from URL. This may take a long while. The operation will time out after max 1 minute\")"
+                },
+                {
+                    "source": "Notice(\"失败。无法下载图像！\")",
+                    "target": "Notice(\"失败。无法下载图像！\")"
+                },
+                {
+                    "source": "Notice(\"图像已成功转换为本地文件\")",
+                    "target": "Notice(\"图像已成功转换为本地文件\")"
+                },
+                {
+                    "source": "setText(\"无匹配结果\")",
+                    "target": "setText(\"无匹配结果\")"
+                },
+                {
+                    "source": "Notice(`Hello World!\\\\n\\\\nFile: ${ea.targetView.file.basename}`)",
+                    "target": "Notice(`Hello World!\\\\n\\\\nFile: ${ea.targetView.file.basename}`)"
+                },
+                {
+                    "source": "error(\"Failed to parse Excalidraw clipboard string:\",e),[]}else{if(!Array.isArray(e))return console.error(\"Invalid input. Expected array of elements or clipboard string.\")",
+                    "target": "error(\"Failed to parse Excalidraw clipboard string:\",e),[]}else{if(!Array.isArray(e))return console.error(\"Invalid input. Expected array of elements or clipboard string.\")"
+                },
+                {
+                    "source": "Notice(\"图像裁剪不支持多帧。将从遮罩中丢弃帧。\")",
+                    "target": "Notice(\"图像裁剪不支持多帧。将从遮罩中丢弃帧。\")"
+                },
+                {
+                    "source": "Notice(\"未找到图像。无法裁剪。\")",
+                    "target": "Notice(\"未找到图像。无法裁剪。\")"
+                },
+                {
+                    "source": "log(\"---执行 FPGM---\")",
+                    "target": "log(\"---执行 FPGM---\")"
+                },
+                {
+                    "source": "log(\"Hinting error:\"+e),console.log(\"注意：后续的提示错误已被静默处理\")",
+                    "target": "log(\"Hinting error:\"+e),console.log(\"注意：后续的提示错误已被静默处理\")"
+                },
+                {
+                    "source": "log(\"---EXEC COMP \"+c+\"---\")",
+                    "target": "log(\"---EXEC COMP \"+c+\"---\")"
+                },
+                {
+                    "source": "log(\"---执行 COMPOSITE---\")",
+                    "target": "log(\"---执行 COMPOSITE---\")"
+                },
+                {
+                    "source": "log(\"---执行 GLYPH---\")",
+                    "target": "log(\"---执行 GLYPH---\")"
+                },
+                {
+                    "source": "Notice(`${t$d(\"UPDATE_AVAILABLE\")} ${t}`)",
+                    "target": "Notice(`${t$d(\"UPDATE_AVAILABLE\")} ${t}`)"
+                },
+                {
+                    "source": "error(\"unexpected error in getSVG\",getSVG,e),null}}function filterFiles(e){const t={};return Object.entries(e).forEach(([e,i])=>{i.dataURL.startsWith(\"http\")",
+                    "target": "error(\"unexpected error in getSVG\",getSVG,e),null}}function filterFiles(e){const t={};return Object.entries(e).forEach(([e,i])=>{i.dataURL.startsWith(\"http\")"
+                },
+                {
+                    "source": "Notice(\"未找到文件。NewExcalidraw Drawing 创建时间过长。请重试。\")",
+                    "target": "Notice(\"未找到文件。NewExcalidraw Drawing 创建时间过长。请重试。\")"
+                },
+                {
+                    "source": "setName(`${t$d(\"AI_IMAGE_MODEL_CAPABILITIES_MODAL_SIZE_LABEL\")} ${t+1}`)",
+                    "target": "setName(`${t$d(\"AI_IMAGE_MODEL_CAPABILITIES_MODAL_SIZE_LABEL\")} ${t+1}`)"
+                },
+                {
+                    "source": "setPlaceholder(\"YYYY-MM-DD HH.mm.ss\")",
+                    "target": "setPlaceholder(\"YYYY-MM-DD HH.mm.ss\")"
+                },
+                {
+                    "source": "setPlaceholder(\"输入数字\")",
+                    "target": "setPlaceholder(\"输入数字\")"
+                },
+                {
+                    "source": "setPlaceholder(\"输入数字，例如 500\")",
+                    "target": "setPlaceholder(\"输入数字，例如 500\")"
+                },
+                {
+                    "source": "setPlaceholder(\"输入数字，例如 800\")",
+                    "target": "setPlaceholder(\"输入数字，例如 800\")"
+                },
+                {
+                    "source": "setPlaceholder(\"例如：preamble.sty\")",
+                    "target": "setPlaceholder(\"例如：preamble.sty\")"
+                },
+                {
+                    "source": "setText(\"恭喜你，光荣的骑士！\")",
+                    "target": "setText(\"恭喜你，光荣的骑士！\")"
+                },
+                {
+                    "source": "Notice(\"添加 ObserverManager 时出错\",6e3),console.error(\"添加 ObserverManager 出错\",e)}this.plugin.logStartupEvent(\"ObserverManager added\")",
+                    "target": "Notice(\"添加 ObserverManager 时出错\",6e3),console.error(\"添加 ObserverManager 出错\",e)}this.plugin.logStartupEvent(\"ObserverManager added\")"
+                },
+                {
+                    "source": "Notice(\"加载 Excalidraw 包时出错。某些功能可能无法正常工作。\",1e4),console.error(\"加载 Excalidraw 包出错\",e)}e.logStartupEvent(\"Excalidraw package unpacked\")",
+                    "target": "Notice(\"加载 Excalidraw 包时出错。某些功能可能无法正常工作。\",1e4),console.error(\"加载 Excalidraw 包出错\",e)}e.logStartupEvent(\"Excalidraw package unpacked\")"
+                },
+                {
+                    "source": "Notice(\"Aborting OCR because there are no image or freedraw elements on the canvas.\",4e3),void a.destroy();const r=new FrontmatterEditor(e.data);if(n&&r.hasKey(\"taskbone-ocr\")",
+                    "target": "Notice(\"Aborting OCR because there are no image or freedraw elements on the canvas.\",4e3),void a.destroy();const r=new FrontmatterEditor(e.data);if(n&&r.hasKey(\"taskbone-ocr\")"
+                },
+                {
+                    "source": "Notice(`I placed the recognized text onto the system clipboard${n?\" and to document properties\":\"\"}.`)",
+                    "target": "Notice(`I placed the recognized text onto the system clipboard${n?\" and to document properties\":\"\"}.`)"
+                },
+                {
+                    "source": "Notice(\"处理你的请求时出现问题。请查看开发者控制台以获取更多信息。\")",
+                    "target": "Notice(\"处理你的请求时出现问题。请查看开发者控制台以获取更多信息。\")"
+                },
+                {
+                    "source": "setText(\"过期的 SVG 文件\")",
+                    "target": "setText(\"过期的 SVG 文件\")"
+                },
+                {
+                    "source": "Notice(\"注册命令时出错\",6e3),console.error(\"注册命令出错\",e)}this.plugin.logStartupEvent(\"Commands registered\")",
+                    "target": "Notice(\"注册命令时出错\",6e3),console.error(\"注册命令出错\",e)}this.plugin.logStartupEvent(\"Commands registered\")"
+                },
+                {
+                    "source": "Notice(\"压缩字符串已损坏。无法解压数据。\")",
+                    "target": "Notice(\"压缩字符串已损坏。无法解压数据。\")"
+                },
+                {
+                    "source": "Notice(\"Select a single embeddable element and try again\")",
+                    "target": "Notice(\"Select a single embeddable element and try again\")"
+                },
+                {
+                    "source": "Notice(\"Select at least one embeddable element and try again\")",
+                    "target": "Notice(\"Select at least one embeddable element and try again\")"
+                },
+                {
+                    "source": "Notice(\"Select a single image element and try again\")",
+                    "target": "Notice(\"Select a single image element and try again\")"
+                },
+                {
+                    "source": "Notice(\"请重试。\")",
+                    "target": "Notice(\"请重试。\")"
+                },
+                {
+                    "source": "Notice(\"请选择一张笔记背面的卡片后重试\")",
+                    "target": "Notice(\"请选择一张笔记背面的卡片后重试\")"
+                },
+                {
+                    "source": "Notice(\"The selected embeddable is not a back-of-the-note card.\")",
+                    "target": "Notice(\"The selected embeddable is not a back-of-the-note card.\")"
+                },
+                {
+                    "source": "Notice(\"Select a single PDF embeddable and try again\")",
+                    "target": "Notice(\"Select a single PDF embeddable and try again\")"
+                },
+                {
+                    "source": "Notice(\"Select a single image element or single PDF embeddable and try again\")",
+                    "target": "Notice(\"Select a single image element or single PDF embeddable and try again\")"
+                },
+                {
+                    "source": "error(\"注册事件监听器出错\",e)}this.plugin.logStartupEvent(\"Event listeners registered\")",
+                    "target": "error(\"注册事件监听器出错\",e)}this.plugin.logStartupEvent(\"Event listeners registered\")"
+                },
+                {
+                    "source": "Notice(`Installed: ${c.basename}`)",
+                    "target": "Notice(`Installed: ${c.basename}`)"
+                },
+                {
+                    "source": "Notice(`Error installing script: ${r}`)",
+                    "target": "Notice(`Error installing script: ${r}`)"
+                },
+                {
+                    "source": "Notice(\"加载插件设置时出错\",6e3),console.error(\"加载插件设置出错\",e)}this.logStartupEvent(\"Settings loaded\")",
+                    "target": "Notice(\"加载插件设置时出错\",6e3),console.error(\"加载插件设置出错\",e)}this.logStartupEvent(\"Settings loaded\")"
+                },
+                {
+                    "source": "error(\"初始化 Excalidraw Automate 时出错\",e)}this.logStartupEvent(\"Excalidraw Automate initialized\")",
+                    "target": "error(\"初始化 Excalidraw Automate 时出错\",e)}this.logStartupEvent(\"Excalidraw Automate initialized\")"
+                },
+                {
+                    "source": "Notice(\"Error adding Markdown post processor\",6e3),console.error(\"Error adding Markdown post processor\",e)}this.logStartupEvent(\"Markdown post processor added\")",
+                    "target": "Notice(\"Error adding Markdown post processor\",6e3),console.error(\"Error adding Markdown post processor\",e)}this.logStartupEvent(\"Markdown post processor added\")"
+                },
+                {
+                    "source": "Notice(\"初始化压缩工作线程时出错\",6e3),console.error(\"初始化压缩工作线程时出错\",e)}this.logStartupEvent(\"Compression worker initialized\")",
+                    "target": "Notice(\"初始化压缩工作线程时出错\",6e3),console.error(\"初始化压缩工作线程时出错\",e)}this.logStartupEvent(\"Compression worker initialized\")"
+                },
+                {
+                    "source": "Notice(\"初始化 Excalidraw 配置时出错\",6e3),console.error(\"初始化 Excalidraw 配置时出错\",e)}this.logStartupEvent(\"Excalidraw config initialized\")",
+                    "target": "Notice(\"初始化 Excalidraw 配置时出错\",6e3),console.error(\"初始化 Excalidraw 配置时出错\",e)}this.logStartupEvent(\"Excalidraw config initialized\")"
+                },
+                {
+                    "source": "Notice(\"注册 monkey patches 时出错\",6e3),console.error(\"注册 monkey patches 时出错\",e)}this.logStartupEvent(\"Monkey patches registered\")",
+                    "target": "Notice(\"注册 monkey patches 时出错\",6e3),console.error(\"注册 monkey patches 时出错\",e)}this.logStartupEvent(\"Monkey patches registered\")"
+                },
+                {
+                    "source": "Notice(\"初始化样式管理器时出错\",6e3),console.error(\"初始化样式管理器时出错\",e)}this.logStartupEvent(\"Styles manager initialized\")",
+                    "target": "Notice(\"初始化样式管理器时出错\",6e3),console.error(\"初始化样式管理器时出错\",e)}this.logStartupEvent(\"Styles manager initialized\")"
+                },
+                {
+                    "source": "Notice(\"初始化脚本引擎时出错\",6e3),console.error(\"初始化脚本引擎时出错\",e)}this.logStartupEvent(\"Script engine initialized\")",
+                    "target": "Notice(\"初始化脚本引擎时出错\",6e3),console.error(\"初始化脚本引擎时出错\",e)}this.logStartupEvent(\"Script engine initialized\")"
+                },
+                {
+                    "source": "Notice(\"初始化图像缓存时出错\",6e3),console.error(\"初始化图像缓存时出错\",e)}this.logStartupEvent(\"Image cache initialized\")",
+                    "target": "Notice(\"初始化图像缓存时出错\",6e3),console.error(\"初始化图像缓存时出错\",e)}this.logStartupEvent(\"Image cache initialized\")"
+                },
+                {
+                    "source": "Notice(\"切换视图到 Excalidraw 时出错\",6e3),console.error(\"切换视图到 Excalidraw 时出错\",e)}this.logStartupEvent(\"Switched to Excalidraw views\")",
+                    "target": "Notice(\"切换视图到 Excalidraw 时出错\",6e3),console.error(\"切换视图到 Excalidraw 时出错\",e)}this.logStartupEvent(\"Switched to Excalidraw views\")"
+                },
+                {
+                    "source": "Notice(\"打开发布说明时出错\",6e3),console.error(\"打开发布说明时出错\",e)}this.logStartupEvent(\"Release notes opened\")",
+                    "target": "Notice(\"打开发布说明时出错\",6e3),console.error(\"打开发布说明时出错\",e)}this.logStartupEvent(\"Release notes opened\")"
+                },
+                {
+                    "source": "Notice(\"运行启动脚本时出错\",6e3),console.error(\"运行启动脚本时出错\",e)}this.logStartupEvent(\"Startup script run\")",
+                    "target": "Notice(\"运行启动脚本时出错\",6e3),console.error(\"运行启动脚本时出错\",e)}this.logStartupEvent(\"Startup script run\")"
+                },
+                {
+                    "source": "Notice(\"设置编辑器处理器时出错\",6e3),console.error(\"设置编辑器处理器时出错\",e)}this.logStartupEvent(\"Editor handler initialized\")",
+                    "target": "Notice(\"设置编辑器处理器时出错\",6e3),console.error(\"设置编辑器处理器时出错\",e)}this.logStartupEvent(\"Editor handler initialized\")"
+                },
+                {
+                    "source": "Notice(\"注册脚本 install-codeblock 处理器时出错\",6e3),console.error(\"注册脚本 install-codeblock 处理器时出错\",e)}this.logStartupEvent(\"Script install-codeblock processor registered\")",
+                    "target": "Notice(\"注册脚本 install-codeblock 处理器时出错\",6e3),console.error(\"注册脚本 install-codeblock 处理器时出错\",e)}this.logStartupEvent(\"Script install-codeblock processor registered\")"
+                },
+                {
+                    "source": "Notice(\"注册编辑器建议器时出错\",6e3),console.error(\"注册编辑器建议器时出错\",e)}this.logStartupEvent(\"Editor suggester registered\")",
+                    "target": "Notice(\"注册编辑器建议器时出错\",6e3),console.error(\"注册编辑器建议器时出错\",e)}this.logStartupEvent(\"Editor suggester registered\")"
+                },
+                {
+                    "source": "Notice(\"设置属性类型时出错\",6e3),console.error(\"设置属性类型时出错\",e)}this.logStartupEvent(\"Property types set\")",
+                    "target": "Notice(\"设置属性类型时出错\",6e3),console.error(\"设置属性类型时出错\",e)}this.logStartupEvent(\"Property types set\")"
+                },
+                {
+                    "source": "Notice(`Converted ${i.length} files.`)",
+                    "target": "Notice(`Converted ${i.length} files.`)"
+                },
+                {
+                    "source": "Notice(`Startup script not found: ${e}`)",
+                    "target": "Notice(`Startup script not found: ${e}`)"
+                },
+                {
+                    "source": "Notice(`Error running startup script: ${e}`)",
+                    "target": "Notice(`Error running startup script: ${e}`)"
+                },
+                {
+                    "source": "name:`(Script) ${t}`",
+                    "target": "name:`(Script) ${t}`"
+                },
+                {
+                    "source": "textContent=`${n+1} / ${t.length}`",
+                    "target": "textContent=`${n+1} / ${t.length}`"
+                },
+                {
+                    "source": "innerText=`${Math.round(e.width*this.importScale)} x ${Math.round(e.height*this.importScale)}`",
+                    "target": "innerText=`${Math.round(e.width*this.importScale)} x ${Math.round(e.height*this.importScale)}`"
+                },
+                {
+                    "source": "innerText=`The selected document has ${this.pdfDoc.numPages} pages. Please select pages between 1 and ${this.pdfDoc.numPages}`",
+                    "target": "innerText=`The selected document has ${this.pdfDoc.numPages} pages. Please select pages between 1 and ${this.pdfDoc.numPages}`"
+                },
+                {
+                    "source": "innerText=` ${e.toString()}`",
+                    "target": "innerText=` ${e.toString()}`"
+                },
+                {
+                    "source": "innerText=` ${this.numColumns.toString()}`",
+                    "target": "innerText=` ${this.numColumns.toString()}`"
+                },
+                {
+                    "source": "innerText=` ${this.numRows.toString()}`",
+                    "target": "innerText=` ${this.numRows.toString()}`"
+                },
+                {
+                    "source": "innerText=` ${this.gapSize.toString()}`",
+                    "target": "innerText=` ${this.gapSize.toString()}`"
+                },
+                {
+                    "source": "innerText=`Importing page ${o} (${r+1} of ${this.pagesToImport.length})`",
+                    "target": "innerText=`Importing page ${o} (${r+1} of ${this.pagesToImport.length})`"
+                },
+                {
+                    "source": "name:\"PDF 文件\"",
+                    "target": "name:\"PDF 文件\""
+                },
+                {
+                    "source": "name:\"所有文件\"",
+                    "target": "name:\"所有文件\""
+                },
+                {
+                    "source": "link:`📂 ${s}`",
+                    "target": "link:`📂 ${s}`"
+                },
+                {
+                    "source": "text:`${t$d(\"INITIALIZATION_MESSAGE\")} ${this.file?.basename??\"\"}`",
+                    "target": "text:`${t$d(\"INITIALIZATION_MESSAGE\")} ${this.file?.basename??\"\"}`"
+                },
+                {
+                    "source": "name: \"+e)},input.autodetect.push({p:5,test:(e,...t)=>{if(!t.length&&\"",
+                    "target": "name: \"+e)},input.autodetect.push({p:5,test:(e,...t)=>{if(!t.length&&\""
+                },
+                {
+                    "source": "name:\"offset \"",
+                    "target": "name:\"offset \""
+                },
+                {
+                    "source": "name:\"length \"",
+                    "target": "name:\"length \""
+                },
+                {
+                    "source": "name:\"tag \"",
+                    "target": "name:\"tag \""
+                },
+                {
+                    "source": "innerText=` ${t.value.toString()}`",
+                    "target": "innerText=` ${t.value.toString()}`"
+                },
+                {
+                    "source": "innerText=`Status: ${s+1}/${l} ${c?c.name:a.path}`",
+                    "target": "innerText=`Status: ${s+1}/${l} ${c?c.name:a.path}`"
+                },
+                {
+                    "source": "text:\"关于 Obsidian Publish 支持的视频\"",
+                    "target": "text:\"关于 Obsidian Publish 支持的视频\""
+                },
+                {
+                    "source": "text:\"正在收集数据...\"",
+                    "target": "text:\"正在收集数据...\""
+                },
+                {
+                    "source": "text:\"状态：\"",
+                    "target": "text:\"状态：\""
+                },
+                {
+                    "source": "innerText=\"未发现过期文件。\"",
+                    "target": "innerText=\"未发现过期文件。\""
+                },
+                {
+                    "source": "text:\"递归检查\"",
+                    "target": "text:\"递归检查\""
+                },
+                {
+                    "source": "innerText=\"选择要打开的文件。\"",
+                    "target": "innerText=\"选择要打开的文件。\""
+                },
+                {
+                    "source": "text:\"打开所选项\"",
+                    "target": "text:\"打开所选项\""
+                }
+            ]
+        }
+    }
+}

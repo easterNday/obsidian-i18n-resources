@@ -64,7 +64,7 @@
                     "type": "CallExpression",
                     "name": "addOption",
                     "source": "Request URL",
-                    "target": "Request URL"
+                    "target": "请求 URL"
                 },
                 {
                     "type": "CallExpression",
@@ -256,49 +256,49 @@
                     "type": "CallExpression",
                     "name": "error",
                     "source": "forceFrameRate takes a positive int between 0 and 125, forcing frame rates higher than 125 fps is not supported",
-                    "target": "forceFrameRate takes a positive int between 0 and 125, forcing frame rates higher than 125 fps is not supported"
+                    "target": "forceFrameRate 接受介于 0 和 125 之间的正整数，不支持强制高于 125 fps 的帧速率"
                 },
                 {
                     "type": "CallExpression",
                     "name": "error",
                     "source": "Failed to clean up conflict-notes files on resolve:",
-                    "target": "Failed to clean up conflict-notes files on resolve:"
+                    "target": "解析时清理冲突笔记文件失败："
                 },
                 {
                     "type": "CallExpression",
                     "name": "error",
                     "source": "Failed to resolve conflict:",
-                    "target": "Failed to resolve conflict:"
+                    "target": "解析冲突失败："
                 },
                 {
                     "type": "CallExpression",
                     "name": "error",
                     "source": "[fast-note-sync] copy debug info failed:",
-                    "target": "[fast-note-sync] copy debug info failed:"
+                    "target": "[fast-note-sync] 复制调试信息失败："
                 },
                 {
                     "type": "CallExpression",
                     "name": "error",
                     "source": "Failed to open ConflictResolveModal from log click:",
-                    "target": "Failed to open ConflictResolveModal from log click:"
+                    "target": "从日志点击打开 ConflictResolveModal 失败："
                 },
                 {
                     "type": "CallExpression",
                     "name": "error",
                     "source": "Failed to open file in preferred leaf, fallback to active leaf:",
-                    "target": "Failed to open file in preferred leaf, fallback to active leaf:"
+                    "target": "在首选叶子中打开文件失败，回退到活动叶子："
                 },
                 {
                     "type": "CallExpression",
                     "name": "error",
                     "source": "Failed to open conflict resolver for path:",
-                    "target": "Failed to open conflict resolver for path:"
+                    "target": "打开路径的冲突解析器失败："
                 },
                 {
                     "type": "CallExpression",
                     "name": "setPlaceholder",
                     "source": "\\u4F8B\\u5982: *.example.com\nbackup.myvault.cn",
-                    "target": "\\u4F8B\\u5982: *.example.com\nbackup.myvault.cn"
+                    "target": "例如: *.example.com\nbackup.myvault.cn"
                 },
                 {
                     "type": "CallExpression",
@@ -310,13 +310,13 @@
                     "type": "CallExpression",
                     "name": "setText",
                     "source": "Loading PDF...",
-                    "target": "Loading PDF..."
+                    "target": "正在加载 PDF..."
                 },
                 {
                     "type": "CallExpression",
                     "name": "setText",
                     "source": "No results found.",
-                    "target": "No results found."
+                    "target": "未找到结果。"
                 },
                 {
                     "type": "CallExpression",
@@ -334,25 +334,25 @@
                     "type": "ObjectProperty",
                     "name": "aria-label",
                     "source": "Toggle Sidebar",
-                    "target": "Toggle Sidebar"
+                    "target": "切换侧边栏"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "aria-label",
                     "source": "Zoom Out",
-                    "target": "Zoom Out"
+                    "target": "缩小"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "aria-label",
                     "source": "Zoom In",
-                    "target": "Zoom In"
+                    "target": "放大"
                 },
                 {
                     "type": "ObjectProperty",
                     "name": "aria-label",
                     "source": "Open in Browser",
-                    "target": "Open in Browser"
+                    "target": "在浏览器中打开"
                 },
                 {
                     "type": "ObjectProperty",
@@ -442,7 +442,7 @@
                     "type": "ObjectProperty",
                     "name": "title",
                     "source": "Case sensitive",
-                    "target": "Case sensitive"
+                    "target": "区分大小写"
                 },
                 {
                     "type": "ObjectProperty",
