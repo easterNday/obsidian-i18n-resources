@@ -1,0 +1,444 @@
+{
+    "schemaVersion": 1,
+    "metadata": {
+        "plugin": "obsidian-reminder-plugin",
+        "version": "1.0.0",
+        "title": "Reminder",
+        "description": "Reminder Localization & Tweaks",
+        "language": "zh-cn",
+        "supportedVersions": "1.4.1",
+        "author": ""
+    },
+    "dict": {
+        "main.js": {
+            "ast": [
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "Modal (center dialog)",
+                    "target": "Modal (center dialog)"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "modal",
+                    "target": "modal"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "Toast (corner card)",
+                    "target": "Toast (corner card)"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "toast",
+                    "target": "toast"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createDiv",
+                    "source": "validation",
+                    "target": "validation"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createDiv",
+                    "source": "info",
+                    "target": "info"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "div",
+                    "target": "div"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "button",
+                    "target": "button"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "[ntfy] Failed to clean up scheduled notifications after disabling: %o",
+                    "target": "[ntfy] Failed to clean up scheduled notifications after disabling: %o"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "[ntfy] Failed to sync scheduled notifications: %o",
+                    "target": "[ntfy] Failed to sync scheduled notifications: %o"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "[ntfy] Failed to parse a poll response line: %o",
+                    "target": "[ntfy] Failed to parse a poll response line: %o"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "[ntfy] Failed to publish a scheduled notification: status=%d",
+                    "target": "[ntfy] Failed to publish a scheduled notification: status=%d"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "[ntfy] Failed to delete a scheduled notification: status=%d",
+                    "target": "[ntfy] Failed to delete a scheduled notification: status=%d"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "Cannot get CodeMirror 6 editor view.",
+                    "target": "Cannot get CodeMirror 6 editor view."
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "Cannot append reminder time to the line: line=%s, date=%s",
+                    "target": "Cannot append reminder time to the line: line=%s, date=%s"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "Failed to parse reminders for editor pills.",
+                    "target": "Failed to parse reminders for editor pills."
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "Cannot open file because it isn't a TFile: %o",
+                    "target": "Cannot open file because it isn't a TFile: %o"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "file is not instance of TFile: %o",
+                    "target": "file is not instance of TFile: %o"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "元素未创建",
+                    "target": "元素未创建"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setPlaceholder",
+                    "source": "Pause reminder notifications for...",
+                    "target": "Pause reminder notifications for..."
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "warn",
+                    "source": "Not a todo: reminder=%o",
+                    "target": "Not a todo: reminder=%o"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "warn",
+                    "source": "The reminder doesn't support raw time: parsed=%o",
+                    "target": "The reminder doesn't support raw time: parsed=%o"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "warn",
+                    "source": "Failed to parse recurrence text: recurrence=%s, error=%o",
+                    "target": "Failed to parse recurrence text: recurrence=%s, error=%o"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "warn",
+                    "source": "Cannot modify reminder because it's not a reminder todo: reminder=%o",
+                    "target": "Cannot modify reminder because it's not a reminder todo: reminder=%o"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "warn",
+                    "source": "%c[svelte] derived_inert\n%cReading a derived belonging to a now-destroyed effect may result in stale values\nhttps://svelte.dev/e/derived_inert",
+                    "target": "%c[svelte] derived_inert\n%cReading a derived belonging to a now-destroyed effect may result in stale values\nhttps://svelte.dev/e/derived_inert"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "warn",
+                    "source": "%c[svelte] lifecycle_double_unmount\n%cTried to unmount a component that was not mounted\nhttps://svelte.dev/e/lifecycle_double_unmount",
+                    "target": "%c[svelte] lifecycle_double_unmount\n%cTried to unmount a component that was not mounted\nhttps://svelte.dev/e/lifecycle_double_unmount"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "warn",
+                    "source": "%c[svelte] select_multiple_invalid_value\n%cThe `value` property of a `<select multiple>` element should be an array, but it received a non-array value. The selection will be kept as is.\nhttps://svelte.dev/e/select_multiple_invalid_value",
+                    "target": "%c[svelte] select_multiple_invalid_value\n%cThe `value` property of a `<select multiple>` element should be an array, but it received a non-array value. The selection will be kept as is.\nhttps://svelte.dev/e/select_multiple_invalid_value"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "warn",
+                    "source": "%c[svelte] state_proxy_unmount\n%cTried to unmount a state proxy, rather than a component\nhttps://svelte.dev/e/state_proxy_unmount",
+                    "target": "%c[svelte] state_proxy_unmount\n%cTried to unmount a state proxy, rather than a component\nhttps://svelte.dev/e/state_proxy_unmount"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "warn",
+                    "source": "%c[svelte] svelte_boundary_reset_noop\n%cA `<svelte:boundary>` `reset` function only resets the boundary the first time it is called\nhttps://svelte.dev/e/svelte_boundary_reset_noop",
+                    "target": "%c[svelte] svelte_boundary_reset_noop\n%cA `<svelte:boundary>` `reset` function only resets the boundary the first time it is called\nhttps://svelte.dev/e/svelte_boundary_reset_noop"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "warn",
+                    "source": "Failed to hydrate: ",
+                    "target": "Failed to hydrate: "
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "Reminder notifications resumed",
+                    "target": "Reminder notifications resumed"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "Cannot insert a reminder here.  Reminders can only be added to task lines such as \"- [ ] Task\".",
+                    "target": "Cannot insert a reminder here.  Reminders can only be added to task lines such as \"- [ ] Task\"."
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "公元",
+                    "target": "公元"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "公元前",
+                    "target": "公元前"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "美国格式 (12小时制)",
+                    "target": "美国格式 (12小时制)"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "美国格式 (24小时制)",
+                    "target": "美国格式 (24小时制)"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "欧洲格式 (24小时制)",
+                    "target": "欧洲格式 (24小时制)"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "欧洲格式 (12小时制)",
+                    "target": "欧洲格式 (12小时制)"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "日本格式 (24小时制)",
+                    "target": "日本格式 (24小时制)"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "日本格式 (12小时制)",
+                    "target": "日本格式 (12小时制)"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "重复规则",
+                    "target": "重复规则"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "扫描提醒事项",
+                    "target": "扫描提醒事项"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "显示提醒事项",
+                    "target": "显示提醒事项"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "转换提醒时间格式",
+                    "target": "转换提醒时间格式"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "显示日历弹窗",
+                    "target": "显示日历弹窗"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "切换清单状态",
+                    "target": "切换清单状态"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "设置日期显示格式",
+                    "target": "设置日期显示格式"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Pause reminder notifications",
+                    "target": "Pause reminder notifications"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Resume reminder notifications",
+                    "target": "Resume reminder notifications"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Mute all current reminders",
+                    "target": "Mute all current reminders"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "标记为完成",
+                    "target": "标记为完成"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "title",
+                    "source": "Obsidian Reminder",
+                    "target": "Obsidian Reminder"
+                }
+            ],
+            "regex": [
+                {
+                    "source": "Notice(`Muted ${n} reminder${n===1?\"\":\"s\"}`)",
+                    "target": "Notice(`Muted ${n} reminder${n===1?\"\":\"s\"}`)"
+                },
+                {
+                    "source": "setPlaceholder(\"Pause reminder notifications for...\")",
+                    "target": "setPlaceholder(\"Pause reminder notifications for...\")"
+                },
+                {
+                    "source": "Notice(`Reminder notifications paused until ${t.format(\"YYYY-MM-DD HH:mm\")}`)",
+                    "target": "Notice(`Reminder notifications paused until ${t.format(\"YYYY-MM-DD HH:mm\")}`)"
+                },
+                {
+                    "source": "Notice(\"Reminder notifications resumed\")",
+                    "target": "Notice(\"Reminder notifications resumed\")"
+                },
+                {
+                    "source": "Notice('Cannot insert a reminder here.  Reminders can only be added to task lines such as \"- [ ] Task\".')",
+                    "target": "Notice('Cannot insert a reminder here.  Reminders can only be added to task lines such as \"- [ ] Task\".')"
+                },
+                {
+                    "source": "error(\"Cannot get CodeMirror 6 editor view.\")",
+                    "target": "error(\"Cannot get CodeMirror 6 editor view.\")"
+                },
+                {
+                    "source": "error(\"Cannot append reminder time to the line: line=%s, date=%s\",a,t);return}e.replaceRange(h,{line:o.line,ch:0},u)}catch(h){console.error(h)}}};var Sg=require(\"@codemirror/state\")",
+                    "target": "error(\"Cannot append reminder time to the line: line=%s, date=%s\",a,t);return}e.replaceRange(h,{line:o.line,ch:0},u)}catch(h){console.error(h)}}};var Sg=require(\"@codemirror/state\")"
+                },
+                {
+                    "source": "error(\"file is not instance of TFile: %o\",n);return}let o=new Dn(n.path,await this.vault.read(n));await o.updateReminder(e,{checked:t,time:e.time}),await this.vault.modify(n,o.getContent())}};var Lg=Wr(wr(),1);var cf=require(\"obsidian\")",
+                    "target": "error(\"file is not instance of TFile: %o\",n);return}let o=new Dn(n.path,await this.vault.read(n));await o.updateReminder(e,{checked:t,time:e.time}),await this.vault.modify(n,o.getContent())}};var Lg=Wr(wr(),1);var cf=require(\"obsidian\")"
+                },
+                {
+                    "source": "error(\"元素未创建\")",
+                    "target": "error(\"元素未创建\")"
+                },
+                {
+                    "source": "name:\"公元\"",
+                    "target": "name:\"公元\""
+                },
+                {
+                    "source": "name:\"公元前\"",
+                    "target": "name:\"公元前\""
+                },
+                {
+                    "source": "name:\"重复规则\"",
+                    "target": "name:\"重复规则\""
+                },
+                {
+                    "source": "text=\" \"",
+                    "target": "text=\" \""
+                },
+                {
+                    "source": "text:\"年/月: \"",
+                    "target": "text:\"年/月: \""
+                },
+                {
+                    "source": "text:\"月/日: \"",
+                    "target": "text:\"月/日: \""
+                },
+                {
+                    "source": "text:\"短格式: \"",
+                    "target": "text:\"短格式: \""
+                },
+                {
+                    "source": "text:\"时间: \"",
+                    "target": "text:\"时间: \""
+                },
+                {
+                    "source": "name:\"扫描提醒事项\"",
+                    "target": "name:\"扫描提醒事项\""
+                },
+                {
+                    "source": "name:\"显示提醒事项\"",
+                    "target": "name:\"显示提醒事项\""
+                },
+                {
+                    "source": "name:\"转换提醒时间格式\"",
+                    "target": "name:\"转换提醒时间格式\""
+                },
+                {
+                    "source": "name:\"显示日历弹窗\"",
+                    "target": "name:\"显示日历弹窗\""
+                },
+                {
+                    "source": "name:\"切换清单状态\"",
+                    "target": "name:\"切换清单状态\""
+                },
+                {
+                    "source": "name:\"设置日期显示格式\"",
+                    "target": "name:\"设置日期显示格式\""
+                },
+                {
+                    "source": "name:\"Pause reminder notifications\"",
+                    "target": "name:\"Pause reminder notifications\""
+                },
+                {
+                    "source": "name:\"Resume reminder notifications\"",
+                    "target": "name:\"Resume reminder notifications\""
+                },
+                {
+                    "source": "name:\"Mute all current reminders\"",
+                    "target": "name:\"Mute all current reminders\""
+                },
+                {
+                    "source": "name=\"Svelte error\"",
+                    "target": "name=\"Svelte error\""
+                },
+                {
+                    "source": "text:\"标记为完成\"",
+                    "target": "text:\"标记为完成\""
+                }
+            ]
+        }
+    }
+}

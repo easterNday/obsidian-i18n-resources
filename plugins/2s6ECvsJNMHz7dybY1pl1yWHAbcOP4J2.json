@@ -1,0 +1,750 @@
+{
+    "schemaVersion": 1,
+    "metadata": {
+        "plugin": "obsidian-plugin-prettier",
+        "version": "1.0.0",
+        "title": "Prettier Format",
+        "description": "Prettier Format Localization & Tweaks",
+        "language": "zh-cn",
+        "supportedVersions": "0.1.1",
+        "author": ""
+    },
+    "dict": {
+        "main.js": {
+            "ast": [
+                {
+                    "type": "CallExpression",
+                    "name": "log",
+                    "source": "加载 Prettier Format 插件",
+                    "target": "加载 Prettier Format 插件"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "启用后，通过热键保存文件时格式化当前笔记",
+                    "target": "启用后，通过热键保存文件时格式化当前笔记"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "启用后，格式化代码块（仅支持 js、html）",
+                    "target": "启用后，格式化代码块（仅支持 js、html）"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "保存时格式化",
+                    "target": "保存时格式化"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "格式化代码块",
+                    "target": "格式化代码块"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "warn",
+                    "source": "未提供解析器和文件路径，现使用“babel”解析器，但未来将报错。请指定解析器或文件路径以便推断。",
+                    "target": "未提供解析器和文件路径，现使用“babel”解析器，但未来将报错。请指定解析器或文件路径以便推断。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "body",
+                    "source": "block",
+                    "target": "block"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "Prettier 是一款有明确风格主张的代码格式化工具",
+                    "target": "Prettier 是一款有明确风格主张的代码格式化工具"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "应用哪种行尾字符。",
+                    "target": "应用哪种行尾字符。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "仅换行符（\\n），常见于 Linux 和 macOS，以及 git 仓库中",
+                    "target": "仅换行符（\\n），常见于 Linux 和 macOS，以及 git 仓库中"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "回车符 + 换行符（\\r\\n），常见于 Windows",
+                    "target": "回车符 + 换行符（\\r\\n），常见于 Windows"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "仅回车字符（\\r），很少使用",
+                    "target": "仅回车字符（\\r），很少使用"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "指定输入文件路径。这将用于解析器推断。",
+                    "target": "指定输入文件路径。这将用于解析器推断。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "将 @format 指示符插入到文件的第一个文档块注释中。",
+                    "target": "将 @format 指示符插入到文件的第一个文档块注释中。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "使用哪个解析器。",
+                    "target": "使用哪个解析器。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "Flow",
+                    "target": "Flow"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "JavaScript",
+                    "target": "JavaScript"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "TypeScript",
+                    "target": "TypeScript"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "CSS",
+                    "target": "CSS"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "Less",
+                    "target": "Less"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "GraphQL",
+                    "target": "GraphQL"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "Markdown",
+                    "target": "Markdown"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "MDX",
+                    "target": "MDX"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "Vue",
+                    "target": "Vue"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "Handlebars",
+                    "target": "Handlebars"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "Angular",
+                    "target": "Angular"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "Lightning Web Components",
+                    "target": "Lightning Web Components"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "添加插件。可通过多个独立的 `--plugin` 传入多个插件。",
+                    "target": "添加插件。可通过多个独立的 `--plugin` 传入多个插件。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "Prettier 尝试换行的行长度。",
+                    "target": "Prettier 尝试换行的行长度。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "每级缩进的空格数。",
+                    "target": "每级缩进的空格数。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "使用制表符缩进而不是空格。",
+                    "target": "使用制表符缩进而不是空格。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "Control how Prettier formats quoted code embedded in the file.",
+                    "target": "Control how Prettier formats quoted code embedded in the file."
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "Format embedded code if Prettier can automatically identify it.",
+                    "target": "Format embedded code if Prettier can automatically identify it."
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "Never automatically format embedded code.",
+                    "target": "Never automatically format embedded code."
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "在括号之间输出空格。",
+                    "target": "在括号之间输出空格。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "使用单引号代替双引号。",
+                    "target": "使用单引号代替双引号。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "如何换行文本。",
+                    "target": "如何换行文本。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "当文本超过打印宽度时换行。",
+                    "target": "当文本超过打印宽度时换行。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "不对文本换行。",
+                    "target": "不对文本换行。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "按原样对文本换行。",
+                    "target": "按原样对文本换行。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "为唯一的箭头函数参数添加括号。",
+                    "target": "为唯一的箭头函数参数添加括号。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "始终包含括号。示例：`(x) => x`",
+                    "target": "始终包含括号。示例：`(x) => x`"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "尽可能省略括号。示例：`x => x`",
+                    "target": "尽可能省略括号。示例：`x => x`"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "将 > 放在最后一行，而不是另起一行。",
+                    "target": "将 > 放在最后一行，而不是另起一行。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "Print semicolons.",
+                    "target": "Print semicolons."
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "在 JSX 中使用单引号。",
+                    "target": "在 JSX 中使用单引号。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "更改对象属性何时加引号。",
+                    "target": "更改对象属性何时加引号。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "仅在需要时为对象属性加引号。",
+                    "target": "仅在需要时为对象属性加引号。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "如果对象中至少一个属性需要引号，则为所有属性加引号。",
+                    "target": "如果对象中至少一个属性需要引号，则为所有属性加引号。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "遵循输入中对象属性引号的用法。",
+                    "target": "遵循输入中对象属性引号的用法。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "多行时尽可能输出尾随逗号。",
+                    "target": "多行时尽可能输出尾随逗号。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "在 ES5 允许的地方使用尾随逗号（对象、数组等）。",
+                    "target": "在 ES5 允许的地方使用尾随逗号（对象、数组等）。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "不使用尾随逗号。",
+                    "target": "不使用尾随逗号。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "尽可能使用尾随逗号（包括函数参数）。",
+                    "target": "尽可能使用尾随逗号（包括函数参数）。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "如何处理 HTML 中的空白。",
+                    "target": "如何处理 HTML 中的空白。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "遵循 CSS display 属性的默认值。",
+                    "target": "遵循 CSS display 属性的默认值。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "空白字符被视为敏感。",
+                    "target": "空白字符被视为敏感。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "空白字符被视为不敏感。",
+                    "target": "空白字符被视为不敏感。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "在 Vue 文件中缩进 script 和 style 标签。",
+                    "target": "在 Vue 文件中缩进 script 和 style 标签。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "header",
+                    "source": "block",
+                    "target": "block"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "link",
+                    "source": "none",
+                    "target": "none"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "prettier",
+                    "target": "prettier"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "JavaScript",
+                    "target": "JavaScript"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "JSX",
+                    "target": "JSX"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "TypeScript",
+                    "target": "TypeScript"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "TSX",
+                    "target": "TSX"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "带注释的 JSON",
+                    "target": "带注释的 JSON"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Flow",
+                    "target": "Flow"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "PostCSS",
+                    "target": "PostCSS"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Less",
+                    "target": "Less"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "CSS",
+                    "target": "CSS"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Handlebars",
+                    "target": "Handlebars"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "GraphQL",
+                    "target": "GraphQL"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Markdown",
+                    "target": "Markdown"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "MDX",
+                    "target": "MDX"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Vue",
+                    "target": "Vue"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Angular",
+                    "target": "Angular"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Lightning Web 组件",
+                    "target": "Lightning Web 组件"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "格式化整个笔记",
+                    "target": "格式化整个笔记"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "仅格式化笔记中的选定内容",
+                    "target": "仅格式化笔记中的选定内容"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "option",
+                    "source": "block",
+                    "target": "block"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "summary",
+                    "source": "block",
+                    "target": "block"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Prettier 格式化 - 设置",
+                    "target": "Prettier 格式化 - 设置"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "title",
+                    "source": "browser",
+                    "target": "browser"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "title",
+                    "source": "none",
+                    "target": "none"
+                }
+            ],
+            "regex": [
+                {
+                    "source": "error(\"Invalid srcset descriptor found in '\"+t+\"' at '\"+Xe+\"'.\")",
+                    "target": "error(\"Invalid srcset descriptor found in '\"+t+\"' at '\"+Xe+\"'.\")"
+                },
+                {
+                    "source": "setName(\"保存时格式化\")",
+                    "target": "setName(\"保存时格式化\")"
+                },
+                {
+                    "source": "setDesc(\"启用后，通过热键保存文件时格式化当前笔记\")",
+                    "target": "setDesc(\"启用后，通过热键保存文件时格式化当前笔记\")"
+                },
+                {
+                    "source": "setName(\"格式化代码块\")",
+                    "target": "setName(\"格式化代码块\")"
+                },
+                {
+                    "source": "setDesc(\"启用后，格式化代码块（仅支持 js、html）\")",
+                    "target": "setDesc(\"启用后，格式化代码块（仅支持 js、html）\")"
+                },
+                {
+                    "source": "log(\"加载 Prettier Format 插件\")",
+                    "target": "log(\"加载 Prettier Format 插件\")"
+                },
+                {
+                    "source": "description:\"Prettier 是一款有明确风格主张的代码格式化工具\"",
+                    "target": "description:\"Prettier 是一款有明确风格主张的代码格式化工具\""
+                },
+                {
+                    "source": "description:\"应用哪种行尾字符。\"",
+                    "target": "description:\"应用哪种行尾字符。\""
+                },
+                {
+                    "source": "description:\"仅换行符（\\\\n），常见于 Linux 和 macOS，以及 git 仓库中\"",
+                    "target": "description:\"仅换行符（\\\\n），常见于 Linux 和 macOS，以及 git 仓库中\""
+                },
+                {
+                    "source": "description:\"回车符 + 换行符（\\\\r\\\\n），常见于 Windows\"",
+                    "target": "description:\"回车符 + 换行符（\\\\r\\\\n），常见于 Windows\""
+                },
+                {
+                    "source": "description:\"仅回车字符（\\\\r），很少使用\"",
+                    "target": "description:\"仅回车字符（\\\\r），很少使用\""
+                },
+                {
+                    "source": "description:\"指定输入文件路径。这将用于解析器推断。\"",
+                    "target": "description:\"指定输入文件路径。这将用于解析器推断。\""
+                },
+                {
+                    "source": "description:\"将 @format 指示符插入到文件的第一个文档块注释中。\"",
+                    "target": "description:\"将 @format 指示符插入到文件的第一个文档块注释中。\""
+                },
+                {
+                    "source": "description:\"使用哪个解析器。\"",
+                    "target": "description:\"使用哪个解析器。\""
+                },
+                {
+                    "source": "description:\"Lightning Web Components\"",
+                    "target": "description:\"Lightning Web Components\""
+                },
+                {
+                    "source": "description:\"添加插件。可通过多个独立的 `--plugin` 传入多个插件。\"",
+                    "target": "description:\"添加插件。可通过多个独立的 `--plugin` 传入多个插件。\""
+                },
+                {
+                    "source": "description:\"Prettier 尝试换行的行长度。\"",
+                    "target": "description:\"Prettier 尝试换行的行长度。\""
+                },
+                {
+                    "source": "description:\"每级缩进的空格数。\"",
+                    "target": "description:\"每级缩进的空格数。\""
+                },
+                {
+                    "source": "description:\"使用制表符缩进而不是空格。\"",
+                    "target": "description:\"使用制表符缩进而不是空格。\""
+                },
+                {
+                    "source": "description:\"Control how Prettier formats quoted code embedded in the file.\"",
+                    "target": "description:\"Control how Prettier formats quoted code embedded in the file.\""
+                },
+                {
+                    "source": "description:\"Format embedded code if Prettier can automatically identify it.\"",
+                    "target": "description:\"Format embedded code if Prettier can automatically identify it.\""
+                },
+                {
+                    "source": "description:\"Never automatically format embedded code.\"",
+                    "target": "description:\"Never automatically format embedded code.\""
+                },
+                {
+                    "source": "description:\"在括号之间输出空格。\"",
+                    "target": "description:\"在括号之间输出空格。\""
+                },
+                {
+                    "source": "description:\"使用单引号代替双引号。\"",
+                    "target": "description:\"使用单引号代替双引号。\""
+                },
+                {
+                    "source": "description:\"如何换行文本。\"",
+                    "target": "description:\"如何换行文本。\""
+                },
+                {
+                    "source": "description:\"当文本超过打印宽度时换行。\"",
+                    "target": "description:\"当文本超过打印宽度时换行。\""
+                },
+                {
+                    "source": "description:\"不对文本换行。\"",
+                    "target": "description:\"不对文本换行。\""
+                },
+                {
+                    "source": "description:\"按原样对文本换行。\"",
+                    "target": "description:\"按原样对文本换行。\""
+                },
+                {
+                    "source": "description:\"为唯一的箭头函数参数添加括号。\"",
+                    "target": "description:\"为唯一的箭头函数参数添加括号。\""
+                },
+                {
+                    "source": "description:\"始终包含括号。示例：`(x) => x`\"",
+                    "target": "description:\"始终包含括号。示例：`(x) => x`\""
+                },
+                {
+                    "source": "description:\"尽可能省略括号。示例：`x => x`\"",
+                    "target": "description:\"尽可能省略括号。示例：`x => x`\""
+                },
+                {
+                    "source": "description:\"将 > 放在最后一行，而不是另起一行。\"",
+                    "target": "description:\"将 > 放在最后一行，而不是另起一行。\""
+                },
+                {
+                    "source": "description:\"Print semicolons.\"",
+                    "target": "description:\"Print semicolons.\""
+                },
+                {
+                    "source": "description:\"在 JSX 中使用单引号。\"",
+                    "target": "description:\"在 JSX 中使用单引号。\""
+                },
+                {
+                    "source": "description:\"更改对象属性何时加引号。\"",
+                    "target": "description:\"更改对象属性何时加引号。\""
+                },
+                {
+                    "source": "description:\"仅在需要时为对象属性加引号。\"",
+                    "target": "description:\"仅在需要时为对象属性加引号。\""
+                },
+                {
+                    "source": "description:\"如果对象中至少一个属性需要引号，则为所有属性加引号。\"",
+                    "target": "description:\"如果对象中至少一个属性需要引号，则为所有属性加引号。\""
+                },
+                {
+                    "source": "description:\"遵循输入中对象属性引号的用法。\"",
+                    "target": "description:\"遵循输入中对象属性引号的用法。\""
+                },
+                {
+                    "source": "description:\"多行时尽可能输出尾随逗号。\"",
+                    "target": "description:\"多行时尽可能输出尾随逗号。\""
+                },
+                {
+                    "source": "description:\"在 ES5 允许的地方使用尾随逗号（对象、数组等）。\"",
+                    "target": "description:\"在 ES5 允许的地方使用尾随逗号（对象、数组等）。\""
+                },
+                {
+                    "source": "description:\"不使用尾随逗号。\"",
+                    "target": "description:\"不使用尾随逗号。\""
+                },
+                {
+                    "source": "description:\"尽可能使用尾随逗号（包括函数参数）。\"",
+                    "target": "description:\"尽可能使用尾随逗号（包括函数参数）。\""
+                },
+                {
+                    "source": "name:\"带注释的 JSON\"",
+                    "target": "name:\"带注释的 JSON\""
+                },
+                {
+                    "source": "description:\"如何处理 HTML 中的空白。\"",
+                    "target": "description:\"如何处理 HTML 中的空白。\""
+                },
+                {
+                    "source": "description:\"遵循 CSS display 属性的默认值。\"",
+                    "target": "description:\"遵循 CSS display 属性的默认值。\""
+                },
+                {
+                    "source": "description:\"空白字符被视为敏感。\"",
+                    "target": "description:\"空白字符被视为敏感。\""
+                },
+                {
+                    "source": "description:\"空白字符被视为不敏感。\"",
+                    "target": "description:\"空白字符被视为不敏感。\""
+                },
+                {
+                    "source": "description:\"在 Vue 文件中缩进 script 和 style 标签。\"",
+                    "target": "description:\"在 Vue 文件中缩进 script 和 style 标签。\""
+                },
+                {
+                    "source": "name:\"Lightning Web 组件\"",
+                    "target": "name:\"Lightning Web 组件\""
+                },
+                {
+                    "source": "text:\"Async functions can only be declared at the top level or inside a block\"",
+                    "target": "text:\"Async functions can only be declared at the top level or inside a block\""
+                },
+                {
+                    "source": "text:\"'await' is only allowed within async functions and at the top levels of modules\"",
+                    "target": "text:\"'await' is only allowed within async functions and at the top levels of modules\""
+                },
+                {
+                    "source": "text:\"Generators can only be declared at the top level or inside a block\"",
+                    "target": "text:\"Generators can only be declared at the top level or inside a block\""
+                },
+                {
+                    "source": "text:\"Prettier 格式化 - 设置\"",
+                    "target": "text:\"Prettier 格式化 - 设置\""
+                },
+                {
+                    "source": "name:\"格式化整个笔记\"",
+                    "target": "name:\"格式化整个笔记\""
+                },
+                {
+                    "source": "name:\"仅格式化笔记中的选定内容\"",
+                    "target": "name:\"仅格式化笔记中的选定内容\""
+                }
+            ]
+        }
+    }
+}

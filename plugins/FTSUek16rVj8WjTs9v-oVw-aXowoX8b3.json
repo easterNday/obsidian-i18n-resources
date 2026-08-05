@@ -1,0 +1,900 @@
+{
+    "schemaVersion": 1,
+    "metadata": {
+        "plugin": "albus-imagine",
+        "version": "1.0.0",
+        "title": "Imagine",
+        "description": "Imagine Localization & Tweaks",
+        "language": "zh-cn",
+        "supportedVersions": "1.8.1",
+        "author": ""
+    },
+    "dict": {
+        "main.js": {
+            "ast": [
+                {
+                    "type": "AssignmentExpression",
+                    "name": "placeholder",
+                    "source": "输入图片标题（留空删除）",
+                    "target": "输入图片标题（留空删除）"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "references",
+                    "target": "references"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "引用数量",
+                    "target": "引用数量"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "name",
+                    "target": "name"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "文件名",
+                    "target": "文件名"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "size",
+                    "target": "size"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "文件大小",
+                    "target": "文件大小"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "ctime",
+                    "target": "ctime"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "创建时间",
+                    "target": "创建时间"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "mtime",
+                    "target": "mtime"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "修改时间",
+                    "target": "修改时间"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "asc",
+                    "target": "asc"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "升序",
+                    "target": "升序"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "desc",
+                    "target": "desc"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "降序",
+                    "target": "降序"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createDiv",
+                    "source": "image-manager-image-info cursor-pointer",
+                    "target": "image-manager-image-info cursor-pointer"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "button",
+                    "target": "button"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "div",
+                    "target": "div"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "input",
+                    "target": "input"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "strong",
+                    "target": "strong"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "span",
+                    "target": "span"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "img",
+                    "target": "img"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "在图片卡片上显示文件大小信息",
+                    "target": "在图片卡片上显示文件大小信息"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "在图片卡片上显示最后修改时间",
+                    "target": "在图片卡片上显示最后修改时间"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "打开图片管理器时的默认排序方式",
+                    "target": "打开图片管理器时的默认排序方式"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "打开图片管理器时的默认排序顺序",
+                    "target": "打开图片管理器时的默认排序顺序"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "在图片管理器中排除这些文件夹",
+                    "target": "在图片管理器中排除这些文件夹"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "删除文件前显示确认对话框",
+                    "target": "删除文件前显示确认对话框"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "在深色主题下对 SVG 图片进行反色处理，使其更适配深色背景",
+                    "target": "在深色主题下对 SVG 图片进行反色处理，使其更适配深色背景"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "点击下方按钮开始创建",
+                    "target": "点击下方按钮开始创建"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "是否允许通过拖拽 callout 外图片边缘来调整图片大小",
+                    "target": "是否允许通过拖拽 callout 外图片边缘来调整图片大小"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "是否允许通过拖拽 callout 内图片边缘来调整图片大小",
+                    "target": "是否允许通过拖拽 callout 内图片边缘来调整图片大小"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "在所有位置启用 Ctrl+Click 查看图片功能",
+                    "target": "在所有位置启用 Ctrl+Click 查看图片功能"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "显示文件大小",
+                    "target": "显示文件大小"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "显示修改时间",
+                    "target": "显示修改时间"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "默认排序字段",
+                    "target": "默认排序字段"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "默认排序顺序",
+                    "target": "默认排序顺序"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "排除文件夹",
+                    "target": "排除文件夹"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "删除确认",
+                    "target": "删除确认"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "深色模式下 SVG 图片反色",
+                    "target": "深色模式下 SVG 图片反色"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "暂无自定义文件类型",
+                    "target": "暂无自定义文件类型"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "类型",
+                    "target": "类型"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "启用 callout 外图片拖拽调整大小",
+                    "target": "启用 callout 外图片拖拽调整大小"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "启用 callout 内图片拖拽调整大小",
+                    "target": "启用 callout 内图片拖拽调整大小"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "调整大小的时间间隔",
+                    "target": "调整大小的时间间隔"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "边缘检测区域大小",
+                    "target": "边缘检测区域大小"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "启用图片查看器",
+                    "target": "启用图片查看器"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setPlaceholder",
+                    "source": "输入要排除的文件夹路径, 每行一个",
+                    "target": "输入要排除的文件夹路径, 每行一个"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setPlaceholder",
+                    "source": "文件扩展名（如 PDF）",
+                    "target": "文件扩展名（如 PDF）"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setPlaceholder",
+                    "source": "封面扩展名（如 JPG）",
+                    "target": "封面扩展名（如 JPG）"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setPlaceholder",
+                    "source": "封面文件夹 (可选)",
+                    "target": "封面文件夹 (可选)"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setPlaceholder",
+                    "source": "选择目标文件夹...",
+                    "target": "选择目标文件夹..."
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setText",
+                    "source": "选择图片",
+                    "target": "选择图片"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTitle",
+                    "source": "图片对齐",
+                    "target": "图片对齐"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTitle",
+                    "source": "居中",
+                    "target": "居中"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTitle",
+                    "source": "左侧环绕",
+                    "target": "左侧环绕"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTitle",
+                    "source": "右侧环绕",
+                    "target": "右侧环绕"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTitle",
+                    "source": "深色反色",
+                    "target": "深色反色"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTitle",
+                    "source": "编辑标题",
+                    "target": "编辑标题"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTitle",
+                    "source": "打开源文件",
+                    "target": "打开源文件"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTitle",
+                    "source": "删除链接",
+                    "target": "删除链接"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTitle",
+                    "source": "在文件管理器中显示",
+                    "target": "在文件管理器中显示"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTitle",
+                    "source": "在系统资源管理器中显示",
+                    "target": "在系统资源管理器中显示"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTooltip",
+                    "source": "删除此类型",
+                    "target": "删除此类型"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "请输入非负整数",
+                    "target": "请输入非负整数"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "文件重命名成功",
+                    "target": "文件重命名成功"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "文件删除成功",
+                    "target": "文件删除成功"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "文件已在该文件夹中",
+                    "target": "文件已在该文件夹中"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "文件移动成功",
+                    "target": "文件移动成功"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "没有要删除的图片",
+                    "target": "没有要删除的图片"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "没有选中的图片",
+                    "target": "没有选中的图片"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "请至少选择一张图片",
+                    "target": "请至少选择一张图片"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "在当前行中找到多个相同的图像链接,请手动缩放!",
+                    "target": "在当前行中找到多个相同的图像链接,请手动缩放!"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "无法获取图片路径",
+                    "target": "无法获取图片路径"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "未找到图片链接",
+                    "target": "未找到图片链接"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "链接已删除",
+                    "target": "链接已删除"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "文件不存在",
+                    "target": "文件不存在"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "请在编辑模式下使用",
+                    "target": "请在编辑模式下使用"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "已在文件管理器中定位",
+                    "target": "已在文件管理器中定位"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "已打开系统资源管理器",
+                    "target": "已打开系统资源管理器"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "打开系统资源管理器失败",
+                    "target": "打开系统资源管理器失败"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "无法找到图片容器",
+                    "target": "无法找到图片容器"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "aria-label",
+                    "source": "清空筛选",
+                    "target": "清空筛选"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "aria-label",
+                    "source": "删除全部未引用",
+                    "target": "删除全部未引用"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "aria-label",
+                    "source": "刷新",
+                    "target": "刷新"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "aria-label",
+                    "source": "排序方式",
+                    "target": "排序方式"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "aria-label",
+                    "source": "打开",
+                    "target": "打开"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "aria-label",
+                    "source": "重命名",
+                    "target": "重命名"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "aria-label",
+                    "source": "移动",
+                    "target": "移动"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "aria-label",
+                    "source": "删除",
+                    "target": "删除"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "image-manager-preview-image-container image-manager-canvas",
+                    "target": "image-manager-preview-image-container image-manager-canvas"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "image-manager-folder-clear clickable-icon",
+                    "target": "image-manager-folder-clear clickable-icon"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "clickable-icon image-manager-destructive-icon",
+                    "target": "clickable-icon image-manager-destructive-icon"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "image-manager-icon-badge image-manager-badge-destructive",
+                    "target": "image-manager-icon-badge image-manager-badge-destructive"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "image-manager-action-button image-manager-open-button clickable-icon",
+                    "target": "image-manager-action-button image-manager-open-button clickable-icon"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "image-manager-action-button image-manager-rename-button clickable-icon",
+                    "target": "image-manager-action-button image-manager-rename-button clickable-icon"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "image-manager-action-button image-manager-move-button clickable-icon",
+                    "target": "image-manager-action-button image-manager-move-button clickable-icon"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "image-manager-action-button image-manager-delete-button clickable-icon",
+                    "target": "image-manager-action-button image-manager-delete-button clickable-icon"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "image-manager-meta-item image-manager-meta-size",
+                    "target": "image-manager-meta-item image-manager-meta-size"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "image-manager-meta-item image-manager-meta-date",
+                    "target": "image-manager-meta-item image-manager-meta-date"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "label",
+                    "source": "居中",
+                    "target": "居中"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "label",
+                    "source": "左侧环绕",
+                    "target": "左侧环绕"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "label",
+                    "source": "右侧环绕",
+                    "target": "右侧环绕"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "label",
+                    "source": "行间",
+                    "target": "行间"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "打开图片管理器",
+                    "target": "打开图片管理器"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "插入图片",
+                    "target": "插入图片"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "placeholder",
+                    "source": "按文件夹筛选...",
+                    "target": "按文件夹筛选..."
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "placeholder",
+                    "source": "搜索图片...",
+                    "target": "搜索图片..."
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "placeholder",
+                    "source": "输入图片标题（可选）",
+                    "target": "输入图片标题（可选）"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "添加文件类型",
+                    "target": "添加文件类型"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "图片加载失败",
+                    "target": "图片加载失败"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "文件可能已损坏、过大或格式不支持",
+                    "target": "文件可能已损坏、过大或格式不支持"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "详细信息",
+                    "target": "详细信息"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "源文件",
+                    "target": "源文件"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "封面文件",
+                    "target": "封面文件"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "引用笔记",
+                    "target": "引用笔记"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "暂无引用",
+                    "target": "暂无引用"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "重命名文件",
+                    "target": "重命名文件"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "取消",
+                    "target": "取消"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "确定",
+                    "target": "确定"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "确定要删除文件 ",
+                    "target": "确定要删除文件 "
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": " 吗？",
+                    "target": " 吗？"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "删除",
+                    "target": "删除"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "确认要删除 ",
+                    "target": "确认要删除 "
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "删除全部",
+                    "target": "删除全部"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "正在删除图片...",
+                    "target": "正在删除图片..."
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": " 张图片",
+                    "target": " 张图片"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": " / ",
+                    "target": " / "
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": " 张",
+                    "target": " 张"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "all",
+                    "target": "all"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "修改时间",
+                    "target": "修改时间"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "创建时间",
+                    "target": "创建时间"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "文件大小",
+                    "target": "文件大小"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "文件名",
+                    "target": "文件名"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "引用数量",
+                    "target": "引用数量"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "加载中...",
+                    "target": "加载中..."
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "提示：请检查文件夹路径设置",
+                    "target": "提示：请检查文件夹路径设置"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "封面缺失",
+                    "target": "封面缺失"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "加载失败",
+                    "target": "加载失败"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "位置：",
+                    "target": "位置："
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "反色：",
+                    "target": "反色："
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "标题：",
+                    "target": "标题："
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "title",
+                    "source": "居中",
+                    "target": "居中"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "title",
+                    "source": "左侧环绕",
+                    "target": "左侧环绕"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "title",
+                    "source": "右侧环绕",
+                    "target": "右侧环绕"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "type",
+                    "source": "text",
+                    "target": "text"
+                }
+            ],
+            "regex": [
+                {
+                    "source": "text:\" / \"",
+                    "target": "text:\" / \""
+                }
+            ]
+        }
+    }
+}

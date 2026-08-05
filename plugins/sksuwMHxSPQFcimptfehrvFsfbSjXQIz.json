@@ -1,0 +1,70 @@
+{
+    "schemaVersion": 1,
+    "metadata": {
+        "plugin": "sheets",
+        "version": "1.0.0",
+        "title": "Sheets Extended",
+        "description": "Sheets Extended Localization & Tweaks",
+        "language": "zh-cn",
+        "supportedVersions": "2.0.2",
+        "author": ""
+    },
+    "dict": {
+        "main.js": {
+            "ast": [
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "thead",
+                    "target": "thead"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "tbody",
+                    "target": "tbody"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "tr",
+                    "target": "tr"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "[Sheets] live preview augmentation failed",
+                    "target": "[Sheets] 实时预览增强失败"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "[Sheets] reading mode augmentation failed",
+                    "target": "[Sheets] 阅读模式增强失败"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Apply Sheets Extended features (cell merging, vertical headers, custom CSS) to ordinary Markdown tables in both reading mode and Live Preview.",
+                    "target": "将 Sheets Extended 功能（单元格合并、垂直表头、自定义 CSS）应用于阅读模式和实时预览中的普通 Markdown 表格。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Native table post processing",
+                    "target": "原生表格后处理"
+                }
+            ],
+            "regex": [
+                {
+                    "source": "setName(\"Native table post processing\")",
+                    "target": "setName(\"Native table post processing\")"
+                },
+                {
+                    "source": "setDesc(\n      \"Apply Sheets Extended features (cell merging, vertical headers, custom CSS) to ordinary Markdown tables in both reading mode and Live Preview.\"\n    )",
+                    "target": "setDesc(\n      \"Apply Sheets Extended features (cell merging, vertical headers, custom CSS) to ordinary Markdown tables in both reading mode and Live Preview.\"\n    )"
+                }
+            ]
+        }
+    }
+}

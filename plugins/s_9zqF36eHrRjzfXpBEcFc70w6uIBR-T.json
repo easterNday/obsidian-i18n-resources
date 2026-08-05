@@ -1,0 +1,548 @@
+{
+    "schemaVersion": 1,
+    "metadata": {
+        "plugin": "obsidian-hover-editor",
+        "version": "1.0.0",
+        "title": "Hover Editor",
+        "description": "Hover Editor Localization & Tweaks",
+        "language": "zh-cn",
+        "supportedVersions": "0.11.30",
+        "author": ""
+    },
+    "dict": {
+        "main.js": {
+            "ast": [
+                {
+                    "type": "CallExpression",
+                    "name": "createDiv",
+                    "source": "resize-handle bottom-left",
+                    "target": "resize-handle bottom-left"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createDiv",
+                    "source": "resize-handle bottom-right",
+                    "target": "resize-handle bottom-right"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createDiv",
+                    "source": "resize-handle top-left",
+                    "target": "resize-handle top-left"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createDiv",
+                    "source": "resize-handle top-right",
+                    "target": "resize-handle top-right"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createDiv",
+                    "source": "resize-handle right",
+                    "target": "resize-handle right"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createDiv",
+                    "source": "resize-handle left",
+                    "target": "resize-handle left"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createDiv",
+                    "source": "resize-handle bottom",
+                    "target": "resize-handle bottom"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createDiv",
+                    "source": "resize-handle top",
+                    "target": "resize-handle top"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createDiv",
+                    "source": "clickable-icon view-header-icon",
+                    "target": "clickable-icon view-header-icon"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "popover-header-icon mod-pin-popover",
+                    "target": "popover-header-icon mod-pin-popover"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "popover-action mod-show-navbar",
+                    "target": "popover-action mod-show-navbar"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "popover-action mod-minimize",
+                    "target": "popover-action mod-minimize"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "popover-action mod-maximize",
+                    "target": "popover-action mod-maximize"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "popover-action mod-close",
+                    "target": "popover-action mod-close"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "button",
+                    "target": "button"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Allow hover preview to trigger when hovering over any type of rendered embed such as images or block references",
+                    "target": "Allow hover preview to trigger when hovering over any type of rendered embed such as images or block references"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "对指向子标题的链接使用悬停编辑器，而不是内置的预览/编辑器",
+                    "target": "对指向子标题的链接使用悬停编辑器，而不是内置的预览/编辑器"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "对指向块的链接使用悬停编辑器，而不是内置的预览/编辑器",
+                    "target": "对指向块的链接使用悬停编辑器，而不是内置的预览/编辑器"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "对脚注使用悬停编辑器，而不是内置的预览/编辑器",
+                    "target": "对脚注使用悬停编辑器，而不是内置的预览/编辑器"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "打开时将悬停编辑器设为活动窗格",
+                    "target": "打开时将悬停编辑器设为活动窗格"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "双击最小化时，窗口将向下卷起而非向上卷起",
+                    "target": "双击最小化时，窗口将向下卷起而非向上卷起"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Quickly arrange popovers by dragging them to the edges of the screen. The left and right edges \n        will maximize the popover vertically. The top edge will maximize the popover to fill the entire \n        screen. Dragging the popovers away from the edges will restore the popver to its original size.",
+                    "target": "Quickly arrange popovers by dragging them to the edges of the screen. The left and right edges \n        will maximize the popover vertically. The top edge will maximize the popover to fill the entire \n        screen. Dragging the popovers away from the edges will restore the popver to its original size."
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "触发悬停编辑器时默认显示视图标题。\n         禁用后，仅在点击最小化按钮左侧的视图标题图标时才会显示视图标题。",
+                    "target": "触发悬停编辑器时默认显示视图标题。\n         禁用后，仅在点击最小化按钮左侧的视图标题图标时才会显示视图标题。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Click and hold an image within a hover editor to temporarily maximize the popover and image to fill the entire viewport. \n        On mouse up, the hover editor will restore to its original size.",
+                    "target": "Click and hold an image within a hover editor to temporarily maximize the popover and image to fill the entire viewport. \n        On mouse up, the hover editor will restore to its original size."
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "输入任何有效的 CSS 单位",
+                    "target": "输入任何有效的 CSS 单位"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "悬停在链接上后显示悬浮编辑器前的等待时间",
+                    "target": "悬停在链接上后显示悬浮编辑器前的等待时间"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "鼠标离开后关闭悬浮编辑器前的等待时间",
+                    "target": "鼠标离开后关闭悬浮编辑器前的等待时间"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "默认模式",
+                    "target": "默认模式"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "自动固定",
+                    "target": "自动固定"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Trigger hover preview on embeds",
+                    "target": "Trigger hover preview on embeds"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "在子标题链接上触发悬停预览",
+                    "target": "在子标题链接上触发悬停预览"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "在块链接上触发悬停预览",
+                    "target": "在块链接上触发悬停预览"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "在脚注上触发悬停预览",
+                    "target": "在脚注上触发悬停预览"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "自动聚焦",
+                    "target": "自动聚焦"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "向下最小化",
+                    "target": "向下最小化"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "吸附到边缘",
+                    "target": "吸附到边缘"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "默认显示视图标题栏",
+                    "target": "默认显示视图标题栏"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "点击放大图片",
+                    "target": "点击放大图片"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "初始弹出框宽度",
+                    "target": "初始弹出框宽度"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "初始弹出框高度",
+                    "target": "初始弹出框高度"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "悬停触发延迟（ms）",
+                    "target": "悬停触发延迟（ms）"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "悬停关闭延迟（ms）",
+                    "target": "悬停关闭延迟（ms）"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTitle",
+                    "source": "将悬停编辑器停靠到工作区",
+                    "target": "将悬停编辑器停靠到工作区"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTitle",
+                    "source": "在悬停编辑器中打开",
+                    "target": "在悬停编辑器中打开"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTitle",
+                    "source": "转换为悬停编辑器",
+                    "target": "转换为悬停编辑器"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "popover hover-popover",
+                    "target": "popover hover-popover"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "drag",
+                    "target": "drag"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "gesture",
+                    "target": "gesture"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "resize",
+                    "target": "resize"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "切换弹跳式弹出框",
+                    "target": "切换弹跳式弹出框"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "打开新的悬停编辑器",
+                    "target": "打开新的悬停编辑器"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "在新的悬停编辑器中打开光标下的链接",
+                    "target": "在新的悬停编辑器中打开光标下的链接"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "在新的悬停编辑器中打开当前文件",
+                    "target": "在新的悬停编辑器中打开当前文件"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "将活动窗格转换为悬停编辑器",
+                    "target": "将活动窗格转换为悬停编辑器"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "将活动悬停编辑器停靠到工作区",
+                    "target": "将活动悬停编辑器停靠到工作区"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "还原活动悬停编辑器",
+                    "target": "还原活动悬停编辑器"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "最小化活动悬停编辑器",
+                    "target": "最小化活动悬停编辑器"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Consider adding CSS \"touch-action: none\" to this element\n",
+                    "target": "Consider adding CSS \"touch-action: none\" to this element\n"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Consider adding CSS \"box-sizing: border-box\" to this resizable element",
+                    "target": "Consider adding CSS \"box-sizing: border-box\" to this resizable element"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "此操作未设置任何监听器",
+                    "target": "此操作未设置任何监听器"
+                }
+            ],
+            "regex": [
+                {
+                    "source": "appendText(\" \"+o.name)}),g.addEventListener(\"click\",()=>this.plugin.app.openWithDefaultApp(o.path)),g.setAttribute(\"aria-label\",i18next.t(\"interface.embed-open-in-default-app-tooltip\")",
+                    "target": "appendText(\" \"+o.name)}),g.addEventListener(\"click\",()=>this.plugin.app.openWithDefaultApp(o.path)),g.setAttribute(\"aria-label\",i18next.t(\"interface.embed-open-in-default-app-tooltip\")"
+                },
+                {
+                    "source": "setName(\"默认模式\")",
+                    "target": "setName(\"默认模式\")"
+                },
+                {
+                    "source": "setName(\"自动固定\")",
+                    "target": "setName(\"自动固定\")"
+                },
+                {
+                    "source": "setName(\"Trigger hover preview on embeds\")",
+                    "target": "setName(\"Trigger hover preview on embeds\")"
+                },
+                {
+                    "source": "setDesc(\"Allow hover preview to trigger when hovering over any type of rendered embed such as images or block references\")",
+                    "target": "setDesc(\"Allow hover preview to trigger when hovering over any type of rendered embed such as images or block references\")"
+                },
+                {
+                    "source": "setName(\"在子标题链接上触发悬停预览\")",
+                    "target": "setName(\"在子标题链接上触发悬停预览\")"
+                },
+                {
+                    "source": "setDesc(\"对指向子标题的链接使用悬停编辑器，而不是内置的预览/编辑器\")",
+                    "target": "setDesc(\"对指向子标题的链接使用悬停编辑器，而不是内置的预览/编辑器\")"
+                },
+                {
+                    "source": "setName(\"在块链接上触发悬停预览\")",
+                    "target": "setName(\"在块链接上触发悬停预览\")"
+                },
+                {
+                    "source": "setDesc(\"对指向块的链接使用悬停编辑器，而不是内置的预览/编辑器\")",
+                    "target": "setDesc(\"对指向块的链接使用悬停编辑器，而不是内置的预览/编辑器\")"
+                },
+                {
+                    "source": "setName(\"在脚注上触发悬停预览\")",
+                    "target": "setName(\"在脚注上触发悬停预览\")"
+                },
+                {
+                    "source": "setDesc(\"对脚注使用悬停编辑器，而不是内置的预览/编辑器\")",
+                    "target": "setDesc(\"对脚注使用悬停编辑器，而不是内置的预览/编辑器\")"
+                },
+                {
+                    "source": "setName(\"自动聚焦\")",
+                    "target": "setName(\"自动聚焦\")"
+                },
+                {
+                    "source": "setDesc(\"打开时将悬停编辑器设为活动窗格\")",
+                    "target": "setDesc(\"打开时将悬停编辑器设为活动窗格\")"
+                },
+                {
+                    "source": "setName(\"向下最小化\")",
+                    "target": "setName(\"向下最小化\")"
+                },
+                {
+                    "source": "setDesc(\"双击最小化时，窗口将向下卷起而非向上卷起\")",
+                    "target": "setDesc(\"双击最小化时，窗口将向下卷起而非向上卷起\")"
+                },
+                {
+                    "source": "setName(\"吸附到边缘\")",
+                    "target": "setName(\"吸附到边缘\")"
+                },
+                {
+                    "source": "setName(\"默认显示视图标题栏\")",
+                    "target": "setName(\"默认显示视图标题栏\")"
+                },
+                {
+                    "source": "setDesc(`触发悬停编辑器时默认显示视图标题。\n         禁用后，仅在点击最小化按钮左侧的视图标题图标时才会显示视图标题。`)",
+                    "target": "setDesc(`触发悬停编辑器时默认显示视图标题。\n         禁用后，仅在点击最小化按钮左侧的视图标题图标时才会显示视图标题。`)"
+                },
+                {
+                    "source": "setName(\"点击放大图片\")",
+                    "target": "setName(\"点击放大图片\")"
+                },
+                {
+                    "source": "setDesc(`Click and hold an image within a hover editor to temporarily maximize the popover and image to fill the entire viewport. \n        On mouse up, the hover editor will restore to its original size.`)",
+                    "target": "setDesc(`Click and hold an image within a hover editor to temporarily maximize the popover and image to fill the entire viewport. \n        On mouse up, the hover editor will restore to its original size.`)"
+                },
+                {
+                    "source": "setName(\"初始弹出框宽度\")",
+                    "target": "setName(\"初始弹出框宽度\")"
+                },
+                {
+                    "source": "setDesc(\"输入任何有效的 CSS 单位\")",
+                    "target": "setDesc(\"输入任何有效的 CSS 单位\")"
+                },
+                {
+                    "source": "setName(\"初始弹出框高度\")",
+                    "target": "setName(\"初始弹出框高度\")"
+                },
+                {
+                    "source": "setName(\"悬停触发延迟（ms）\")",
+                    "target": "setName(\"悬停触发延迟（ms）\")"
+                },
+                {
+                    "source": "setDesc(\"悬停在链接上后显示悬浮编辑器前的等待时间\")",
+                    "target": "setDesc(\"悬停在链接上后显示悬浮编辑器前的等待时间\")"
+                },
+                {
+                    "source": "setName(\"悬停关闭延迟（ms）\")",
+                    "target": "setName(\"悬停关闭延迟（ms）\")"
+                },
+                {
+                    "source": "setDesc(\"鼠标离开后关闭悬浮编辑器前的等待时间\")",
+                    "target": "setDesc(\"鼠标离开后关闭悬浮编辑器前的等待时间\")"
+                },
+                {
+                    "source": "setTitle(\"将悬停编辑器停靠到工作区\")",
+                    "target": "setTitle(\"将悬停编辑器停靠到工作区\")"
+                },
+                {
+                    "source": "setTitle(\"在悬停编辑器中打开\")",
+                    "target": "setTitle(\"在悬停编辑器中打开\")"
+                },
+                {
+                    "source": "setTitle(\"转换为悬停编辑器\")",
+                    "target": "setTitle(\"转换为悬停编辑器\")"
+                },
+                {
+                    "source": "text:`Consider adding CSS \"touch-action: none\" to this element\n`",
+                    "target": "text:`Consider adding CSS \"touch-action: none\" to this element\n`"
+                },
+                {
+                    "source": "text:\"此操作未设置任何监听器\"",
+                    "target": "text:\"此操作未设置任何监听器\""
+                },
+                {
+                    "source": "textContent=`${o} is not yet created. Click to create.`",
+                    "target": "textContent=`${o} is not yet created. Click to create.`"
+                },
+                {
+                    "source": "name:\"切换弹跳式弹出框\"",
+                    "target": "name:\"切换弹跳式弹出框\""
+                },
+                {
+                    "source": "name:\"打开新的悬停编辑器\"",
+                    "target": "name:\"打开新的悬停编辑器\""
+                },
+                {
+                    "source": "name:\"在新的悬停编辑器中打开光标下的链接\"",
+                    "target": "name:\"在新的悬停编辑器中打开光标下的链接\""
+                },
+                {
+                    "source": "name:\"在新的悬停编辑器中打开当前文件\"",
+                    "target": "name:\"在新的悬停编辑器中打开当前文件\""
+                },
+                {
+                    "source": "name:\"将活动窗格转换为悬停编辑器\"",
+                    "target": "name:\"将活动窗格转换为悬停编辑器\""
+                },
+                {
+                    "source": "name:\"将活动悬停编辑器停靠到工作区\"",
+                    "target": "name:\"将活动悬停编辑器停靠到工作区\""
+                },
+                {
+                    "source": "name:\"还原活动悬停编辑器\"",
+                    "target": "name:\"还原活动悬停编辑器\""
+                },
+                {
+                    "source": "name:\"最小化活动悬停编辑器\"",
+                    "target": "name:\"最小化活动悬停编辑器\""
+                },
+                {
+                    "source": "name:`Snap active Hover Editor to ${o}`",
+                    "target": "name:`Snap active Hover Editor to ${o}`"
+                }
+            ]
+        }
+    }
+}

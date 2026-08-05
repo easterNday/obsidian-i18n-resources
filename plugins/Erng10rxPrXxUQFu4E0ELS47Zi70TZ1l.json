@@ -1,0 +1,542 @@
+{
+    "schemaVersion": 1,
+    "metadata": {
+        "plugin": "fast-note-sync",
+        "version": "1.0.0",
+        "title": "Fast Note Sync",
+        "description": "Fast Note Sync Localization & Tweaks",
+        "language": "zh-cn",
+        "supportedVersions": "2.4.0",
+        "author": ""
+    },
+    "dict": {
+        "main.js": {
+            "ast": [
+                {
+                    "type": "AssignmentExpression",
+                    "name": "textContent",
+                    "source": "Toast",
+                    "target": "Toast"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "cnb",
+                    "target": "cnb"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "腾讯 cnb",
+                    "target": "腾讯 cnb"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "github",
+                    "target": "github"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "GitHub",
+                    "target": "GitHub"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "internal",
+                    "target": "internal"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "console",
+                    "target": "console"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "off",
+                    "target": "off"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "Request URL",
+                    "target": "Request URL"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "fetch",
+                    "target": "fetch"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "Fetch",
+                    "target": "Fetch"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "hidden",
+                    "target": "hidden"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createDiv",
+                    "source": "pdf-container fns-pdf-container",
+                    "target": "pdf-container fns-pdf-container"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createDiv",
+                    "source": "pdf-content-container fns-pdf-content-container",
+                    "target": "pdf-content-container fns-pdf-content-container"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createDiv",
+                    "source": "pdf-sidebar-container fns-pdf-sidebar-container fns-hidden",
+                    "target": "pdf-sidebar-container fns-pdf-sidebar-container fns-hidden"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createDiv",
+                    "source": "pdf-sidebar-content-wrapper fns-pdf-sidebar-content-wrapper",
+                    "target": "pdf-sidebar-content-wrapper fns-pdf-sidebar-content-wrapper"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createDiv",
+                    "source": "pdf-outline-view hidden",
+                    "target": "pdf-outline-view hidden"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createDiv",
+                    "source": "pdf-viewer-container fns-pdf-viewer-container",
+                    "target": "pdf-viewer-container fns-pdf-viewer-container"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createDiv",
+                    "source": "pdfViewer fns-pdf-viewer",
+                    "target": "pdfViewer fns-pdf-viewer"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createDiv",
+                    "source": "pdf-thumbnail fns-pdf-thumbnail",
+                    "target": "pdf-thumbnail fns-pdf-thumbnail"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createDiv",
+                    "source": "fast-note-sync-progress-text fns-progress-pct",
+                    "target": "fast-note-sync-progress-text fns-progress-pct"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "img",
+                    "target": "img"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "video",
+                    "target": "video"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "audio",
+                    "target": "audio"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "iframe",
+                    "target": "iframe"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "input",
+                    "target": "input"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "canvas",
+                    "target": "canvas"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "button",
+                    "target": "button"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "textarea",
+                    "target": "textarea"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "select",
+                    "target": "select"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "option",
+                    "target": "option"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "kbd",
+                    "target": "kbd"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "label",
+                    "target": "label"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "tbody",
+                    "target": "tbody"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "table",
+                    "target": "table"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "tr",
+                    "target": "tr"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "td",
+                    "target": "td"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "strong",
+                    "target": "strong"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createSpan",
+                    "source": "fast-note-sync-progress-check fns-status-bar-check fns-hidden",
+                    "target": "fast-note-sync-progress-check fns-status-bar-check fns-hidden"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createSpan",
+                    "source": "fns-status-bar-failed-badge fns-hidden",
+                    "target": "fns-status-bar-failed-badge fns-hidden"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "forceFrameRate takes a positive int between 0 and 125, forcing frame rates higher than 125 fps is not supported",
+                    "target": "forceFrameRate takes a positive int between 0 and 125, forcing frame rates higher than 125 fps is not supported"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "Failed to clean up conflict-notes files on resolve:",
+                    "target": "Failed to clean up conflict-notes files on resolve:"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "Failed to resolve conflict:",
+                    "target": "Failed to resolve conflict:"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "[fast-note-sync] copy debug info failed:",
+                    "target": "[fast-note-sync] copy debug info failed:"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "Failed to open ConflictResolveModal from log click:",
+                    "target": "Failed to open ConflictResolveModal from log click:"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "Failed to open file in preferred leaf, fallback to active leaf:",
+                    "target": "Failed to open file in preferred leaf, fallback to active leaf:"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "Failed to open conflict resolver for path:",
+                    "target": "Failed to open conflict resolver for path:"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setPlaceholder",
+                    "source": "\\u4F8B\\u5982: *.example.com\nbackup.myvault.cn",
+                    "target": "\\u4F8B\\u5982: *.example.com\nbackup.myvault.cn"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setText",
+                    "source": " / --",
+                    "target": " / --"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setText",
+                    "source": "Loading PDF...",
+                    "target": "Loading PDF..."
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setText",
+                    "source": "No results found.",
+                    "target": "No results found."
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setText",
+                    "source": "🔍",
+                    "target": "🔍"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setText",
+                    "source": "同步失败",
+                    "target": "同步失败"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "aria-label",
+                    "source": "Toggle Sidebar",
+                    "target": "Toggle Sidebar"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "aria-label",
+                    "source": "Zoom Out",
+                    "target": "Zoom Out"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "aria-label",
+                    "source": "Zoom In",
+                    "target": "Zoom In"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "aria-label",
+                    "source": "Open in Browser",
+                    "target": "Open in Browser"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "pdf-toolbar fns-pdf-toolbar",
+                    "target": "pdf-toolbar fns-pdf-toolbar"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "pdf-toolbar-left fns-pdf-toolbar-left",
+                    "target": "pdf-toolbar-left fns-pdf-toolbar-left"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "pdf-toolbar-spacer fns-flex-1",
+                    "target": "pdf-toolbar-spacer fns-flex-1"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "pdf-page-input fns-pdf-page-input",
+                    "target": "pdf-page-input fns-pdf-page-input"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "pdf-page-numbers fns-muted-text",
+                    "target": "pdf-page-numbers fns-muted-text"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "pdf-loading fns-pdf-loading",
+                    "target": "pdf-loading fns-pdf-loading"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "pdf-page-wrapper fns-pdf-page-wrapper",
+                    "target": "pdf-page-wrapper fns-pdf-page-wrapper"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "fns-rule-input fns-rule-textarea",
+                    "target": "fns-rule-input fns-rule-textarea"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "fns-empty-state fns-offline-state",
+                    "target": "fns-empty-state fns-offline-state"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "clickable-icon view-action fns-status-action fns-ribbon-container",
+                    "target": "clickable-icon view-action fns-status-action fns-ribbon-container"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "fast-note-sync-update-icon fns-update-icon",
+                    "target": "fast-note-sync-update-icon fns-update-icon"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "fast-note-sync-update-icon fns-update-icon fns-update-icon-sm",
+                    "target": "fast-note-sync-update-icon fns-update-icon fns-update-icon-sm"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "message",
+                    "source": "连接已断开，等待重连后续传",
+                    "target": "连接已断开，等待重连后续传"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Aa",
+                    "target": "Aa"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "title",
+                    "source": "Case sensitive",
+                    "target": "Case sensitive"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "title",
+                    "source": "Fast Note Sync For Obsidian",
+                    "target": "Fast Note Sync For Obsidian"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "title",
+                    "source": "Fast Note Sync Service",
+                    "target": "Fast Note Sync Service"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "type",
+                    "source": "number",
+                    "target": "number"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "type",
+                    "source": "text",
+                    "target": "text"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "type",
+                    "source": "checkbox",
+                    "target": "checkbox"
+                }
+            ],
+            "regex": [
+                {
+                    "source": "setText(\" / --\")",
+                    "target": "setText(\" / --\")"
+                },
+                {
+                    "source": "setText(\"Loading PDF...\")",
+                    "target": "setText(\"Loading PDF...\")"
+                },
+                {
+                    "source": "setText(` / ${D.numPages}`)",
+                    "target": "setText(` / ${D.numPages}`)"
+                },
+                {
+                    "source": "setText(`Failed to load PDF: ${E}`)",
+                    "target": "setText(`Failed to load PDF: ${E}`)"
+                },
+                {
+                    "source": "appendText(` ${e}`)",
+                    "target": "appendText(` ${e}`)"
+                },
+                {
+                    "source": "setText(\"No results found.\")",
+                    "target": "setText(\"No results found.\")"
+                },
+                {
+                    "source": "error(\"[fast-note-sync] copy debug info failed:\",a),Y(\"Failed to copy debug info.\")",
+                    "target": "error(\"[fast-note-sync] copy debug info failed:\",a),Y(\"Failed to copy debug info.\")"
+                },
+                {
+                    "source": "error(\"[fast-note-sync] copy debug info failed:\",d),Y(\"Failed to copy debug info.\")",
+                    "target": "error(\"[fast-note-sync] copy debug info failed:\",d),Y(\"Failed to copy debug info.\")"
+                },
+                {
+                    "source": "setText(\" \")",
+                    "target": "setText(\" \")"
+                },
+                {
+                    "source": "error(\"Failed to open ConflictResolveModal from log click:\",Q)}},e=async(E,Q)=>{if(Q!==\"note\"&&Q!==\"attachment\")",
+                    "target": "error(\"Failed to open ConflictResolveModal from log click:\",Q)}},e=async(E,Q)=>{if(Q!==\"note\"&&Q!==\"attachment\")"
+                },
+                {
+                    "source": "error(\"Failed to open file in preferred leaf, fallback to active leaf:\",dt),await o.app.workspace.getLeaf(!1).openFile(it)}}else new ne.Notice(v(\"ui.log.file_not_found\")",
+                    "target": "error(\"Failed to open file in preferred leaf, fallback to active leaf:\",dt),await o.app.workspace.getLeaf(!1).openFile(it)}}else new ne.Notice(v(\"ui.log.file_not_found\")"
+                },
+                {
+                    "source": "error(\"Failed to open conflict resolver for path:\",e)}}};Ct();var zc=class{constructor(){this.fallbackLocks=null;this.fallbackLocks=new Set,T(\"LockManager: Using Fallback mode (Set)\")",
+                    "target": "error(\"Failed to open conflict resolver for path:\",e)}}};Ct();var zc=class{constructor(){this.fallbackLocks=null;this.fallbackLocks=new Set,T(\"LockManager: Using Fallback mode (Set)\")"
+                },
+                {
+                    "source": "text:` - ${this.file.path}`",
+                    "target": "text:` - ${this.file.path}`"
+                },
+                {
+                    "source": "text:`${v(\"ui.share.expire.current\")}: ${this.formatExpiresAt((wt=this.shareData)==null?void 0:wt.expiresAt)}`",
+                    "target": "text:`${v(\"ui.share.expire.current\")}: ${this.formatExpiresAt((wt=this.shareData)==null?void 0:wt.expiresAt)}`"
+                },
+                {
+                    "source": "innerText=`${w}  |  ${p}  |  ${v(\"ui.share.expire.current\")}: ${ET(t.expiresAt)}`",
+                    "target": "innerText=`${w}  |  ${p}  |  ${v(\"ui.share.expire.current\")}: ${ET(t.expiresAt)}`"
+                }
+            ]
+        }
+    }
+}

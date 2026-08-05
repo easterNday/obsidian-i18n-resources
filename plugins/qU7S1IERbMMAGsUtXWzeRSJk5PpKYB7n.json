@@ -1,0 +1,810 @@
+{
+    "schemaVersion": 1,
+    "metadata": {
+        "plugin": "dataview",
+        "version": "1.0.0",
+        "title": "Dataview",
+        "description": "Dataview Localization & Tweaks",
+        "language": "zh-cn",
+        "supportedVersions": "0.5.68",
+        "author": ""
+    },
+    "dict": {
+        "main.js": {
+            "ast": [
+                {
+                    "type": "AssignmentExpression",
+                    "name": "innerText",
+                    "source": "(已禁用;在设置中启用)",
+                    "target": "(已禁用;在设置中启用)"
+                },
+                {
+                    "type": "AssignmentExpression",
+                    "name": "textContent",
+                    "source": "td.svelte-egt0yd{border-right:1px solid var(--background-modifier-border)}.week-num.svelte-egt0yd{background-color:var(--color-background-weeknum);border-radius:4px;color:var(--color-text-weeknum);cursor:pointer;font-size:0.65em;height:100%;padding:4px;text-align:center;transition:background-color 0.1s ease-in, color 0.1s ease-in;vertical-align:baseline}.week-num.svelte-egt0yd:hover{background-color:var(--interactive-hover)}.week-num.active.svelte-egt0yd:hover{background-color:var(--interactive-accent-hover)}.active.svelte-egt0yd{color:var(--text-on-accent);background-color:var(--interactive-accent)}.dot-container.svelte-egt0yd{display:flex;flex-wrap:wrap;justify-content:center;line-height:6px;min-height:6px}",
+                    "target": "td.svelte-egt0yd{border-right:1px solid var(--background-modifier-border)}.week-num.svelte-egt0yd{background-color:var(--color-background-weeknum);border-radius:4px;color:var(--color-text-weeknum);cursor:pointer;font-size:0.65em;height:100%;padding:4px;text-align:center;transition:background-color 0.1s ease-in, color 0.1s ease-in;vertical-align:baseline}.week-num.svelte-egt0yd:hover{background-color:var(--interactive-hover)}.week-num.active.svelte-egt0yd:hover{background-color:var(--interactive-accent-hover)}.active.svelte-egt0yd{color:var(--text-on-accent);background-color:var(--interactive-accent)}.dot-container.svelte-egt0yd{display:flex;flex-wrap:wrap;justify-content:center;line-height:6px;min-height:6px}"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": ": ",
+                    "target": ": "
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "<empty list>",
+                    "target": "<empty list>"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": ", ",
+                    "target": ", "
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "<empty object>",
+                    "target": "<empty object>"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "如果启用，Dataview将在Dataview视图中自动附加已完成任务的完成日期。",
+                    "target": "如果启用，Dataview将在Dataview视图中自动附加已完成任务的完成日期。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "默认的文件名与日期格式 : - [x] 我的任务 [completion:: 2022-01-01]",
+                    "target": "默认的文件名与日期格式 : - [x] 我的任务 [completion:: 2022-01-01]"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "如果启用，将使用表情符号简写代替内联字段格式来填写隐式任务字段“完成”。",
+                    "target": "如果启用，将使用表情符号简写代替内联字段格式来填写隐式任务字段“完成”。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "- [x] 我的任务 ✅ 2022-01-01",
+                    "target": "- [x] 我的任务 ✅ 2022-01-01"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "禁用此选项以自定义完成日期格式或字段名称，或使用Dataview内联字段格式。",
+                    "target": "禁用此选项以自定义完成日期格式或字段名称，或使用Dataview内联字段格式。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "仅在启用“自动任务完成跟踪”时可用。",
+                    "target": "仅在启用“自动任务完成跟踪”时可用。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "在 Dataview 视图中切换任务复选框时用作内联字段键的任务完成日期。",
+                    "target": "在 Dataview 视图中切换任务复选框时用作内联字段键的任务完成日期。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "仅在启用 \"自动任务完成跟踪\" 且禁用 \"使用表情符号简写表示完成\" 时可用。",
+                    "target": "仅在启用 \"自动任务完成跟踪\" 且禁用 \"使用表情符号简写表示完成\" 时可用。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "pre",
+                    "target": "pre"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "code",
+                    "target": "code"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "ul",
+                    "target": "ul"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "li",
+                    "target": "li"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "span",
+                    "target": "span"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "style",
+                    "target": "style"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "div",
+                    "target": "div"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "br",
+                    "target": "br"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "remove-markdown encountered error: %s",
+                    "target": "remove-markdown encountered error: %s"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "无法将值转换为 JSON 字符串:",
+                    "target": "无法将值转换为 JSON 字符串:"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "启用或禁用执行常规的内联 Dataview 查询。",
+                    "target": "启用或禁用执行常规的内联 Dataview 查询。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "启用或禁用执行 DataviewJS 查询。",
+                    "target": "启用或禁用执行 DataviewJS 查询。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "启用或禁用执行内联 DataviewJS 查询。需要 DataviewJS 查询已启用。",
+                    "target": "启用或禁用执行内联 DataviewJS 查询。需要 DataviewJS 查询已启用。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "在阅读视图中启用或禁用内联字段的视觉高亮显示/美观渲染。",
+                    "target": "在阅读视图中启用或禁用内联字段的视觉高亮显示/美观渲染。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "启用或禁用实时预览中内联字段的视觉高亮显示/美化渲染。",
+                    "target": "启用或禁用实时预览中内联字段的视觉高亮显示/美化渲染。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "数据视图JS块的关键字。默认为'dataviewjs'。更改后需要重新加载以生效。",
+                    "target": "数据视图JS块的关键字。默认为'dataviewjs'。更改后需要重新加载以生效。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "内联查询的前缀（用于标记为Dataview查询）。默认为'='。",
+                    "target": "内联查询的前缀（用于标记为Dataview查询）。默认为'='。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "JavaScript 内联查询的前缀（用于将其标记为 DataviewJS 查询）。默认值为 '$='。",
+                    "target": "JavaScript 内联查询的前缀（用于将其标记为 DataviewJS 查询）。默认值为 '$='。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "如果启用，内联查询也将在完整代码块中进行评估。",
+                    "target": "如果启用，内联查询也将在完整代码块中进行评估。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "如果切换关闭，TASK 和 TABLE 查询结果头部的小数字将被隐藏。",
+                    "target": "如果切换关闭，TASK 和 TABLE 查询结果头部的小数字将被隐藏。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "如果设置了该选项，返回0结果的查询将显示警告信息。",
+                    "target": "如果设置了该选项，返回0结果的查询将显示警告信息。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "在表格中默认应显示什么为空/不存在。这支持Markdown语法。",
+                    "target": "在表格中默认应显示什么为空/不存在。这支持Markdown语法。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "在更新视图之前，等待文件停止更改的时间（以毫秒为单位）。",
+                    "target": "在更新视图之前，等待文件停止更改的时间（以毫秒为单位）。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "表格中默认ID列的名称；这是自动生成的第一列，用于链接到源文件。",
+                    "target": "表格中默认ID列的名称；这是自动生成的第一列，用于链接到源文件。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "仅在启用“自动任务完成跟踪”时可用。",
+                    "target": "仅在启用“自动任务完成跟踪”时可用。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "仅在启用 \"自动任务完成跟踪\" 且禁用 \"使用表情符号简写表示完成\" 时可用。",
+                    "target": "仅在启用 \"自动任务完成跟踪\" 且禁用 \"使用表情符号简写表示完成\" 时可用。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "如果启用，在数据视图中完成一个任务将自动完成其子任务。",
+                    "target": "如果启用，在数据视图中完成一个任务将自动完成其子任务。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "启用内联查询",
+                    "target": "启用内联查询"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "启用 JavaScript 查询",
+                    "target": "启用 JavaScript 查询"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "启用内联JavaScript查询",
+                    "target": "启用内联JavaScript查询"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "在阅读视图中启用内联字段高亮显示",
+                    "target": "在阅读视图中启用内联字段高亮显示"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "在实时预览中启用内联字段高亮显示",
+                    "target": "在实时预览中启用内联字段高亮显示"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "代码块",
+                    "target": "代码块"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "数据视图JS关键字",
+                    "target": "数据视图JS关键字"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "内联查询前缀",
+                    "target": "内联查询前缀"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "JavaScript 内联查询前缀",
+                    "target": "JavaScript 内联查询前缀"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "代码块内查询",
+                    "target": "代码块内查询"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "查看",
+                    "target": "查看"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "显示结果数量",
+                    "target": "显示结果数量"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "在结果为空时警告",
+                    "target": "在结果为空时警告"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "将 null 渲染为",
+                    "target": "将 null 渲染为"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "自动视图刷新",
+                    "target": "自动视图刷新"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "刷新间隔",
+                    "target": "刷新间隔"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "日期格式",
+                    "target": "日期格式"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "日期 + 时间格式",
+                    "target": "日期 + 时间格式"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "表格",
+                    "target": "表格"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "主列名称",
+                    "target": "主列名称"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "分组列名称",
+                    "target": "分组列名称"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "任务",
+                    "target": "任务"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "自动任务完成跟踪",
+                    "target": "自动任务完成跟踪"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "使用表情符号简写完成任务",
+                    "target": "使用表情符号简写完成任务"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "完成字段名称",
+                    "target": "完成字段名称"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "完成日期格式",
+                    "target": "完成日期格式"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "递归子任务完成",
+                    "target": "递归子任务完成"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setPlaceholder",
+                    "source": "dataviewjs",
+                    "target": "dataviewjs"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setPlaceholder",
+                    "source": "File",
+                    "target": "File"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setPlaceholder",
+                    "source": "Group",
+                    "target": "Group"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "缓存 dataview 索引中文件和部分的元数据。",
+                    "target": "缓存 dataview 索引中文件和部分的元数据。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "message",
+                    "source": "Quoted field unterminated",
+                    "target": "Quoted field unterminated"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "message",
+                    "source": "Trailing quote on quoted field is malformed",
+                    "target": "Trailing quote on quoted field is malformed"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "message",
+                    "source": "数据视图: 任务查询没有结果显示。",
+                    "target": "数据视图: 任务查询没有结果显示。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "message",
+                    "source": "数据视图: 列表查询没有结果显示。",
+                    "target": "数据视图: 列表查询没有结果显示。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "message",
+                    "source": "数据视图: 表查询没有结果显示。",
+                    "target": "数据视图: 表查询没有结果显示。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "localforage",
+                    "target": "localforage"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "强制刷新所有视图和块",
+                    "target": "强制刷新所有视图和块"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "清除所有缓存的文件元数据",
+                    "target": "清除所有缓存的文件元数据"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "重建当前视图",
+                    "target": "重建当前视图"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "tooltip",
+                    "source": "Previous Month",
+                    "target": "Previous Month"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "tooltip",
+                    "source": "Next Month",
+                    "target": "Next Month"
+                }
+            ],
+            "regex": [
+                {
+                    "source": "appendText(\": \")",
+                    "target": "appendText(\": \")"
+                },
+                {
+                    "source": "appendText(`<unknown widget '${field.$widget}>`)",
+                    "target": "appendText(`<unknown widget '${field.$widget}>`)"
+                },
+                {
+                    "source": "appendText(\"<empty list>\")",
+                    "target": "appendText(\"<empty list>\")"
+                },
+                {
+                    "source": "appendText(\", \")",
+                    "target": "appendText(\", \")"
+                },
+                {
+                    "source": "appendText(\"<empty object>\")",
+                    "target": "appendText(\"<empty object>\")"
+                },
+                {
+                    "source": "log(`Dataview: Encountered a circular list (line number ${lineno}; children ${this.listItems[lineno].children.join(\", \")})`)",
+                    "target": "log(`Dataview: Encountered a circular list (line number ${lineno}; children ${this.listItems[lineno].children.join(\", \")})`)"
+                },
+                {
+                    "source": "log(`Dataview: re-initialized index with ${files.length} files (${(Date.now() - start) / 1000.0}s)`)",
+                    "target": "log(`Dataview: re-initialized index with ${files.length} files (${(Date.now() - start) / 1000.0}s)`)"
+                },
+                {
+                    "source": "log(`Dataview: all ${files.length} files have been indexed in ${(Date.now() - reloadStart) / 1000.0}s (${cached} cached, ${skipped} skipped).`)",
+                    "target": "log(`Dataview: all ${files.length} files have been indexed in ${(Date.now() - reloadStart) / 1000.0}s (${cached} cached, ${skipped} skipped).`)"
+                },
+                {
+                    "source": "log(`Dataview：已清除 ${remaining.size} 个删除文件的缓存条目。`)",
+                    "target": "log(`Dataview：已清除 ${remaining.size} 个删除文件的缓存条目。`)"
+                },
+                {
+                    "source": "log(`Dataview: 版本${this.manifest.version} (需要Obsidian ${this.manifest.minAppVersion})`)",
+                    "target": "log(`Dataview: 版本${this.manifest.version} (需要Obsidian ${this.manifest.minAppVersion})`)"
+                },
+                {
+                    "source": "log(`Dataview：版本 ${this.manifest.version} 已卸载。`)",
+                    "target": "log(`Dataview：版本 ${this.manifest.version} 已卸载。`)"
+                },
+                {
+                    "source": "setName(\"启用内联查询\")",
+                    "target": "setName(\"启用内联查询\")"
+                },
+                {
+                    "source": "setDesc(\"启用或禁用执行常规的内联 Dataview 查询。\")",
+                    "target": "setDesc(\"启用或禁用执行常规的内联 Dataview 查询。\")"
+                },
+                {
+                    "source": "setName(\"启用 JavaScript 查询\")",
+                    "target": "setName(\"启用 JavaScript 查询\")"
+                },
+                {
+                    "source": "setDesc(\"启用或禁用执行 DataviewJS 查询。\")",
+                    "target": "setDesc(\"启用或禁用执行 DataviewJS 查询。\")"
+                },
+                {
+                    "source": "setName(\"启用内联JavaScript查询\")",
+                    "target": "setName(\"启用内联JavaScript查询\")"
+                },
+                {
+                    "source": "setDesc(\"启用或禁用执行内联 DataviewJS 查询。需要 DataviewJS 查询已启用。\")",
+                    "target": "setDesc(\"启用或禁用执行内联 DataviewJS 查询。需要 DataviewJS 查询已启用。\")"
+                },
+                {
+                    "source": "setName(\"在阅读视图中启用内联字段高亮显示\")",
+                    "target": "setName(\"在阅读视图中启用内联字段高亮显示\")"
+                },
+                {
+                    "source": "setDesc(\"在阅读视图中启用或禁用内联字段的视觉高亮显示/美观渲染。\")",
+                    "target": "setDesc(\"在阅读视图中启用或禁用内联字段的视觉高亮显示/美观渲染。\")"
+                },
+                {
+                    "source": "setName(\"在实时预览中启用内联字段高亮显示\")",
+                    "target": "setName(\"在实时预览中启用内联字段高亮显示\")"
+                },
+                {
+                    "source": "setDesc(\"启用或禁用实时预览中内联字段的视觉高亮显示/美化渲染。\")",
+                    "target": "setDesc(\"启用或禁用实时预览中内联字段的视觉高亮显示/美化渲染。\")"
+                },
+                {
+                    "source": "setName(\"代码块\")",
+                    "target": "setName(\"代码块\")"
+                },
+                {
+                    "source": "setName(\"数据视图JS关键字\")",
+                    "target": "setName(\"数据视图JS关键字\")"
+                },
+                {
+                    "source": "setDesc(\"数据视图JS块的关键字。默认为'dataviewjs'。更改后需要重新加载以生效。\")",
+                    "target": "setDesc(\"数据视图JS块的关键字。默认为'dataviewjs'。更改后需要重新加载以生效。\")"
+                },
+                {
+                    "source": "setName(\"内联查询前缀\")",
+                    "target": "setName(\"内联查询前缀\")"
+                },
+                {
+                    "source": "setDesc(\"内联查询的前缀（用于标记为Dataview查询）。默认为'='。\")",
+                    "target": "setDesc(\"内联查询的前缀（用于标记为Dataview查询）。默认为'='。\")"
+                },
+                {
+                    "source": "setName(\"JavaScript 内联查询前缀\")",
+                    "target": "setName(\"JavaScript 内联查询前缀\")"
+                },
+                {
+                    "source": "setDesc(\"JavaScript 内联查询的前缀（用于将其标记为 DataviewJS 查询）。默认值为 '$='。\")",
+                    "target": "setDesc(\"JavaScript 内联查询的前缀（用于将其标记为 DataviewJS 查询）。默认值为 '$='。\")"
+                },
+                {
+                    "source": "setName(\"代码块内查询\")",
+                    "target": "setName(\"代码块内查询\")"
+                },
+                {
+                    "source": "setDesc(\"如果启用，内联查询也将在完整代码块中进行评估。\")",
+                    "target": "setDesc(\"如果启用，内联查询也将在完整代码块中进行评估。\")"
+                },
+                {
+                    "source": "setName(\"查看\")",
+                    "target": "setName(\"查看\")"
+                },
+                {
+                    "source": "setName(\"显示结果数量\")",
+                    "target": "setName(\"显示结果数量\")"
+                },
+                {
+                    "source": "setDesc(\"如果切换关闭，TASK 和 TABLE 查询结果头部的小数字将被隐藏。\")",
+                    "target": "setDesc(\"如果切换关闭，TASK 和 TABLE 查询结果头部的小数字将被隐藏。\")"
+                },
+                {
+                    "source": "setName(\"在结果为空时警告\")",
+                    "target": "setName(\"在结果为空时警告\")"
+                },
+                {
+                    "source": "setDesc(\"如果设置了该选项，返回0结果的查询将显示警告信息。\")",
+                    "target": "setDesc(\"如果设置了该选项，返回0结果的查询将显示警告信息。\")"
+                },
+                {
+                    "source": "setName(\"将 null 渲染为\")",
+                    "target": "setName(\"将 null 渲染为\")"
+                },
+                {
+                    "source": "setDesc(\"在表格中默认应显示什么为空/不存在。这支持Markdown语法。\")",
+                    "target": "setDesc(\"在表格中默认应显示什么为空/不存在。这支持Markdown语法。\")"
+                },
+                {
+                    "source": "setName(\"自动视图刷新\")",
+                    "target": "setName(\"自动视图刷新\")"
+                },
+                {
+                    "source": "setDesc(\"如果启用,当保险库中的文件更改时,视图将自动刷新;这可能会产生负面影响。\" +\n            \" 如果某些功能,比如视图中的嵌入功能无法正常工作,请关闭它们。\")",
+                    "target": "setDesc(\"如果启用,当保险库中的文件更改时,视图将自动刷新;这可能会产生负面影响。\" +\n            \" 如果某些功能,比如视图中的嵌入功能无法正常工作,请关闭它们。\")"
+                },
+                {
+                    "source": "setName(\"刷新间隔\")",
+                    "target": "setName(\"刷新间隔\")"
+                },
+                {
+                    "source": "setDesc(\"在更新视图之前，等待文件停止更改的时间（以毫秒为单位）。\")",
+                    "target": "setDesc(\"在更新视图之前，等待文件停止更改的时间（以毫秒为单位）。\")"
+                },
+                {
+                    "source": "setName(\"日期格式\")",
+                    "target": "setName(\"日期格式\")"
+                },
+                {
+                    "source": "setName(\"主列名称\")",
+                    "target": "setName(\"主列名称\")"
+                },
+                {
+                    "source": "setDesc(\"表格中默认ID列的名称；这是自动生成的第一列，用于链接到源文件。\")",
+                    "target": "setDesc(\"表格中默认ID列的名称；这是自动生成的第一列，用于链接到源文件。\")"
+                },
+                {
+                    "source": "setName(\"分组列名称\")",
+                    "target": "setName(\"分组列名称\")"
+                },
+                {
+                    "source": "setDesc(\"在表格对分组数据进行操作时,默认ID列的名称;这是自动生成的第一列\" +\n            \"链接到file/groupp.\")",
+                    "target": "setDesc(\"在表格对分组数据进行操作时,默认ID列的名称;这是自动生成的第一列\" +\n            \"链接到file/groupp.\")"
+                },
+                {
+                    "source": "setName(\"任务\")",
+                    "target": "setName(\"任务\")"
+                },
+                {
+                    "source": "setName(\"自动任务完成跟踪\")",
+                    "target": "setName(\"自动任务完成跟踪\")"
+                },
+                {
+                    "source": "appendText(\"如果启用，Dataview将在Dataview视图中自动附加已完成任务的完成日期。\")",
+                    "target": "appendText(\"如果启用，Dataview将在Dataview视图中自动附加已完成任务的完成日期。\")"
+                },
+                {
+                    "source": "setName(\"使用表情符号简写完成任务\")",
+                    "target": "setName(\"使用表情符号简写完成任务\")"
+                },
+                {
+                    "source": "appendText('如果启用，将使用表情符号简写代替内联字段格式来填写隐式任务字段“完成”。')",
+                    "target": "appendText('如果启用，将使用表情符号简写代替内联字段格式来填写隐式任务字段“完成”。')"
+                },
+                {
+                    "source": "appendText(\"禁用此选项以自定义完成日期格式或字段名称，或使用Dataview内联字段格式。\")",
+                    "target": "appendText(\"禁用此选项以自定义完成日期格式或字段名称，或使用Dataview内联字段格式。\")"
+                },
+                {
+                    "source": "appendText('仅在启用“自动任务完成跟踪”时可用。')",
+                    "target": "appendText('仅在启用“自动任务完成跟踪”时可用。')"
+                },
+                {
+                    "source": "setDesc('仅在启用“自动任务完成跟踪”时可用。')",
+                    "target": "setDesc('仅在启用“自动任务完成跟踪”时可用。')"
+                },
+                {
+                    "source": "setName(\"完成字段名称\")",
+                    "target": "setName(\"完成字段名称\")"
+                },
+                {
+                    "source": "appendText(\"在 Dataview 视图中切换任务复选框时用作内联字段键的任务完成日期。\")",
+                    "target": "appendText(\"在 Dataview 视图中切换任务复选框时用作内联字段键的任务完成日期。\")"
+                },
+                {
+                    "source": "appendText('仅在启用 \"自动任务完成跟踪\" 且禁用 \"使用表情符号简写表示完成\" 时可用。')",
+                    "target": "appendText('仅在启用 \"自动任务完成跟踪\" 且禁用 \"使用表情符号简写表示完成\" 时可用。')"
+                },
+                {
+                    "source": "setDesc('仅在启用 \"自动任务完成跟踪\" 且禁用 \"使用表情符号简写表示完成\" 时可用。')",
+                    "target": "setDesc('仅在启用 \"自动任务完成跟踪\" 且禁用 \"使用表情符号简写表示完成\" 时可用。')"
+                },
+                {
+                    "source": "setName(\"完成日期格式\")",
+                    "target": "setName(\"完成日期格式\")"
+                },
+                {
+                    "source": "setName(\"递归子任务完成\")",
+                    "target": "setName(\"递归子任务完成\")"
+                },
+                {
+                    "source": "setDesc(\"如果启用，在数据视图中完成一个任务将自动完成其子任务。\")",
+                    "target": "setDesc(\"如果启用，在数据视图中完成一个任务将自动完成其子任务。\")"
+                },
+                {
+                    "source": "text = \"root\"",
+                    "target": "text = \"root\""
+                },
+                {
+                    "source": "description: ''",
+                    "target": "description: ''"
+                },
+                {
+                    "source": "name: 'localforage'",
+                    "target": "name: 'localforage'"
+                },
+                {
+                    "source": "name: \"dataview/cache/\"",
+                    "target": "name: \"dataview/cache/\""
+                },
+                {
+                    "source": "description: \"缓存 dataview 索引中文件和部分的元数据。\"",
+                    "target": "description: \"缓存 dataview 索引中文件和部分的元数据。\""
+                },
+                {
+                    "source": "name: \"Dataview 索引器 \"",
+                    "target": "name: \"Dataview 索引器 \""
+                },
+                {
+                    "source": "textContent = `${/*todayDisplayStr*/ ctx[4]}`",
+                    "target": "textContent = `${/*todayDisplayStr*/ ctx[4]}`"
+                },
+                {
+                    "source": "textContent = \"W\"",
+                    "target": "textContent = \"W\""
+                },
+                {
+                    "source": "innerText = \"(已禁用;在设置中启用)\"",
+                    "target": "innerText = \"(已禁用;在设置中启用)\""
+                },
+                {
+                    "source": "name: \"强制刷新所有视图和块\"",
+                    "target": "name: \"强制刷新所有视图和块\""
+                },
+                {
+                    "source": "name: \"清除所有缓存的文件元数据\"",
+                    "target": "name: \"清除所有缓存的文件元数据\""
+                },
+                {
+                    "source": "name: \"重建当前视图\"",
+                    "target": "name: \"重建当前视图\""
+                }
+            ]
+        }
+    }
+}

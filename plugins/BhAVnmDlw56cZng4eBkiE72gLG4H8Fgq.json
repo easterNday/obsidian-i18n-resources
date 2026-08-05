@@ -1,0 +1,30 @@
+{
+    "schemaVersion": 1,
+    "metadata": {
+        "plugin": "mehrmaid",
+        "version": "1.0.0",
+        "title": "Mehrmaid",
+        "description": "Mehrmaid Localization & Tweaks",
+        "language": "zh-cn",
+        "supportedVersions": "0.0.2",
+        "author": ""
+    },
+    "dict": {
+        "main.js": {
+            "ast": [
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "Mehrmaid: Error rendering mermaid diagram",
+                    "target": "Mehrmaid: Error rendering mermaid diagram"
+                }
+            ],
+            "regex": [
+                {
+                    "source": "Notice(\"Mehrmaid: Error rendering mermaid diagram\")",
+                    "target": "Notice(\"Mehrmaid: Error rendering mermaid diagram\")"
+                }
+            ]
+        }
+    }
+}

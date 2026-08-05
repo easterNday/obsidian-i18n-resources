@@ -1,0 +1,2750 @@
+{
+    "schemaVersion": 1,
+    "metadata": {
+        "plugin": "templater-obsidian",
+        "version": "1.0.0",
+        "title": "Templater",
+        "description": "Templater Localization & Tweaks",
+        "language": "zh-cn",
+        "supportedVersions": "2.24.3",
+        "author": ""
+    },
+    "dict": {
+        "main.js": {
+            "ast": [
+                {
+                    "type": "CallExpression",
+                    "name": "createDiv",
+                    "source": "clickable-icon mobile-option-setting-item-option-icon",
+                    "target": "clickable-icon mobile-option-setting-item-option-icon"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "br",
+                    "target": "br"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "code",
+                    "target": "code"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "ul",
+                    "target": "ul"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "li",
+                    "target": "li"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "ol",
+                    "target": "ol"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "Templater Error:",
+                    "target": "Templater Error:"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "解析摘要部分失败",
+                    "target": "解析摘要部分失败"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setButtonText",
+                    "source": "I understand the risks, enable",
+                    "target": "I understand the risks, enable"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setButtonText",
+                    "source": "Enable",
+                    "target": "Enable"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setButtonText",
+                    "source": "Done",
+                    "target": "Done"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setButtonText",
+                    "source": "Cancel",
+                    "target": "Cancel"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setButtonText",
+                    "source": "Submit",
+                    "target": "Submit"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setButtonText",
+                    "source": "Save",
+                    "target": "Save"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Regex to match on. Tests against full file path relative to the root of the vault, including file extension.",
+                    "target": "Regex to match on. Tests against full file path relative to the root of the vault, including file extension."
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Template to apply on match.",
+                    "target": "Template to apply on match."
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Folder to match on. Includes subfolders of this folder.",
+                    "target": "Folder to match on. Includes subfolders of this folder."
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Enter a path, e.g. meta/templates",
+                    "target": "Enter a path, e.g. meta/templates"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "文件正则表达式",
+                    "target": "文件正则表达式"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Template",
+                    "target": "Template"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Folder",
+                    "target": "Folder"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "函数名称",
+                    "target": "函数名称"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "System command",
+                    "target": "System command"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "No templates folder set. Please set the template folder location on the previous page.",
+                    "target": "No templates folder set. Please set the template folder location on the previous page."
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "No templates found in the templates folder.",
+                    "target": "No templates found in the templates folder."
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setPlaceholder",
+                    "source": "文件正则表达式",
+                    "target": "文件正则表达式"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setPlaceholder",
+                    "source": "Template",
+                    "target": "Template"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setPlaceholder",
+                    "source": "Folder",
+                    "target": "Folder"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setPlaceholder",
+                    "source": "函数名称",
+                    "target": "函数名称"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setPlaceholder",
+                    "source": "System command",
+                    "target": "System command"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setPlaceholder",
+                    "source": "Type name of a template...",
+                    "target": "Type name of a template..."
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setPlaceholder",
+                    "source": "在此输入文本",
+                    "target": "在此输入文本"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTitle",
+                    "source": "File regex template",
+                    "target": "File regex template"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTitle",
+                    "source": "Folder template",
+                    "target": "Folder template"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTitle",
+                    "source": "Add exclusion",
+                    "target": "Add exclusion"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTitle",
+                    "source": "Add startup template",
+                    "target": "Add startup template"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTitle",
+                    "source": "User function",
+                    "target": "User function"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTitle",
+                    "source": "Create new note from template",
+                    "target": "Create new note from template"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTooltip",
+                    "source": "Delete",
+                    "target": "Delete"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTooltip",
+                    "source": "Open user scripts folder",
+                    "target": "Open user scripts folder"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "warn",
+                    "source": "`WebAssembly.instantiateStreaming` failed because your server does not serve wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n",
+                    "target": "`WebAssembly.instantiateStreaming` failed because your server does not serve wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "warn",
+                    "source": "Templater: Failed to enter insert mode for vim users.",
+                    "target": "Templater: Failed to enter insert mode for vim users."
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "warn",
+                    "source": "Since Acorn 8.0.0, options.ecmaVersion is required.\nDefaulting to 2020, but this will stop working in the future.",
+                    "target": "Since Acorn 8.0.0, options.ecmaVersion is required.\nDefaulting to 2020, but this will stop working in the future."
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Files in this folder will be available as templates.",
+                    "target": "Files in this folder will be available as templates."
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "When creating a new note from a template, skip the rename prompt and immediately move the cursor to the note body.",
+                    "target": "When creating a new note from a template, skip the rename prompt and immediately move the cursor to the note body."
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Adds syntax highlighting for Templater commands in edit mode.",
+                    "target": "Adds syntax highlighting for Templater commands in edit mode."
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Adds syntax highlighting for Templater commands in edit mode on mobile. Use with caution: this may break live preview on mobile platforms.",
+                    "target": "Adds syntax highlighting for Templater commands in edit mode on mobile. Use with caution: this may break live preview on mobile platforms."
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Templates that run once when Templater starts. These output nothing and are useful for setting up event hooks.",
+                    "target": "Templates that run once when Templater starts. These output nothing and are useful for setting up event hooks."
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "New files created in these folders will never trigger Templater.",
+                    "target": "New files created in these folders will never trigger Templater."
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "确定你希望用户脚本智能提示如何渲染。注意：若脚本中未包含相应值，将不会渲染。",
+                    "target": "确定你希望用户脚本智能提示如何渲染。注意：若脚本中未包含相应值，将不会渲染。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Maximum timeout in seconds for a system command.",
+                    "target": "Maximum timeout in seconds for a system command."
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "Template file path (relative to vault root or templates folder)",
+                    "target": "Template file path (relative to vault root or templates folder)"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "Output file path (relative to vault root)",
+                    "target": "Output file path (relative to vault root)"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "Open the created file in the UI",
+                    "target": "Open the created file in the UI"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "此模块暴露应用实例。优先使用此实例而非全局应用实例。",
+                    "target": "此模块暴露应用实例。优先使用此实例而非全局应用实例。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "此模块暴露自定义脚本，你可在脚本文件夹位置自行编写。",
+                    "target": "此模块暴露自定义脚本，你可在脚本文件夹位置自行编写。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "This module exposes Templater's running configuration.\n\nThis is mostly useful when writing scripts requiring some context information.\n",
+                    "target": "This module exposes Templater's running configuration.\n\nThis is mostly useful when writing scripts requiring some context information.\n"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "The `TFile` object representing the template file.",
+                    "target": "The `TFile` object representing the template file."
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "The `TFile` object representing the target file where the template will be inserted.",
+                    "target": "The `TFile` object representing the target file where the template will be inserted."
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "The `RunMode`, representing the way Templater was launched (Create new from template, Append to active file, ...).",
+                    "target": "The `RunMode`, representing the way Templater was launched (Create new from template, Append to active file, ...)."
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "The active file (if existing) when launching Templater.",
+                    "target": "The active file (if existing) when launching Templater."
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "此模块包含所有与日期相关的内部函数。",
+                    "target": "此模块包含所有与日期相关的内部函数。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "获取日期。",
+                    "target": "获取日期。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "The format for the date. Defaults to `\"YYYY-MM-DD\"`. Refer to the [Momentjs format reference](https://momentjs.com/docs/#/displaying/format/).",
+                    "target": "The format for the date. Defaults to `\"YYYY-MM-DD\"`. Refer to the [Momentjs format reference](https://momentjs.com/docs/#/displaying/format/)."
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "用于偏移日期的时长。如果提供数字，时长将以天为单位加到日期上。你也可以使用 ISO 8601 格式的字符串来指定偏移量。",
+                    "target": "用于偏移日期的时长。如果提供数字，时长将以天为单位加到日期上。你也可以使用 ISO 8601 格式的字符串来指定偏移量。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "The date to use instead of today's date, e.g. set this to the note's title.",
+                    "target": "The date to use instead of today's date, e.g. set this to the note's title."
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "The format for the reference date. Refer to the [Momentjs format reference](https://momentjs.com/docs/#/displaying/format/).",
+                    "target": "The format for the reference date. Refer to the [Momentjs format reference](https://momentjs.com/docs/#/displaying/format/)."
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "获取明天的日期。",
+                    "target": "获取明天的日期。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "获取昨天的日期。",
+                    "target": "获取昨天的日期。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "周几的数字。如果本地化将周一设为一周的第一天，则 `0` 表示周一，`-7` 表示上周的那一天。",
+                    "target": "周几的数字。如果本地化将周一设为一周的第一天，则 `0` 表示周一，`-7` 表示上周的那一天。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "The reference date to use instead of today, e.g. set this to the note's title.",
+                    "target": "The reference date to use instead of today, e.g. set this to the note's title."
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "此模块包含与文件相关的所有内部函数。",
+                    "target": "此模块包含与文件相关的所有内部函数。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "The string contents of the file at the time that Templater was executed. Manipulating this string will *not* update the current file.",
+                    "target": "The string contents of the file at the time that Templater was executed. Manipulating this string will *not* update the current file."
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "Creates a new file using a specified template or with a specified content.",
+                    "target": "Creates a new file using a specified template or with a specified content."
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "Either the template used for the new file content, or the file content as a string. If it is the template to use, you retrieve it with `tp.file.find_tfile(TEMPLATENAME)`.",
+                    "target": "Either the template used for the new file content, or the file content as a string. If it is the template to use, you retrieve it with `tp.file.find_tfile(TEMPLATENAME)`."
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "新文件的文件名，默认为“Untitled”。",
+                    "target": "新文件的文件名，默认为“Untitled”。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "是否打开新创建的文件。警告：如果使用此选项，由于命令是异步执行的，文件可能会先被打开，随后其他命令会追加到该新文件而不是之前的文件。",
+                    "target": "是否打开新创建的文件。警告：如果使用此选项，由于命令是异步执行的，文件可能会先被打开，随后其他命令会追加到该新文件而不是之前的文件。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "新文件要放置的文件夹，默认为 Obsidian 的默认位置。如果你希望文件出现在不同的文件夹中，请使用 `\"PATH/TO/FOLDERNAME\"` 或 `tp.app.vault.getAbstractFileByPath(\"PATH/TO/FOLDERNAME\")` 指定。",
+                    "target": "新文件要放置的文件夹，默认为 Obsidian 的默认位置。如果你希望文件出现在不同的文件夹中，请使用 `\"PATH/TO/FOLDERNAME\"` 或 `tp.app.vault.getAbstractFileByPath(\"PATH/TO/FOLDERNAME\")` 指定。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "Retrieves the current file's creation date.",
+                    "target": "Retrieves the current file's creation date."
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "日期格式。默认为 `\"YYYY-MM-DD HH:mm\"`。参见[格式参考](https://momentjs.com/docs/#/displaying/format/)。",
+                    "target": "日期格式。默认为 `\"YYYY-MM-DD HH:mm\"`。参见[格式参考](https://momentjs.com/docs/#/displaying/format/)。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "Sets the cursor to this location after the template has been inserted. \n\nYou can navigate between the different cursors using the configured hotkey in Obsidian settings.\n",
+                    "target": "Sets the cursor to this location after the template has been inserted. \n\nYou can navigate between the different cursors using the configured hotkey in Obsidian settings.\n"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "不同光标的跳转顺序，例如会从 1 跳到 2 再到 3，依此类推。\n如果你指定多个具有相同顺序的 tp.file.cursor，编辑器将切换为多光标模式。\n",
+                    "target": "不同光标的跳转顺序，例如会从 1 跳到 2 再到 3，依此类推。\n如果你指定多个具有相同顺序的 tp.file.cursor，编辑器将切换为多光标模式。\n"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "在文件中活动光标后追加内容。",
+                    "target": "在文件中活动光标后追加内容。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "要在活动光标后追加的内容。",
+                    "target": "要在活动光标后追加的内容。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "通过文件路径检查文件是否存在。必须提供相对于 Vault 的完整文件路径，并包含扩展名。",
+                    "target": "通过文件路径检查文件是否存在。必须提供相对于 Vault 的完整文件路径，并包含扩展名。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "要检查是否存在的文件的完整路径。",
+                    "target": "要检查是否存在的文件的完整路径。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "搜索文件并返回其 `TFile` 实例。",
+                    "target": "搜索文件并返回其 `TFile` 实例。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "我们要搜索并解析为 `TFile` 的文件名。",
+                    "target": "我们要搜索并解析为 `TFile` 的文件名。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "获取文件的文件夹名称。",
+                    "target": "获取文件的文件夹名称。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "如果设置为 `true`，返回文件夹的 vault 绝对路径。如果为 `false`，仅返回文件夹的基名（最后一部分）。默认为 `false`。",
+                    "target": "如果设置为 `true`，返回文件夹的 vault 绝对路径。如果为 `false`，仅返回文件夹的基名（最后一部分）。默认为 `false`。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "Includes the file's link content. Templates in the included content will be resolved.",
+                    "target": "Includes the file's link content. Templates in the included content will be resolved."
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "要包含的文件链接，例如 `\"[[MyFile]]\"`，或一个 TFile 对象。也支持包含段落或块。",
+                    "target": "要包含的文件链接，例如 `\"[[MyFile]]\"`，或一个 TFile 对象。也支持包含段落或块。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "获取文件的最后修改日期。",
+                    "target": "获取文件的最后修改日期。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "将文件移动到所需的 vault 位置。",
+                    "target": "将文件移动到所需的 vault 位置。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "文件新的 vault 相对路径，不含文件扩展名。注意：新路径需要包含文件夹和文件名，例如 `\"/Notes/MyNote\"`。",
+                    "target": "文件新的 vault 相对路径，不含文件扩展名。注意：新路径需要包含文件夹和文件名，例如 `\"/Notes/MyNote\"`。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "要移动的文件，默认为当前文件。",
+                    "target": "要移动的文件，默认为当前文件。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "Retrieves the file's absolute path on the system.",
+                    "target": "Retrieves the file's absolute path on the system."
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "如果设置为 `true`，仅获取 vault 的相对路径。",
+                    "target": "如果设置为 `true`，仅获取 vault 的相对路径。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "重命名文件（保留相同的文件扩展名）。",
+                    "target": "重命名文件（保留相同的文件扩展名）。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "新文件标题。",
+                    "target": "新文件标题。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "获取活动文件的文本选区。",
+                    "target": "获取活动文件的文本选区。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "获取文件的标签（字符串数组）。",
+                    "target": "获取文件的标签（字符串数组）。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "获取文件标题。",
+                    "target": "获取文件标题。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "此模块将文件的所有 frontmatter 变量暴露为变量。",
+                    "target": "此模块将文件的所有 frontmatter 变量暴露为变量。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "This module exposes hooks that allow you to execute code when a Templater event occurs.",
+                    "target": "This module exposes hooks that allow you to execute code when a Templater event occurs."
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "Hooks into when all actively running templates have finished executing. Most of the time this will be a single template, unless you are using `tp.file.include` or `tp.file.create_new`.\n\nMultiple invokations of this method will have their callback functions run in parallel.",
+                    "target": "Hooks into when all actively running templates have finished executing. Most of the time this will be a single template, unless you are using `tp.file.include` or `tp.file.create_new`.\n\nMultiple invokations of this method will have their callback functions run in parallel."
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "Callback function that will be executed when all actively running templates have finished executing.",
+                    "target": "Callback function that will be executed when all actively running templates have finished executing."
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "此模块暴露 Obsidian API 的所有函数和类。",
+                    "target": "此模块暴露 Obsidian API 的所有函数和类。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "This module contains system related functions.",
+                    "target": "This module contains system related functions."
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "获取剪贴板内容。",
+                    "target": "获取剪贴板内容。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "弹出提示模态框并返回用户输入。",
+                    "target": "弹出提示模态框并返回用户输入。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "放置在输入字段上方的文本。",
+                    "target": "放置在输入字段上方的文本。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "输入字段的默认值。",
+                    "target": "输入字段的默认值。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "如果提示被取消，则抛出错误，而不是返回 `null` 值。",
+                    "target": "如果提示被取消，则抛出错误，而不是返回 `null` 值。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "如果设置为 `true`，输入框将为多行文本区域。默认为 `false`。",
+                    "target": "如果设置为 `true`，输入框将为多行文本区域。默认为 `false`。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "If set to `true`, the default value shown when the modal opens is selected, so typing replaces it. Defaults to `false`.",
+                    "target": "If set to `true`, the default value shown when the modal opens is selected, so typing replaces it. Defaults to `false`."
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "Spawns a suggester prompt and returns the user's chosen item.",
+                    "target": "Spawns a suggester prompt and returns the user's chosen item."
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "Array of strings representing the text that will be displayed for each item in the suggester prompt. This can also be a function that maps an item to its text representation.",
+                    "target": "Array of strings representing the text that will be displayed for each item in the suggester prompt. This can also be a function that maps an item to its text representation."
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "Array containing the values of each item in the correct order.",
+                    "target": "Array containing the values of each item in the correct order."
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "提示的占位符字符串。",
+                    "target": "提示的占位符字符串。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "Limit the number of items rendered at once (useful to improve performance when displaying large lists).",
+                    "target": "Limit the number of items rendered at once (useful to improve performance when displaying large lists)."
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "Default value to initialize the suggester with.",
+                    "target": "Default value to initialize the suggester with."
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "Spawns a suggester prompt that supports selecting multiple items and returns the user's chosen items.",
+                    "target": "Spawns a suggester prompt that supports selecting multiple items and returns the user's chosen items."
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "放置在模态框顶部的文本。",
+                    "target": "放置在模态框顶部的文本。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "Default values to initialize the suggester with.",
+                    "target": "Default values to initialize the suggester with."
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "此模块包含与 Web 相关的所有内部函数（用于发起 Web 请求）。",
+                    "target": "此模块包含与 Web 相关的所有内部函数（用于发起 Web 请求）。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "Retrieves and parses a daily quote as a callout. Without arguments it uses the language configured in Obsidian (via `getLanguage()`), falling back to English. English quotes come from `https://github.com/Zachatoo/quotes-database` and Spanish quotes from `https://github.com/wulflo/frases-inventario`.",
+                    "target": "Retrieves and parses a daily quote as a callout. Without arguments it uses the language configured in Obsidian (via `getLanguage()`), falling back to English. English quotes come from `https://github.com/Zachatoo/quotes-database` and Spanish quotes from `https://github.com/wulflo/frases-inventario`."
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "Optional language code (e.g. `\"en\"`, `\"es\"`) selecting the quotes database. Defaults to Obsidian's display language, falling back to English when no database is registered for that language.",
+                    "target": "Optional language code (e.g. `\"en\"`, `\"es\"`) selecting the quotes database. Defaults to Obsidian's display language, falling back to English when no database is registered for that language."
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "从 `https://unsplash.com/` 获取一张随机图片。",
+                    "target": "从 `https://unsplash.com/` 获取一张随机图片。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "图片尺寸格式为 `<width>x<height>`。",
+                    "target": "图片尺寸格式为 `<width>x<height>`。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "将选择限制为与搜索词匹配的照片。可用逗号分隔传入多个搜索词。",
+                    "target": "将选择限制为与搜索词匹配的照片。可用逗号分隔传入多个搜索词。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "可选参数，用于在图片链接的 Markdown 中包含指定尺寸。默认为 false。",
+                    "target": "可选参数，用于在图片链接的 Markdown 中包含指定尺寸。默认为 false。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "向指定的 URL 发起 HTTP 请求。可选地，你可以指定路径以从响应中提取特定数据。",
+                    "target": "向指定的 URL 发起 HTTP 请求。可选地，你可以指定路径以从响应中提取特定数据。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "将发起 HTTP 请求的 URL。",
+                    "target": "将发起 HTTP 请求的 URL。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "响应 JSON 中用于提取特定数据的路径。",
+                    "target": "响应 JSON 中用于提取特定数据的路径。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "heading",
+                    "source": "Syntax highlighting",
+                    "target": "Syntax highlighting"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "heading",
+                    "source": "文件创建",
+                    "target": "文件创建"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "heading",
+                    "source": "Startup templates",
+                    "target": "Startup templates"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "heading",
+                    "source": "User scripts",
+                    "target": "User scripts"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "heading",
+                    "source": "User system commands",
+                    "target": "User system commands"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "内部变量和函数",
+                    "target": "内部变量和函数"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Template folder location",
+                    "target": "Template folder location"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Template hotkeys",
+                    "target": "Template hotkeys"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "自动跳转到光标",
+                    "target": "自动跳转到光标"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Jump to note content after creating note",
+                    "target": "Jump to note content after creating note"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "桌面端语法高亮",
+                    "target": "桌面端语法高亮"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "移动端语法高亮",
+                    "target": "移动端语法高亮"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Enable startup templates",
+                    "target": "Enable startup templates"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Startup templates",
+                    "target": "Startup templates"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Trigger Templater on new file creation",
+                    "target": "Trigger Templater on new file creation"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Excluded folders",
+                    "target": "Excluded folders"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Template matching mode",
+                    "target": "Template matching mode"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Folder templates",
+                    "target": "Folder templates"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "File regex templates",
+                    "target": "File regex templates"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Add folder",
+                    "target": "Add folder"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Add folder template",
+                    "target": "Add folder template"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Add file regex template",
+                    "target": "Add file regex template"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Add new startup template",
+                    "target": "Add new startup template"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "User scripts folder",
+                    "target": "User scripts folder"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "用户脚本智能感知",
+                    "target": "用户脚本智能感知"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "User scripts",
+                    "target": "User scripts"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Enable user system command functions",
+                    "target": "Enable user system command functions"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Timeout",
+                    "target": "Timeout"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Shell 二进制文件位置",
+                    "target": "Shell 二进制文件位置"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "User system command functions",
+                    "target": "User system command functions"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "添加新的用户函数",
+                    "target": "添加新的用户函数"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Open insert template modal",
+                    "target": "Open insert template modal"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Replace templates in the active file",
+                    "target": "Replace templates in the active file"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "跳转到下一个光标位置",
+                    "target": "跳转到下一个光标位置"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Create new note from template",
+                    "target": "Create new note from template"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "app",
+                    "target": "app"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "user",
+                    "target": "user"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "config",
+                    "target": "config"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "date",
+                    "target": "date"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "now",
+                    "target": "now"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "format",
+                    "target": "format"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "offset",
+                    "target": "offset"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "reference",
+                    "target": "reference"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "当前日期",
+                    "target": "当前日期"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "带格式的当前日期",
+                    "target": "带格式的当前日期"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "上周",
+                    "target": "上周"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "下周",
+                    "target": "下周"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "上个月",
+                    "target": "上个月"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "明年",
+                    "target": "明年"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "文件标题日期 + 1 天（明天）",
+                    "target": "文件标题日期 + 1 天（明天）"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "文件标题日期 - 1 天（昨天）",
+                    "target": "文件标题日期 - 1 天（昨天）"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "tomorrow",
+                    "target": "tomorrow"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "明天日期",
+                    "target": "明天日期"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "带格式的明天日期",
+                    "target": "带格式的明天日期"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "yesterday",
+                    "target": "yesterday"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "昨天日期",
+                    "target": "昨天日期"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "带格式的昨天日期",
+                    "target": "带格式的昨天日期"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "weekday",
+                    "target": "weekday"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "本周周一",
+                    "target": "本周周一"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "下周一",
+                    "target": "下周一"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "文件标题周一",
+                    "target": "文件标题周一"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "文件标题上周周一",
+                    "target": "文件标题上周周一"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "从笔记标题获取月初",
+                    "target": "从笔记标题获取月初"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "从笔记标题获取月末",
+                    "target": "从笔记标题获取月末"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "file",
+                    "target": "file"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "content",
+                    "target": "content"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "获取文件内容",
+                    "target": "获取文件内容"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "template",
+                    "target": "template"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "filename",
+                    "target": "filename"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "folder",
+                    "target": "folder"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "文件创建",
+                    "target": "文件创建"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "File creation with template",
+                    "target": "File creation with template"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "创建文件并打开创建的笔记",
+                    "target": "创建文件并打开创建的笔记"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "在当前文件夹创建文件",
+                    "target": "在当前文件夹创建文件"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "使用字符串路径在指定文件夹创建文件",
+                    "target": "使用字符串路径在指定文件夹创建文件"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "使用 TFolder 在指定文件夹创建文件",
+                    "target": "使用 TFolder 在指定文件夹创建文件"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "创建文件并将链接追加到当前笔记",
+                    "target": "创建文件并将链接追加到当前笔记"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "文件创建日期",
+                    "target": "文件创建日期"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "文件创建日期（带格式）",
+                    "target": "文件创建日期（带格式）"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "cursor",
+                    "target": "cursor"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "order",
+                    "target": "order"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "文件光标",
+                    "target": "文件光标"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "文件多光标",
+                    "target": "文件多光标"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "文件光标追加",
+                    "target": "文件光标追加"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "exists",
+                    "target": "exists"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "filepath",
+                    "target": "filepath"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "文件是否存在",
+                    "target": "文件是否存在"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "当前文件是否存在",
+                    "target": "当前文件是否存在"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "文件查找 TFile",
+                    "target": "文件查找 TFile"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "absolute",
+                    "target": "absolute"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "文件文件夹（Folder）",
+                    "target": "文件文件夹（Folder）"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "文件文件夹（Vault 绝对路径）（Path/To/Folder）",
+                    "target": "文件文件夹（Vault 绝对路径）（Path/To/Folder）"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "include",
+                    "target": "include"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "文件包含",
+                    "target": "文件包含"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "文件包含 TFile",
+                    "target": "文件包含 TFile"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "文件包含部分",
+                    "target": "文件包含部分"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "文件包含块",
+                    "target": "文件包含块"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "文件最后修改日期",
+                    "target": "文件最后修改日期"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "带格式的文件最后修改日期",
+                    "target": "带格式的文件最后修改日期"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "move",
+                    "target": "move"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "文件移动",
+                    "target": "文件移动"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "文件移动并重命名",
+                    "target": "文件移动并重命名"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "path",
+                    "target": "path"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "relative",
+                    "target": "relative"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "文件路径",
+                    "target": "文件路径"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "文件相对路径（相对于库根目录）",
+                    "target": "文件相对路径（相对于库根目录）"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "rename",
+                    "target": "rename"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "文件重命名",
+                    "target": "文件重命名"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "文件名末尾追加 2",
+                    "target": "文件名末尾追加 2"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "selection",
+                    "target": "selection"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "文件选择",
+                    "target": "文件选择"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "tags",
+                    "target": "tags"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "文件标签",
+                    "target": "文件标签"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "title",
+                    "target": "title"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "文件标题",
+                    "target": "文件标题"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "移除标题中的 Zettelkasten ID（如果以空格分隔）",
+                    "target": "移除标题中的 Zettelkasten ID（如果以空格分隔）"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "frontmatter",
+                    "target": "frontmatter"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "hooks",
+                    "target": "hooks"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "obsidian",
+                    "target": "obsidian"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "system",
+                    "target": "system"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "clipboard",
+                    "target": "clipboard"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Clipboard",
+                    "target": "Clipboard"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "prompt",
+                    "target": "prompt"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "multiline",
+                    "target": "multiline"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Prompt",
+                    "target": "Prompt"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "带默认值的提示",
+                    "target": "带默认值的提示"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "多行提示",
+                    "target": "多行提示"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Prompt with pre-selected default value",
+                    "target": "Prompt with pre-selected default value"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "重用提示的输出",
+                    "target": "重用提示的输出"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "suggester",
+                    "target": "suggester"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "items",
+                    "target": "items"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "placeholder",
+                    "target": "placeholder"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "limit",
+                    "target": "limit"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Suggester",
+                    "target": "Suggester"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "带映射函数的建议器（同上例）",
+                    "target": "带映射函数的建议器（同上例）"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "文件建议器",
+                    "target": "文件建议器"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "标签建议器",
+                    "target": "标签建议器"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "重用建议器的值",
+                    "target": "重用建议器的值"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Default value for the suggester",
+                    "target": "Default value for the suggester"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "带映射函数的多重建议器（同上例）",
+                    "target": "带映射函数的多重建议器（同上例）"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "文件多重建议器",
+                    "target": "文件多重建议器"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "标签多重建议器",
+                    "target": "标签多重建议器"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "重用多重建议器的值",
+                    "target": "重用多重建议器的值"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "web",
+                    "target": "web"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "language",
+                    "target": "language"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "每日一句",
+                    "target": "每日一句"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Daily quote in Spanish",
+                    "target": "Daily quote in Spanish"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "size",
+                    "target": "size"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "query",
+                    "target": "query"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "随机图片",
+                    "target": "随机图片"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "带尺寸的随机图片",
+                    "target": "带尺寸的随机图片"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "带尺寸和查询的随机图片",
+                    "target": "带尺寸和查询的随机图片"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "request",
+                    "target": "request"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "url",
+                    "target": "url"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "简单请求",
+                    "target": "简单请求"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "带路径的请求",
+                    "target": "带路径的请求"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "javascript",
+                    "target": "javascript"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Templater error",
+                    "target": "Templater error"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "检查控制台以获取更多信息",
+                    "target": "检查控制台以获取更多信息"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Only enable this if you trust the current and future contents of this vault, including files you may later download, copy, or sync from other people.",
+                    "target": "Only enable this if you trust the current and future contents of this vault, including files you may later download, copy, or sync from other people."
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "This setting is stored on this device only; enable it separately on each device where you use this vault.",
+                    "target": "This setting is stored on this device only; enable it separately on each device where you use this vault."
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "<% tp.user.file_name() %>",
+                    "target": "<% tp.user.file_name() %>"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "documentation",
+                    "target": "documentation"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "commands",
+                    "target": "commands"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "hotkeys",
+                    "target": "hotkeys"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "This setting is stored on this device only and must be enabled separately on each device.",
+                    "target": "This setting is stored on this device only and must be enabled separately on each device."
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "None: Do not auto apply templates. Templater will still listen for the new file creation event and replace every command it finds in the new file's content.",
+                    "target": "None: Do not auto apply templates. Templater will still listen for the new file creation event and replace every command it finds in the new file's content."
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Folder templates: Apply templates based on folder structure.",
+                    "target": "Folder templates: Apply templates based on folder structure."
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "File regex templates: Apply templates based on regex file name patterns.",
+                    "target": "File regex templates: Apply templates based on regex file name patterns."
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "参数列表：",
+                    "target": "参数列表："
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "title",
+                    "source": "Enable startup templates",
+                    "target": "Enable startup templates"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "title",
+                    "source": "Trigger Templater on new file creation",
+                    "target": "Trigger Templater on new file creation"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "title",
+                    "source": "Enable user system command functions",
+                    "target": "Enable user system command functions"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "warning",
+                    "source": "This can be dangerous if you set a startup template with unknown/unsafe content. Make sure that every startup template's content is safe.",
+                    "target": "This can be dangerous if you set a startup template with unknown/unsafe content. Make sure that every startup template's content is safe."
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "warning",
+                    "source": "This can be dangerous if you create new files with unknown / unsafe content on creation. Make sure that every new file's content is safe on creation.",
+                    "target": "This can be dangerous if you create new files with unknown / unsafe content on creation. Make sure that every new file's content is safe on creation."
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "warning",
+                    "source": "It can be dangerous to execute arbitrary system commands from untrusted sources. Only run system commands that you understand, from trusted sources.",
+                    "target": "It can be dangerous to execute arbitrary system commands from untrusted sources. Only run system commands that you understand, from trusted sources."
+                }
+            ],
+            "regex": [
+                {
+                    "source": "Notice(\"\",8e3),r=createFragment(i=>{i.createEl(\"b\",{text:\"Templater error\"}),i.createSpan({text:\":\"}),i.createEl(\"br\")",
+                    "target": "Notice(\"\",8e3),r=createFragment(i=>{i.createEl(\"b\",{text:\"Templater error\"}),i.createSpan({text:\":\"}),i.createEl(\"br\")"
+                },
+                {
+                    "source": "error(\"解析摘要部分失败\")",
+                    "target": "error(\"解析摘要部分失败\")"
+                },
+                {
+                    "source": "setButtonText(\"I understand the risks, enable\")",
+                    "target": "setButtonText(\"I understand the risks, enable\")"
+                },
+                {
+                    "source": "setTitle(\"File regex template\")",
+                    "target": "setTitle(\"File regex template\")"
+                },
+                {
+                    "source": "setName(\"文件正则表达式\")",
+                    "target": "setName(\"文件正则表达式\")"
+                },
+                {
+                    "source": "setDesc(\"Regex to match on. Tests against full file path relative to the root of the vault, including file extension.\")",
+                    "target": "setDesc(\"Regex to match on. Tests against full file path relative to the root of the vault, including file extension.\")"
+                },
+                {
+                    "source": "setPlaceholder(\"文件正则表达式\")",
+                    "target": "setPlaceholder(\"文件正则表达式\")"
+                },
+                {
+                    "source": "setDesc(\"Template to apply on match.\")",
+                    "target": "setDesc(\"Template to apply on match.\")"
+                },
+                {
+                    "source": "setTitle(\"Folder template\")",
+                    "target": "setTitle(\"Folder template\")"
+                },
+                {
+                    "source": "setDesc(\"Folder to match on. Includes subfolders of this folder.\")",
+                    "target": "setDesc(\"Folder to match on. Includes subfolders of this folder.\")"
+                },
+                {
+                    "source": "setTitle(\"Add exclusion\")",
+                    "target": "setTitle(\"Add exclusion\")"
+                },
+                {
+                    "source": "setDesc(\"Enter a path, e.g. meta/templates\")",
+                    "target": "setDesc(\"Enter a path, e.g. meta/templates\")"
+                },
+                {
+                    "source": "setTitle(\"Add startup template\")",
+                    "target": "setTitle(\"Add startup template\")"
+                },
+                {
+                    "source": "setDesc(\"Enter a template path, e.g. meta/templates/daily.md\")",
+                    "target": "setDesc(\"Enter a template path, e.g. meta/templates/daily.md\")"
+                },
+                {
+                    "source": "setTitle(\"User function\")",
+                    "target": "setTitle(\"User function\")"
+                },
+                {
+                    "source": "setName(\"函数名称\")",
+                    "target": "setName(\"函数名称\")"
+                },
+                {
+                    "source": "setPlaceholder(\"函数名称\")",
+                    "target": "setPlaceholder(\"函数名称\")"
+                },
+                {
+                    "source": "setName(\"System command\")",
+                    "target": "setName(\"System command\")"
+                },
+                {
+                    "source": "setPlaceholder(\"System command\")",
+                    "target": "setPlaceholder(\"System command\")"
+                },
+                {
+                    "source": "setName(\"No templates folder set. Please set the template folder location on the previous page.\")",
+                    "target": "setName(\"No templates folder set. Please set the template folder location on the previous page.\")"
+                },
+                {
+                    "source": "setName(\"No templates found in the templates folder.\")",
+                    "target": "setName(\"No templates found in the templates folder.\")"
+                },
+                {
+                    "source": "setTooltip(\"Open user scripts folder\")",
+                    "target": "setTooltip(\"Open user scripts folder\")"
+                },
+                {
+                    "source": "setPlaceholder(\"Type name of a template...\")",
+                    "target": "setPlaceholder(\"Type name of a template...\")"
+                },
+                {
+                    "source": "setPlaceholder(\"在此输入文本\")",
+                    "target": "setPlaceholder(\"在此输入文本\")"
+                },
+                {
+                    "source": "setTitle(\"Create new note from template\")",
+                    "target": "setTitle(\"Create new note from template\")"
+                },
+                {
+                    "source": "Notice(\"Templater: The following settings were reset because they are now device-local: \"+i.join(\", \")",
+                    "target": "Notice(\"Templater: The following settings were reset because they are now device-local: \"+i.join(\", \")"
+                },
+                {
+                    "source": "name: \"+i);for(var n=0,a=r;n<a.length;n++){var s=a[n];if(!e._nodeKindRegExp.test(s.docNodeKind))throw new Error(\"",
+                    "target": "name: \"+i);for(var n=0,a=r;n<a.length;n++){var s=a[n];if(!e._nodeKindRegExp.test(s.docNodeKind))throw new Error(\""
+                },
+                {
+                    "source": "name: \"+m:\"",
+                    "target": "name: \"+m:\""
+                },
+                {
+                    "source": "name: \",s);var u=this._tryReadSpacingAndNewlines(t);if(t.peekTokenKind()!==f.GreaterThan){var l=this._createFailureForToken(t,w.HtmlTagMissingGreaterThan,\"",
+                    "target": "name: \",s);var u=this._tryReadSpacingAndNewlines(t);if(t.peekTokenKind()!==f.GreaterThan){var l=this._createFailureForToken(t,w.HtmlTagMissingGreaterThan,\""
+                },
+                {
+                    "source": "text:\"Templater error\"",
+                    "target": "text:\"Templater error\""
+                },
+                {
+                    "source": "text:\"检查控制台以获取更多信息\"",
+                    "target": "text:\"检查控制台以获取更多信息\""
+                },
+                {
+                    "source": "text:\"Only enable this if you trust the current and future contents of this vault, including files you may later download, copy, or sync from other people.\"",
+                    "target": "text:\"Only enable this if you trust the current and future contents of this vault, including files you may later download, copy, or sync from other people.\""
+                },
+                {
+                    "source": "text:\"This setting is stored on this device only; enable it separately on each device where you use this vault.\"",
+                    "target": "text:\"This setting is stored on this device only; enable it separately on each device where you use this vault.\""
+                },
+                {
+                    "source": "text:\"<% tp.user.file_name() %>\"",
+                    "target": "text:\"<% tp.user.file_name() %>\""
+                },
+                {
+                    "source": "name:\"内部变量和函数\"",
+                    "target": "name:\"内部变量和函数\""
+                },
+                {
+                    "source": "name:\"Template folder location\"",
+                    "target": "name:\"Template folder location\""
+                },
+                {
+                    "source": "name:\"Template hotkeys\"",
+                    "target": "name:\"Template hotkeys\""
+                },
+                {
+                    "source": "name:\"自动跳转到光标\"",
+                    "target": "name:\"自动跳转到光标\""
+                },
+                {
+                    "source": "name:\"Jump to note content after creating note\"",
+                    "target": "name:\"Jump to note content after creating note\""
+                },
+                {
+                    "source": "name:\"桌面端语法高亮\"",
+                    "target": "name:\"桌面端语法高亮\""
+                },
+                {
+                    "source": "name:\"移动端语法高亮\"",
+                    "target": "name:\"移动端语法高亮\""
+                },
+                {
+                    "source": "name:\"Enable startup templates\"",
+                    "target": "name:\"Enable startup templates\""
+                },
+                {
+                    "source": "text:\"This setting is stored on this device only and must be enabled separately on each device.\"",
+                    "target": "text:\"This setting is stored on this device only and must be enabled separately on each device.\""
+                },
+                {
+                    "source": "name:\"Startup templates\"",
+                    "target": "name:\"Startup templates\""
+                },
+                {
+                    "source": "text:\"None: Do not auto apply templates. Templater will still listen for the new file creation event and replace every command it finds in the new file's content.\"",
+                    "target": "text:\"None: Do not auto apply templates. Templater will still listen for the new file creation event and replace every command it finds in the new file's content.\""
+                },
+                {
+                    "source": "text:\"Folder templates: Apply templates based on folder structure.\"",
+                    "target": "text:\"Folder templates: Apply templates based on folder structure.\""
+                },
+                {
+                    "source": "text:\"File regex templates: Apply templates based on regex file name patterns.\"",
+                    "target": "text:\"File regex templates: Apply templates based on regex file name patterns.\""
+                },
+                {
+                    "source": "name:\"Trigger Templater on new file creation\"",
+                    "target": "name:\"Trigger Templater on new file creation\""
+                },
+                {
+                    "source": "name:\"Excluded folders\"",
+                    "target": "name:\"Excluded folders\""
+                },
+                {
+                    "source": "name:\"Template matching mode\"",
+                    "target": "name:\"Template matching mode\""
+                },
+                {
+                    "source": "name:\"Folder templates\"",
+                    "target": "name:\"Folder templates\""
+                },
+                {
+                    "source": "name:\"File regex templates\"",
+                    "target": "name:\"File regex templates\""
+                },
+                {
+                    "source": "name:\"Add folder\"",
+                    "target": "name:\"Add folder\""
+                },
+                {
+                    "source": "name:\"Add folder template\"",
+                    "target": "name:\"Add folder template\""
+                },
+                {
+                    "source": "name:\"Add file regex template\"",
+                    "target": "name:\"Add file regex template\""
+                },
+                {
+                    "source": "name:\"Add new startup template\"",
+                    "target": "name:\"Add new startup template\""
+                },
+                {
+                    "source": "name:\"User scripts folder\"",
+                    "target": "name:\"User scripts folder\""
+                },
+                {
+                    "source": "name:\"用户脚本智能感知\"",
+                    "target": "name:\"用户脚本智能感知\""
+                },
+                {
+                    "source": "name:\"User scripts\"",
+                    "target": "name:\"User scripts\""
+                },
+                {
+                    "source": "name:\"Enable user system command functions\"",
+                    "target": "name:\"Enable user system command functions\""
+                },
+                {
+                    "source": "name:\"Shell 二进制文件位置\"",
+                    "target": "name:\"Shell 二进制文件位置\""
+                },
+                {
+                    "source": "name:\"User system command functions\"",
+                    "target": "name:\"User system command functions\""
+                },
+                {
+                    "source": "name:\"添加新的用户函数\"",
+                    "target": "name:\"添加新的用户函数\""
+                },
+                {
+                    "source": "name:\"Open insert template modal\"",
+                    "target": "name:\"Open insert template modal\""
+                },
+                {
+                    "source": "name:\"Replace templates in the active file\"",
+                    "target": "name:\"Replace templates in the active file\""
+                },
+                {
+                    "source": "name:\"跳转到下一个光标位置\"",
+                    "target": "name:\"跳转到下一个光标位置\""
+                },
+                {
+                    "source": "name:\"Create new note from template\"",
+                    "target": "name:\"Create new note from template\""
+                },
+                {
+                    "source": "name:`Insert ${n}`",
+                    "target": "name:`Insert ${n}`"
+                },
+                {
+                    "source": "name:`Create ${n}`",
+                    "target": "name:`Create ${n}`"
+                },
+                {
+                    "source": "description:\"Template file path (relative to vault root or templates folder)\"",
+                    "target": "description:\"Template file path (relative to vault root or templates folder)\""
+                },
+                {
+                    "source": "description:\"Output file path (relative to vault root)\"",
+                    "target": "description:\"Output file path (relative to vault root)\""
+                },
+                {
+                    "source": "description:\"Open the created file in the UI\"",
+                    "target": "description:\"Open the created file in the UI\""
+                },
+                {
+                    "source": "description:\"此模块暴露应用实例。优先使用此实例而非全局应用实例。\"",
+                    "target": "description:\"此模块暴露应用实例。优先使用此实例而非全局应用实例。\""
+                },
+                {
+                    "source": "description:\"此模块暴露自定义脚本，你可在脚本文件夹位置自行编写。\"",
+                    "target": "description:\"此模块暴露自定义脚本，你可在脚本文件夹位置自行编写。\""
+                },
+                {
+                    "source": "description:`This module exposes Templater's running configuration.\n\nThis is mostly useful when writing scripts requiring some context information.\n`",
+                    "target": "description:`This module exposes Templater's running configuration.\n\nThis is mostly useful when writing scripts requiring some context information.\n`"
+                },
+                {
+                    "source": "description:\"The `TFile` object representing the template file.\"",
+                    "target": "description:\"The `TFile` object representing the template file.\""
+                },
+                {
+                    "source": "description:\"The `TFile` object representing the target file where the template will be inserted.\"",
+                    "target": "description:\"The `TFile` object representing the target file where the template will be inserted.\""
+                },
+                {
+                    "source": "description:\"The `RunMode`, representing the way Templater was launched (Create new from template, Append to active file, ...).\"",
+                    "target": "description:\"The `RunMode`, representing the way Templater was launched (Create new from template, Append to active file, ...).\""
+                },
+                {
+                    "source": "description:\"The active file (if existing) when launching Templater.\"",
+                    "target": "description:\"The active file (if existing) when launching Templater.\""
+                },
+                {
+                    "source": "description:\"此模块包含所有与日期相关的内部函数。\"",
+                    "target": "description:\"此模块包含所有与日期相关的内部函数。\""
+                },
+                {
+                    "source": "description:\"获取日期。\"",
+                    "target": "description:\"获取日期。\""
+                },
+                {
+                    "source": "description:\"用于偏移日期的时长。如果提供数字，时长将以天为单位加到日期上。你也可以使用 ISO 8601 格式的字符串来指定偏移量。\"",
+                    "target": "description:\"用于偏移日期的时长。如果提供数字，时长将以天为单位加到日期上。你也可以使用 ISO 8601 格式的字符串来指定偏移量。\""
+                },
+                {
+                    "source": "description:\"The date to use instead of today's date, e.g. set this to the note's title.\"",
+                    "target": "description:\"The date to use instead of today's date, e.g. set this to the note's title.\""
+                },
+                {
+                    "source": "description:\"The format for the reference date. Refer to the [Momentjs format reference](https://momentjs.com/docs/#/displaying/format/).\"",
+                    "target": "description:\"The format for the reference date. Refer to the [Momentjs format reference](https://momentjs.com/docs/#/displaying/format/).\""
+                },
+                {
+                    "source": "name:\"当前日期\"",
+                    "target": "name:\"当前日期\""
+                },
+                {
+                    "source": "name:\"带格式的当前日期\"",
+                    "target": "name:\"带格式的当前日期\""
+                },
+                {
+                    "source": "name:\"上周\"",
+                    "target": "name:\"上周\""
+                },
+                {
+                    "source": "name:\"下周\"",
+                    "target": "name:\"下周\""
+                },
+                {
+                    "source": "name:\"上个月\"",
+                    "target": "name:\"上个月\""
+                },
+                {
+                    "source": "name:\"明年\"",
+                    "target": "name:\"明年\""
+                },
+                {
+                    "source": "name:\"文件标题日期 + 1 天（明天）\"",
+                    "target": "name:\"文件标题日期 + 1 天（明天）\""
+                },
+                {
+                    "source": "name:\"文件标题日期 - 1 天（昨天）\"",
+                    "target": "name:\"文件标题日期 - 1 天（昨天）\""
+                },
+                {
+                    "source": "description:\"获取明天的日期。\"",
+                    "target": "description:\"获取明天的日期。\""
+                },
+                {
+                    "source": "name:\"明天日期\"",
+                    "target": "name:\"明天日期\""
+                },
+                {
+                    "source": "name:\"带格式的明天日期\"",
+                    "target": "name:\"带格式的明天日期\""
+                },
+                {
+                    "source": "description:\"获取昨天的日期。\"",
+                    "target": "description:\"获取昨天的日期。\""
+                },
+                {
+                    "source": "name:\"昨天日期\"",
+                    "target": "name:\"昨天日期\""
+                },
+                {
+                    "source": "name:\"带格式的昨天日期\"",
+                    "target": "name:\"带格式的昨天日期\""
+                },
+                {
+                    "source": "description:\"周几的数字。如果本地化将周一设为一周的第一天，则 `0` 表示周一，`-7` 表示上周的那一天。\"",
+                    "target": "description:\"周几的数字。如果本地化将周一设为一周的第一天，则 `0` 表示周一，`-7` 表示上周的那一天。\""
+                },
+                {
+                    "source": "description:\"The reference date to use instead of today, e.g. set this to the note's title.\"",
+                    "target": "description:\"The reference date to use instead of today, e.g. set this to the note's title.\""
+                },
+                {
+                    "source": "name:\"本周周一\"",
+                    "target": "name:\"本周周一\""
+                },
+                {
+                    "source": "name:\"下周一\"",
+                    "target": "name:\"下周一\""
+                },
+                {
+                    "source": "name:\"文件标题周一\"",
+                    "target": "name:\"文件标题周一\""
+                },
+                {
+                    "source": "name:\"文件标题上周周一\"",
+                    "target": "name:\"文件标题上周周一\""
+                },
+                {
+                    "source": "name:\"从笔记标题获取月初\"",
+                    "target": "name:\"从笔记标题获取月初\""
+                },
+                {
+                    "source": "name:\"从笔记标题获取月末\"",
+                    "target": "name:\"从笔记标题获取月末\""
+                },
+                {
+                    "source": "description:\"此模块包含与文件相关的所有内部函数。\"",
+                    "target": "description:\"此模块包含与文件相关的所有内部函数。\""
+                },
+                {
+                    "source": "description:\"The string contents of the file at the time that Templater was executed. Manipulating this string will *not* update the current file.\"",
+                    "target": "description:\"The string contents of the file at the time that Templater was executed. Manipulating this string will *not* update the current file.\""
+                },
+                {
+                    "source": "name:\"获取文件内容\"",
+                    "target": "name:\"获取文件内容\""
+                },
+                {
+                    "source": "description:\"Creates a new file using a specified template or with a specified content.\"",
+                    "target": "description:\"Creates a new file using a specified template or with a specified content.\""
+                },
+                {
+                    "source": "description:\"Either the template used for the new file content, or the file content as a string. If it is the template to use, you retrieve it with `tp.file.find_tfile(TEMPLATENAME)`.\"",
+                    "target": "description:\"Either the template used for the new file content, or the file content as a string. If it is the template to use, you retrieve it with `tp.file.find_tfile(TEMPLATENAME)`.\""
+                },
+                {
+                    "source": "description:\"新文件的文件名，默认为“Untitled”。\"",
+                    "target": "description:\"新文件的文件名，默认为“Untitled”。\""
+                },
+                {
+                    "source": "description:\"是否打开新创建的文件。警告：如果使用此选项，由于命令是异步执行的，文件可能会先被打开，随后其他命令会追加到该新文件而不是之前的文件。\"",
+                    "target": "description:\"是否打开新创建的文件。警告：如果使用此选项，由于命令是异步执行的，文件可能会先被打开，随后其他命令会追加到该新文件而不是之前的文件。\""
+                },
+                {
+                    "source": "name:\"文件创建\"",
+                    "target": "name:\"文件创建\""
+                },
+                {
+                    "source": "name:\"File creation with template\"",
+                    "target": "name:\"File creation with template\""
+                },
+                {
+                    "source": "name:\"创建文件并打开创建的笔记\"",
+                    "target": "name:\"创建文件并打开创建的笔记\""
+                },
+                {
+                    "source": "name:\"在当前文件夹创建文件\"",
+                    "target": "name:\"在当前文件夹创建文件\""
+                },
+                {
+                    "source": "name:\"使用字符串路径在指定文件夹创建文件\"",
+                    "target": "name:\"使用字符串路径在指定文件夹创建文件\""
+                },
+                {
+                    "source": "name:\"使用 TFolder 在指定文件夹创建文件\"",
+                    "target": "name:\"使用 TFolder 在指定文件夹创建文件\""
+                },
+                {
+                    "source": "name:\"创建文件并将链接追加到当前笔记\"",
+                    "target": "name:\"创建文件并将链接追加到当前笔记\""
+                },
+                {
+                    "source": "description:\"Retrieves the current file's creation date.\"",
+                    "target": "description:\"Retrieves the current file's creation date.\""
+                },
+                {
+                    "source": "name:\"文件创建日期\"",
+                    "target": "name:\"文件创建日期\""
+                },
+                {
+                    "source": "name:\"文件创建日期（带格式）\"",
+                    "target": "name:\"文件创建日期（带格式）\""
+                },
+                {
+                    "source": "description:`Sets the cursor to this location after the template has been inserted. \n\nYou can navigate between the different cursors using the configured hotkey in Obsidian settings.\n`",
+                    "target": "description:`Sets the cursor to this location after the template has been inserted. \n\nYou can navigate between the different cursors using the configured hotkey in Obsidian settings.\n`"
+                },
+                {
+                    "source": "name:\"文件光标\"",
+                    "target": "name:\"文件光标\""
+                },
+                {
+                    "source": "name:\"文件多光标\"",
+                    "target": "name:\"文件多光标\""
+                },
+                {
+                    "source": "description:\"在文件中活动光标后追加内容。\"",
+                    "target": "description:\"在文件中活动光标后追加内容。\""
+                },
+                {
+                    "source": "description:\"要在活动光标后追加的内容。\"",
+                    "target": "description:\"要在活动光标后追加的内容。\""
+                },
+                {
+                    "source": "name:\"文件光标追加\"",
+                    "target": "name:\"文件光标追加\""
+                },
+                {
+                    "source": "description:\"通过文件路径检查文件是否存在。必须提供相对于 Vault 的完整文件路径，并包含扩展名。\"",
+                    "target": "description:\"通过文件路径检查文件是否存在。必须提供相对于 Vault 的完整文件路径，并包含扩展名。\""
+                },
+                {
+                    "source": "description:\"要检查是否存在的文件的完整路径。\"",
+                    "target": "description:\"要检查是否存在的文件的完整路径。\""
+                },
+                {
+                    "source": "name:\"文件是否存在\"",
+                    "target": "name:\"文件是否存在\""
+                },
+                {
+                    "source": "name:\"当前文件是否存在\"",
+                    "target": "name:\"当前文件是否存在\""
+                },
+                {
+                    "source": "description:\"搜索文件并返回其 `TFile` 实例。\"",
+                    "target": "description:\"搜索文件并返回其 `TFile` 实例。\""
+                },
+                {
+                    "source": "description:\"我们要搜索并解析为 `TFile` 的文件名。\"",
+                    "target": "description:\"我们要搜索并解析为 `TFile` 的文件名。\""
+                },
+                {
+                    "source": "name:\"文件查找 TFile\"",
+                    "target": "name:\"文件查找 TFile\""
+                },
+                {
+                    "source": "description:\"获取文件的文件夹名称。\"",
+                    "target": "description:\"获取文件的文件夹名称。\""
+                },
+                {
+                    "source": "description:\"如果设置为 `true`，返回文件夹的 vault 绝对路径。如果为 `false`，仅返回文件夹的基名（最后一部分）。默认为 `false`。\"",
+                    "target": "description:\"如果设置为 `true`，返回文件夹的 vault 绝对路径。如果为 `false`，仅返回文件夹的基名（最后一部分）。默认为 `false`。\""
+                },
+                {
+                    "source": "name:\"文件文件夹（Folder）\"",
+                    "target": "name:\"文件文件夹（Folder）\""
+                },
+                {
+                    "source": "name:\"文件文件夹（Vault 绝对路径）（Path/To/Folder）\"",
+                    "target": "name:\"文件文件夹（Vault 绝对路径）（Path/To/Folder）\""
+                },
+                {
+                    "source": "description:\"Includes the file's link content. Templates in the included content will be resolved.\"",
+                    "target": "description:\"Includes the file's link content. Templates in the included content will be resolved.\""
+                },
+                {
+                    "source": "name:\"文件包含\"",
+                    "target": "name:\"文件包含\""
+                },
+                {
+                    "source": "name:\"文件包含 TFile\"",
+                    "target": "name:\"文件包含 TFile\""
+                },
+                {
+                    "source": "name:\"文件包含部分\"",
+                    "target": "name:\"文件包含部分\""
+                },
+                {
+                    "source": "name:\"文件包含块\"",
+                    "target": "name:\"文件包含块\""
+                },
+                {
+                    "source": "description:\"获取文件的最后修改日期。\"",
+                    "target": "description:\"获取文件的最后修改日期。\""
+                },
+                {
+                    "source": "name:\"文件最后修改日期\"",
+                    "target": "name:\"文件最后修改日期\""
+                },
+                {
+                    "source": "name:\"带格式的文件最后修改日期\"",
+                    "target": "name:\"带格式的文件最后修改日期\""
+                },
+                {
+                    "source": "description:\"将文件移动到所需的 vault 位置。\"",
+                    "target": "description:\"将文件移动到所需的 vault 位置。\""
+                },
+                {
+                    "source": "description:\"要移动的文件，默认为当前文件。\"",
+                    "target": "description:\"要移动的文件，默认为当前文件。\""
+                },
+                {
+                    "source": "name:\"文件移动\"",
+                    "target": "name:\"文件移动\""
+                },
+                {
+                    "source": "name:\"文件移动并重命名\"",
+                    "target": "name:\"文件移动并重命名\""
+                },
+                {
+                    "source": "description:\"Retrieves the file's absolute path on the system.\"",
+                    "target": "description:\"Retrieves the file's absolute path on the system.\""
+                },
+                {
+                    "source": "description:\"如果设置为 `true`，仅获取 vault 的相对路径。\"",
+                    "target": "description:\"如果设置为 `true`，仅获取 vault 的相对路径。\""
+                },
+                {
+                    "source": "name:\"文件路径\"",
+                    "target": "name:\"文件路径\""
+                },
+                {
+                    "source": "name:\"文件相对路径（相对于库根目录）\"",
+                    "target": "name:\"文件相对路径（相对于库根目录）\""
+                },
+                {
+                    "source": "description:\"重命名文件（保留相同的文件扩展名）。\"",
+                    "target": "description:\"重命名文件（保留相同的文件扩展名）。\""
+                },
+                {
+                    "source": "description:\"新文件标题。\"",
+                    "target": "description:\"新文件标题。\""
+                },
+                {
+                    "source": "name:\"文件重命名\"",
+                    "target": "name:\"文件重命名\""
+                },
+                {
+                    "source": "description:\"获取活动文件的文本选区。\"",
+                    "target": "description:\"获取活动文件的文本选区。\""
+                },
+                {
+                    "source": "name:\"文件选择\"",
+                    "target": "name:\"文件选择\""
+                },
+                {
+                    "source": "description:\"获取文件的标签（字符串数组）。\"",
+                    "target": "description:\"获取文件的标签（字符串数组）。\""
+                },
+                {
+                    "source": "name:\"文件标签\"",
+                    "target": "name:\"文件标签\""
+                },
+                {
+                    "source": "description:\"获取文件标题。\"",
+                    "target": "description:\"获取文件标题。\""
+                },
+                {
+                    "source": "name:\"文件标题\"",
+                    "target": "name:\"文件标题\""
+                },
+                {
+                    "source": "name:\"移除标题中的 Zettelkasten ID（如果以空格分隔）\"",
+                    "target": "name:\"移除标题中的 Zettelkasten ID（如果以空格分隔）\""
+                },
+                {
+                    "source": "description:\"此模块将文件的所有 frontmatter 变量暴露为变量。\"",
+                    "target": "description:\"此模块将文件的所有 frontmatter 变量暴露为变量。\""
+                },
+                {
+                    "source": "description:\"This module exposes hooks that allow you to execute code when a Templater event occurs.\"",
+                    "target": "description:\"This module exposes hooks that allow you to execute code when a Templater event occurs.\""
+                },
+                {
+                    "source": "description:\"Callback function that will be executed when all actively running templates have finished executing.\"",
+                    "target": "description:\"Callback function that will be executed when all actively running templates have finished executing.\""
+                },
+                {
+                    "source": "description:\"此模块暴露 Obsidian API 的所有函数和类。\"",
+                    "target": "description:\"此模块暴露 Obsidian API 的所有函数和类。\""
+                },
+                {
+                    "source": "description:\"This module contains system related functions.\"",
+                    "target": "description:\"This module contains system related functions.\""
+                },
+                {
+                    "source": "description:\"获取剪贴板内容。\"",
+                    "target": "description:\"获取剪贴板内容。\""
+                },
+                {
+                    "source": "description:\"弹出提示模态框并返回用户输入。\"",
+                    "target": "description:\"弹出提示模态框并返回用户输入。\""
+                },
+                {
+                    "source": "description:\"放置在输入字段上方的文本。\"",
+                    "target": "description:\"放置在输入字段上方的文本。\""
+                },
+                {
+                    "source": "description:\"输入字段的默认值。\"",
+                    "target": "description:\"输入字段的默认值。\""
+                },
+                {
+                    "source": "description:\"如果提示被取消，则抛出错误，而不是返回 `null` 值。\"",
+                    "target": "description:\"如果提示被取消，则抛出错误，而不是返回 `null` 值。\""
+                },
+                {
+                    "source": "description:\"如果设置为 `true`，输入框将为多行文本区域。默认为 `false`。\"",
+                    "target": "description:\"如果设置为 `true`，输入框将为多行文本区域。默认为 `false`。\""
+                },
+                {
+                    "source": "description:\"If set to `true`, the default value shown when the modal opens is selected, so typing replaces it. Defaults to `false`.\"",
+                    "target": "description:\"If set to `true`, the default value shown when the modal opens is selected, so typing replaces it. Defaults to `false`.\""
+                },
+                {
+                    "source": "name:\"带默认值的提示\"",
+                    "target": "name:\"带默认值的提示\""
+                },
+                {
+                    "source": "name:\"多行提示\"",
+                    "target": "name:\"多行提示\""
+                },
+                {
+                    "source": "name:\"Prompt with pre-selected default value\"",
+                    "target": "name:\"Prompt with pre-selected default value\""
+                },
+                {
+                    "source": "name:\"重用提示的输出\"",
+                    "target": "name:\"重用提示的输出\""
+                },
+                {
+                    "source": "description:\"Spawns a suggester prompt and returns the user's chosen item.\"",
+                    "target": "description:\"Spawns a suggester prompt and returns the user's chosen item.\""
+                },
+                {
+                    "source": "description:\"Array of strings representing the text that will be displayed for each item in the suggester prompt. This can also be a function that maps an item to its text representation.\"",
+                    "target": "description:\"Array of strings representing the text that will be displayed for each item in the suggester prompt. This can also be a function that maps an item to its text representation.\""
+                },
+                {
+                    "source": "description:\"Array containing the values of each item in the correct order.\"",
+                    "target": "description:\"Array containing the values of each item in the correct order.\""
+                },
+                {
+                    "source": "description:\"提示的占位符字符串。\"",
+                    "target": "description:\"提示的占位符字符串。\""
+                },
+                {
+                    "source": "description:\"Limit the number of items rendered at once (useful to improve performance when displaying large lists).\"",
+                    "target": "description:\"Limit the number of items rendered at once (useful to improve performance when displaying large lists).\""
+                },
+                {
+                    "source": "description:\"Default value to initialize the suggester with.\"",
+                    "target": "description:\"Default value to initialize the suggester with.\""
+                },
+                {
+                    "source": "name:\"带映射函数的建议器（同上例）\"",
+                    "target": "name:\"带映射函数的建议器（同上例）\""
+                },
+                {
+                    "source": "name:\"文件建议器\"",
+                    "target": "name:\"文件建议器\""
+                },
+                {
+                    "source": "name:\"标签建议器\"",
+                    "target": "name:\"标签建议器\""
+                },
+                {
+                    "source": "name:\"重用建议器的值\"",
+                    "target": "name:\"重用建议器的值\""
+                },
+                {
+                    "source": "name:\"Default value for the suggester\"",
+                    "target": "name:\"Default value for the suggester\""
+                },
+                {
+                    "source": "description:\"Spawns a suggester prompt that supports selecting multiple items and returns the user's chosen items.\"",
+                    "target": "description:\"Spawns a suggester prompt that supports selecting multiple items and returns the user's chosen items.\""
+                },
+                {
+                    "source": "description:\"放置在模态框顶部的文本。\"",
+                    "target": "description:\"放置在模态框顶部的文本。\""
+                },
+                {
+                    "source": "description:\"Default values to initialize the suggester with.\"",
+                    "target": "description:\"Default values to initialize the suggester with.\""
+                },
+                {
+                    "source": "name:\"带映射函数的多重建议器（同上例）\"",
+                    "target": "name:\"带映射函数的多重建议器（同上例）\""
+                },
+                {
+                    "source": "name:\"文件多重建议器\"",
+                    "target": "name:\"文件多重建议器\""
+                },
+                {
+                    "source": "name:\"标签多重建议器\"",
+                    "target": "name:\"标签多重建议器\""
+                },
+                {
+                    "source": "name:\"重用多重建议器的值\"",
+                    "target": "name:\"重用多重建议器的值\""
+                },
+                {
+                    "source": "description:\"此模块包含与 Web 相关的所有内部函数（用于发起 Web 请求）。\"",
+                    "target": "description:\"此模块包含与 Web 相关的所有内部函数（用于发起 Web 请求）。\""
+                },
+                {
+                    "source": "name:\"每日一句\"",
+                    "target": "name:\"每日一句\""
+                },
+                {
+                    "source": "name:\"Daily quote in Spanish\"",
+                    "target": "name:\"Daily quote in Spanish\""
+                },
+                {
+                    "source": "description:\"从 `https://unsplash.com/` 获取一张随机图片。\"",
+                    "target": "description:\"从 `https://unsplash.com/` 获取一张随机图片。\""
+                },
+                {
+                    "source": "description:\"图片尺寸格式为 `<width>x<height>`。\"",
+                    "target": "description:\"图片尺寸格式为 `<width>x<height>`。\""
+                },
+                {
+                    "source": "description:\"将选择限制为与搜索词匹配的照片。可用逗号分隔传入多个搜索词。\"",
+                    "target": "description:\"将选择限制为与搜索词匹配的照片。可用逗号分隔传入多个搜索词。\""
+                },
+                {
+                    "source": "description:\"可选参数，用于在图片链接的 Markdown 中包含指定尺寸。默认为 false。\"",
+                    "target": "description:\"可选参数，用于在图片链接的 Markdown 中包含指定尺寸。默认为 false。\""
+                },
+                {
+                    "source": "name:\"随机图片\"",
+                    "target": "name:\"随机图片\""
+                },
+                {
+                    "source": "name:\"带尺寸的随机图片\"",
+                    "target": "name:\"带尺寸的随机图片\""
+                },
+                {
+                    "source": "name:\"带尺寸和查询的随机图片\"",
+                    "target": "name:\"带尺寸和查询的随机图片\""
+                },
+                {
+                    "source": "description:\"向指定的 URL 发起 HTTP 请求。可选地，你可以指定路径以从响应中提取特定数据。\"",
+                    "target": "description:\"向指定的 URL 发起 HTTP 请求。可选地，你可以指定路径以从响应中提取特定数据。\""
+                },
+                {
+                    "source": "description:\"将发起 HTTP 请求的 URL。\"",
+                    "target": "description:\"将发起 HTTP 请求的 URL。\""
+                },
+                {
+                    "source": "description:\"响应 JSON 中用于提取特定数据的路径。\"",
+                    "target": "description:\"响应 JSON 中用于提取特定数据的路径。\""
+                },
+                {
+                    "source": "name:\"简单请求\"",
+                    "target": "name:\"简单请求\""
+                },
+                {
+                    "source": "name:\"带路径的请求\"",
+                    "target": "name:\"带路径的请求\""
+                },
+                {
+                    "source": "text:\"参数列表：\"",
+                    "target": "text:\"参数列表：\""
+                }
+            ]
+        }
+    }
+}

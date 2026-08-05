@@ -1,0 +1,400 @@
+{
+    "schemaVersion": 1,
+    "metadata": {
+        "plugin": "word-reader",
+        "version": "1.0.0",
+        "title": "Office Reader",
+        "description": "Office Reader Localization & Tweaks",
+        "language": "zh-cn",
+        "supportedVersions": "3.3.0",
+        "author": ""
+    },
+    "dict": {
+        "main.js": {
+            "ast": [
+                {
+                    "type": "AssignmentExpression",
+                    "name": "innerHTML",
+                    "source": "&nbsp;",
+                    "target": "&nbsp;"
+                },
+                {
+                    "type": "AssignmentExpression",
+                    "name": "innerHTML",
+                    "source": "&emsp;",
+                    "target": "&emsp;"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "en",
+                    "target": "en"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "button",
+                    "target": "button"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "ul",
+                    "target": "ul"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "li",
+                    "target": "li"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "details",
+                    "target": "details"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "summary",
+                    "target": "summary"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "pre",
+                    "target": "pre"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "input",
+                    "target": "input"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "img",
+                    "target": "img"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "datalist",
+                    "target": "datalist"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "textarea",
+                    "target": "textarea"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "option",
+                    "target": "option"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "unexpected end of input",
+                    "target": "unexpected end of input"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "Unclosed comment",
+                    "target": "Unclosed comment"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "invalid doc source",
+                    "target": "invalid doc source"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "Office Reader could not save plugin data",
+                    "target": "Office Reader could not save plugin data"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "body",
+                    "source": "This plugin renders .docx files directly in Obsidian. The older .doc format is a different binary Word format, so it cannot be rendered safely here.",
+                    "target": "This plugin renders .docx files directly in Obsidian. The older .doc format is a different binary Word format, so it cannot be rendered safely here."
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "body",
+                    "source": "本插件可以在 Obsidian 内直接渲染 .docx 文件。旧版 .doc 是另一种二进制 Word 格式，不能在这里安全渲染。",
+                    "target": "本插件可以在 Obsidian 内直接渲染 .docx 文件。旧版 .doc 是另一种二进制 Word 格式，不能在这里安全渲染。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "body",
+                    "source": "Binary .xls files cannot be rendered safely inside Obsidian.",
+                    "target": "Binary .xls files cannot be rendered safely inside Obsidian."
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "body",
+                    "source": "无法在 Obsidian 内安全渲染二进制 .xls 文件。",
+                    "target": "无法在 Obsidian 内安全渲染二进制 .xls 文件。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "office-reader-message office-reader-error",
+                    "target": "office-reader-message office-reader-error"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "office-reader-message-title word-reader-message-title",
+                    "target": "office-reader-message-title word-reader-message-title"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "office-reader-message-body word-reader-message-body",
+                    "target": "office-reader-message-body word-reader-message-body"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "office-reader-message-list word-reader-message-list",
+                    "target": "office-reader-message-list word-reader-message-list"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "office-reader-diagnostics word-reader-diagnostics",
+                    "target": "office-reader-diagnostics word-reader-diagnostics"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "office-reader-zoom word-reader-zoom",
+                    "target": "office-reader-zoom word-reader-zoom"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "office-reader-search pptx-reader-search",
+                    "target": "office-reader-search pptx-reader-search"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "office-reader-search-count pptx-reader-search-count",
+                    "target": "office-reader-search-count pptx-reader-search-count"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "office-reader-message-actions word-reader-message-actions",
+                    "target": "office-reader-message-actions word-reader-message-actions"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "office-reader-search word-reader-search",
+                    "target": "office-reader-search word-reader-search"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "office-reader-search-count word-reader-search-count",
+                    "target": "office-reader-search-count word-reader-search-count"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "office-reader-search xlsx-reader-search",
+                    "target": "office-reader-search xlsx-reader-search"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "office-reader-search-count xlsx-reader-search-count",
+                    "target": "office-reader-search-count xlsx-reader-search-count"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "office-reader-zoom xlsx-reader-zoom",
+                    "target": "office-reader-zoom xlsx-reader-zoom"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "xlsx-reader-drawing xlsx-reader-drawing-image",
+                    "target": "xlsx-reader-drawing xlsx-reader-drawing-image"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "xlsx-reader-drawing xlsx-reader-chart",
+                    "target": "xlsx-reader-drawing xlsx-reader-chart"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "office-reader-message xlsx-reader-message",
+                    "target": "office-reader-message xlsx-reader-message"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "content",
+                    "source": "' '",
+                    "target": "' '"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "empty",
+                    "source": "No speaker notes for this slide.",
+                    "target": "No speaker notes for this slide."
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "empty",
+                    "source": "当前幻灯片没有演讲者备注。",
+                    "target": "当前幻灯片没有演讲者备注。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "empty",
+                    "source": "No headings found",
+                    "target": "No headings found"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "empty",
+                    "source": "未找到标题",
+                    "target": "未找到标题"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "/ 0",
+                    "target": "/ 0"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "fx",
+                    "target": "fx"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "title",
+                    "source": "Slides",
+                    "target": "Slides"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "title",
+                    "source": "Speaker notes",
+                    "target": "Speaker notes"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "title",
+                    "source": "幻灯片",
+                    "target": "幻灯片"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "title",
+                    "source": "演讲者备注",
+                    "target": "演讲者备注"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "title",
+                    "source": "Outline",
+                    "target": "Outline"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "title",
+                    "source": "Legacy .doc file",
+                    "target": "Legacy .doc file"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "title",
+                    "source": "大纲",
+                    "target": "大纲"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "title",
+                    "source": "旧版 .doc 文件",
+                    "target": "旧版 .doc 文件"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "title",
+                    "source": "Legacy Excel workbook",
+                    "target": "Legacy Excel workbook"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "title",
+                    "source": "旧版 Excel 工作簿",
+                    "target": "旧版 Excel 工作簿"
+                }
+            ],
+            "regex": [
+                {
+                    "source": "error(\"end tag name: \"+w+\" maybe not complete\")",
+                    "target": "error(\"end tag name: \"+w+\" maybe not complete\")"
+                },
+                {
+                    "source": "error(\"element parse error: \"+q),k=-1}k>b?b=k:o(Math.max(g,b)+1)}}function pc(t,r){return r.lineNumber=t.lineNumber,r.columnNumber=t.columnNumber,r}function cb(t,r,e,n,i,a){function s(h,m,b){e.attributeNames.hasOwnProperty(h)&&a.fatalError(\"Attribute \"+h+\" redefined\")",
+                    "target": "error(\"element parse error: \"+q),k=-1}k>b?b=k:o(Math.max(g,b)+1)}}function pc(t,r){return r.lineNumber=t.lineNumber,r.columnNumber=t.columnNumber,r}function cb(t,r,e,n,i,a){function s(h,m,b){e.attributeNames.hasOwnProperty(h)&&a.fatalError(\"Attribute \"+h+\" redefined\")"
+                },
+                {
+                    "source": "error(\"unexpected end of input\")",
+                    "target": "error(\"unexpected end of input\")"
+                },
+                {
+                    "source": "error(\"Unclosed comment\")",
+                    "target": "error(\"Unclosed comment\")"
+                },
+                {
+                    "source": "error(\"invalid doc source\")",
+                    "target": "error(\"invalid doc source\")"
+                },
+                {
+                    "source": "error(\"[xmldom error]\t\"+t,$s(this.locator))},fatalError:function(t){throw new yb(t,this.locator)}};function $s(t){if(t)return`\n@`+(t.systemId||\"\")",
+                    "target": "error(\"[xmldom error]\t\"+t,$s(this.locator))},fatalError:function(t){throw new yb(t,this.locator)}};function $s(t){if(t)return`\n@`+(t.systemId||\"\")"
+                },
+                {
+                    "source": "setText(`/ ${e}`)",
+                    "target": "setText(`/ ${e}`)"
+                },
+                {
+                    "source": "setText(`${this.currentSearchIndex+1} / ${n}`)",
+                    "target": "setText(`${this.currentSearchIndex+1} / ${n}`)"
+                },
+                {
+                    "source": "setText(`${e} - ${Math.round(this.scale*100)}%`)",
+                    "target": "setText(`${e} - ${Math.round(this.scale*100)}%`)"
+                },
+                {
+                    "source": "name: \"+w+\"",
+                    "target": "name: \"+w+\""
+                },
+                {
+                    "source": "text:\"/ 0\"",
+                    "target": "text:\"/ 0\""
+                }
+            ]
+        }
+    }
+}
